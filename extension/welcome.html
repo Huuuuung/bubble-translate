@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bubble Translate</title>
+<link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+<header>
+  <img src="icons/128.png" alt="" width="56" height="56">
+  <div>
+    <h1 data-i18n="wTitle"></h1>
+    <p data-i18n="wSub"></p>
+  </div>
+</header>
+
+<main>
+  <section class="try">
+    <div class="viewer" id="viewer">
+      <img id="page" src="sample/page.webp" alt="">
+      <img id="after" alt="" hidden>
+      <div class="scan" id="scan" hidden></div>
+      <span class="badge" id="badge" hidden></span>
+    </div>
+    <div class="try-side">
+      <h2><span class="n">1</span><span data-i18n="w1Title"></span></h2>
+      <p data-i18n="w1Body"></p>
+      <button class="primary big" id="run"><span data-i18n="w1Button"></span> <kbd id="kbd">Alt+Shift+J</kbd></button>
+      <p class="hint" id="runNote"></p>
+      <p class="hint small" data-i18n="w1Art"></p>
+    </div>
+  </section>
+
+  <section class="key" id="keyStep">
+    <h2><span class="n">2</span><span data-i18n="w2Title"></span></h2>
+    <p data-i18n="w2Body"></p>
+    <ol class="steps">
+      <li><span data-i18n="w2Step1"></span> <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener" data-i18n="w2Link"></a></li>
+      <li data-i18n="w2Step2"></li>
+      <li data-i18n="w2Step3"></li>
+    </ol>
+    <div class="paste">
+      <input id="key" type="password" autocomplete="off" spellcheck="false" data-i18n-ph="w2Placeholder">
+      <button class="primary" id="saveKey" data-i18n="w2Save"></button>
+    </div>
+    <p class="hint" id="keyOut"></p>
+    <label class="lang"><span data-i18n="optTarget"></span>
+      <input id="target" type="text" list="langs" spellcheck="false">
+      <datalist id="langs"></datalist>
+    </label>
+    <details>
+      <summary data-i18n="w2Other"></summary>
+      <p data-i18n="w2OtherBody"></p>
+      <p><a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener">DeepSeek</a> · <a href="options.html" data-i18n="w2Options"></a></p>
+    </details>
+    <p class="hint small" data-i18n="w2Privacy"></p>
+  </section>
+
+  <section class="go">
+    <h2><span class="n">3</span><span data-i18n="w3Title"></span></h2>
+    <ul>
+      <li data-i18n="w3Pin"></li>
+      <li data-i18n="w3Use"></li>
+      <li><span data-i18n="w3Shortcut"></span> <a href="#" id="shortcuts" data-i18n="w3ShortcutLink"></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <a href="https://github.com/Huuuuung/bubble-translate" target="_blank" rel="noopener">GitHub</a> ·
+  <a href="https://github.com/Huuuuung/bubble-translate/issues" target="_blank" rel="noopener" data-i18n="wIssue"></a> ·
+  <a href="options.html" data-i18n="optTitle"></a>
+</footer>
+<script src="render.js"></script>
+<script src="welcome.js"></script>
+</body>
+</html>

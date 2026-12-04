@@ -12,7 +12,7 @@
     "message": "Translate what's on screen / restore"
   },
   "toastNoKey": {
-    "message": "No API key yet: right-click the extension icon → Options"
+    "message": "No API key yet. The setup page has opened: a free Gemini key takes about 2 minutes."
   },
   "toastWorking": {
     "message": "Translating…",
@@ -196,5 +196,178 @@
         "content": "$2"
       }
     }
+  },
+  "wTitle": {
+    "message": "Bubble Translate is ready"
+  },
+  "wSub": {
+    "message": "Read raw manga in your own language, right inside the speech bubbles."
+  },
+  "w1Title": {
+    "message": "See it work"
+  },
+  "w1Body": {
+    "message": "This is a Japanese manga page. Press the button (or the shortcut) and watch the text change inside each bubble. Press again to get the original back."
+  },
+  "w1Button": {
+    "message": "Translate this page"
+  },
+  "w1Art": {
+    "message": "The sample page is original art made for this extension."
+  },
+  "w1Live": {
+    "message": "Your key is set: this will translate the page live."
+  },
+  "w1Sample": {
+    "message": "No key yet: you'll see a result made earlier with the same extension."
+  },
+  "w1BadgeSample": {
+    "message": "Sample result · add a key to translate any page"
+  },
+  "w1BadgeLive": {
+    "message": "Live: $p1$ lines in $p2$ s",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "That was live, with your own key. Now open any manga page and press the shortcut."
+  },
+  "w1SampleDone": {
+    "message": "That's what it does on any manga site. To do it live, it needs a key from an AI provider (step 2)."
+  },
+  "w2Title": {
+    "message": "Get a free key (about 2 minutes)"
+  },
+  "w2Body": {
+    "message": "The extension has no server: it sends the page straight to an AI model you choose, with your own key. Google Gemini has a free tier, so you can start without paying."
+  },
+  "w2Step1": {
+    "message": "Open Google AI Studio and sign in with a Google account:"
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "Click \"Create API key\" and copy the key (it starts with AIza)."
+  },
+  "w2Step3": {
+    "message": "Paste it here and press Save. The extension checks it first."
+  },
+  "w2Placeholder": {
+    "message": "Paste your key here (AIza… or sk-…)"
+  },
+  "w2Save": {
+    "message": "Check and save"
+  },
+  "w2Other": {
+    "message": "Use DeepSeek, OpenAI, OpenRouter or a local model instead"
+  },
+  "w2OtherBody": {
+    "message": "DeepSeek costs less than a cent for two pages and also works here: paste its key (sk-…) above. For OpenAI, OpenRouter, Qwen, Ollama or LM Studio, open the full settings and choose Custom."
+  },
+  "w2Options": {
+    "message": "Full settings"
+  },
+  "w2Privacy": {
+    "message": "Your key is stored only in this browser. Pages go from your browser to the provider you chose, nowhere else."
+  },
+  "w2Ready": {
+    "message": "Ready: using $p1$. Try the sample page again, or open any manga page.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "That doesn't look like a Gemini (AIza…) or DeepSeek (sk-…) key. For other providers, use Full settings below."
+  },
+  "w2TryNow": {
+    "message": "Key saved. Press the button again to translate the sample live."
+  },
+  "w3Title": {
+    "message": "Read"
+  },
+  "w3Pin": {
+    "message": "Pin the extension: click the puzzle icon in the toolbar, then the pin next to Bubble Translate."
+  },
+  "w3Use": {
+    "message": "On any manga page, press the shortcut or click the icon. Turn the page, scroll or press again to restore the original."
+  },
+  "w3Shortcut": {
+    "message": "Want a different shortcut?"
+  },
+  "w3ShortcutLink": {
+    "message": "Change it"
+  },
+  "wIssue": {
+    "message": "Report a problem"
+  },
+  "rateAsk": {
+    "message": "Bubble Translate working well? A rating helps other readers find it."
+  },
+  "rateGo": {
+    "message": "Rate it ★"
+  },
+  "rateNo": {
+    "message": "No thanks"
+  },
+  "errKey": {
+    "message": "$p1$ rejected the API key. Check it in the extension's options.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "$p1$ says the account has no balance left. Top it up, or switch to Gemini's free tier.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "$p1$ is limiting requests (too many, or the free quota is used up). Wait a minute and try again.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "$p1$ doesn't have this model. Pick another in the extension's options (press Test to list them).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "This model can't read images. Pick a vision model in the extension's options."
+  },
+  "errServer": {
+    "message": "$p1$ had a server error. Try again in a moment.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "Couldn't reach the AI provider. Check your internet connection (or the address, for a custom provider)."
+  },
+  "errFormat": {
+    "message": "The model's answer wasn't in the expected format. Try again, or pick a different model."
+  },
+  "optGuide": {
+    "message": "New here? Open the setup guide (free Gemini key in about 2 minutes, and a sample page to try)"
   }
 }

@@ -23,7 +23,7 @@
   function removeStale() {
     let n = 0;
     for (const el of Array.from(document.documentElement.children)) {
-      if (el === overlay || el === toastEl || !isOurs(el)) continue;
+      if (el === overlay || el === toastEl || !isOurs(el) || (el.dataset && el.dataset.bubbleTranslate === 'rate')) continue;
       el.remove(); n++;
     }
     return n;
@@ -47,9 +47,34 @@
   }
   function hideToast() { if (toastEl) toastEl.style.display = 'none'; }
 
+  // Shown once, after the fifth page that translated fine. Unlike the other toasts it takes clicks.
+  function askRating() {
+    const box = document.createElement('div');
+    box.dataset.bubbleTranslate = 'rate';
+    box.style.cssText = 'position:fixed;top:12px;right:12px;z-index:2147483647;padding:10px 12px;border-radius:10px;' +
+      'font:14px/1.45 system-ui,"Microsoft YaHei",sans-serif;color:#fff;background:rgba(20,20,20,.92);box-shadow:0 2px 10px rgba(0,0,0,.4);' +
+      'max-width:340px;display:flex;gap:10px;align-items:center';
+    const text = document.createElement('span');
+    text.textContent = t('rateAsk');
+    const go = document.createElement('button');
+    go.textContent = t('rateGo');
+    go.style.cssText = 'flex:none;border:0;border-radius:6px;padding:5px 10px;background:#ffc400;color:#111;font:600 13px system-ui,sans-serif;cursor:pointer';
+    const no = document.createElement('button');
+    no.textContent = '×';
+    no.title = t('rateNo');
+    no.style.cssText = 'flex:none;border:0;background:none;color:#bbb;font:18px/1 system-ui;cursor:pointer;padding:0 2px';
+    go.onclick = () => { chrome.runtime.sendMessage({ type: 'openReviews' }); box.remove(); };
+    no.onclick = () => box.remove();
+    box.append(text, go, no);
+    document.documentElement.appendChild(box);
+    setTimeout(() => box.remove(), 20000);
+  }
+
   function onInput(e) {
     // Holding the shortcut's modifier keys shouldn't count as "the reader moved on".
     if (e && e.type === 'keydown' && ['Alt', 'Shift', 'Control', 'Meta'].includes(e.key)) return;
+    // Clicks on the rating box are not the reader moving on.
+    if (e && e.target && e.target.closest && e.target.closest('[data-bubble-translate="rate"]')) return;
     if (busy) cancelled = true;
     clear();
   }
@@ -159,6 +184,7 @@
       const detail = `${t('tCapture')} ${s(tRun - t0)} · ${t('tDetect')} ${s(tModel - tRun)} · ${t('tModel')} ${s(tDraw - tModel)} · ${t('tDraw')} ${s(tEnd - tDraw)}${think ? ' · ' + t('tThinking') : ''}`;
       document.documentElement.dataset.bubbleTranslateTiming = `${s(tEnd - t0)}s | ${detail}`;
       toast(n ? t('toastDone', n, s(tEnd - t0), detail) : t('toastNone'), { ms: 5000, error: !n });
+      if (n) chrome.runtime.sendMessage({ type: 'ranOk' }).then((r) => { if (r && r.ask) setTimeout(askRating, 5200); }).catch(() => {});
     } finally {
       busy = false;
     }

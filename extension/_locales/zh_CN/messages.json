@@ -12,7 +12,7 @@
     "message": "翻译当前画面 / 还原"
   },
   "toastNoKey": {
-    "message": "还没填 API key：右键插件图标 → 选项"
+    "message": "还没有 API key。已打开设置页：免费的 Gemini key 大约 2 分钟就能拿到。"
   },
   "toastWorking": {
     "message": "翻译中…（$n$ 页）",
@@ -196,5 +196,178 @@
         "content": "$2"
       }
     }
+  },
+  "wTitle": {
+    "message": "气泡翻译装好了"
+  },
+  "wSub": {
+    "message": "生肉漫画直接在对话框里变成你的语言。"
+  },
+  "w1Title": {
+    "message": "先看效果"
+  },
+  "w1Body": {
+    "message": "这是一页日文漫画。按下按钮（或快捷键），看每个对话框里的字被换掉。再按一次恢复原图。"
+  },
+  "w1Button": {
+    "message": "翻译这一页"
+  },
+  "w1Art": {
+    "message": "示例漫画是为这个插件画的原创图。"
+  },
+  "w1Live": {
+    "message": "已经有 key 了：这次会实时翻译。"
+  },
+  "w1Sample": {
+    "message": "还没有 key：先给你看用同一个插件翻好的结果。"
+  },
+  "w1BadgeSample": {
+    "message": "示例结果 · 填上 key 就能翻任何网页"
+  },
+  "w1BadgeLive": {
+    "message": "实时翻译：$p1$ 句，用时 $p2$ 秒",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "这次是用你自己的 key 实时翻的。现在打开任意漫画网页，按快捷键就行。"
+  },
+  "w1SampleDone": {
+    "message": "在任何漫画网站上都是这样。要实时翻译，需要一个 AI 服务的 key（第 2 步）。"
+  },
+  "w2Title": {
+    "message": "免费拿一个 key（约 2 分钟）"
+  },
+  "w2Body": {
+    "message": "插件没有自己的服务器：页面直接发给你选的 AI 模型，用的是你自己的 key。Google Gemini 有免费额度，不花钱也能用。"
+  },
+  "w2Step1": {
+    "message": "打开 Google AI Studio，用 Google 账号登录："
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "点「Create API key」，复制生成的 key（AIza 开头）。"
+  },
+  "w2Step3": {
+    "message": "粘到下面，按保存。插件会先检查一遍。"
+  },
+  "w2Placeholder": {
+    "message": "把 key 粘在这里（AIza… 或 sk-…）"
+  },
+  "w2Save": {
+    "message": "检查并保存"
+  },
+  "w2Other": {
+    "message": "改用 DeepSeek、OpenAI、OpenRouter 或本地模型"
+  },
+  "w2OtherBody": {
+    "message": "DeepSeek 两页不到一分钱，也可以直接把它的 key（sk-…）粘在上面。OpenAI、OpenRouter、通义千问、Ollama、LM Studio 请打开完整设置，选「自定义」。"
+  },
+  "w2Options": {
+    "message": "完整设置"
+  },
+  "w2Privacy": {
+    "message": "key 只存在这个浏览器里。页面从你的浏览器直接发给你选的服务，不经过别的地方。"
+  },
+  "w2Ready": {
+    "message": "好了：正在用 $p1$。可以再翻一次示例页，或打开任意漫画网页。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "这不像 Gemini（AIza…）或 DeepSeek（sk-…）的 key。其他服务请到下面的「完整设置」里填。"
+  },
+  "w2TryNow": {
+    "message": "key 已保存。再按一次按钮，实时翻译示例页。"
+  },
+  "w3Title": {
+    "message": "开始看"
+  },
+  "w3Pin": {
+    "message": "把插件固定到工具栏：点工具栏上的拼图图标，再点气泡翻译旁边的图钉。"
+  },
+  "w3Use": {
+    "message": "在任意漫画网页按快捷键或点图标。翻页、滚动或再按一次就恢复原图。"
+  },
+  "w3Shortcut": {
+    "message": "想换个快捷键？"
+  },
+  "w3ShortcutLink": {
+    "message": "去修改"
+  },
+  "wIssue": {
+    "message": "反馈问题"
+  },
+  "rateAsk": {
+    "message": "气泡翻译好用吗？给个评分能帮别的读者找到它。"
+  },
+  "rateGo": {
+    "message": "去评分 ★"
+  },
+  "rateNo": {
+    "message": "不了"
+  },
+  "errKey": {
+    "message": "$p1$ 不接受这个 API key，请到插件设置里检查。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "$p1$ 账户余额不足。充值，或者换成 Gemini 的免费额度。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "$p1$ 在限流（请求太多，或免费额度用完了）。等一分钟再试。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "$p1$ 没有这个模型。请到插件设置里换一个（按「测试」可以列出可用模型）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "这个模型不能读图片，请到插件设置里换一个能看图的模型。"
+  },
+  "errServer": {
+    "message": "$p1$ 服务器出错了，稍后再试。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "连不上 AI 服务。检查网络（自定义服务请检查地址）。"
+  },
+  "errFormat": {
+    "message": "模型的回答格式不对。再试一次，或换一个模型。"
+  },
+  "optGuide": {
+    "message": "第一次用？打开上手指南（约 2 分钟拿到免费的 Gemini key，还有示例页可以试）"
   }
 }

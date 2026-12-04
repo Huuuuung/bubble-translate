@@ -1,11 +1,22 @@
 // Takes the screenshot and calls the model. The page side (content.js + render.js) does the rest.
 const t = (key, ...args) => chrome.i18n.getMessage(key, args.map(String)) || key;
+// Translate into the browser's language by default.
+function defaultTarget() {
+  const l = chrome.i18n.getUILanguage().toLowerCase();
+  const map = [['zh-tw', '繁體中文'], ['zh-hk', '繁體中文'], ['zh', '简体中文'], ['ko', '한국어'], ['es', 'Español'], ['pt', 'Português'],
+    ['id', 'Bahasa Indonesia'], ['ms', 'Bahasa Melayu'], ['vi', 'Tiếng Việt'], ['th', 'ไทย'], ['fr', 'Français'], ['de', 'Deutsch'],
+    ['it', 'Italiano'], ['ru', 'Русский'], ['pl', 'Polski'], ['tr', 'Türkçe'], ['ar', 'العربية'], ['fil', 'Filipino'], ['tl', 'Filipino']];
+  const hit = map.find(([k]) => l === k || l.startsWith(k + '-') || l.startsWith(k + '_'));
+  return hit ? hit[1] : 'English';
+}
+const WELCOME = chrome.runtime.getURL('welcome.html');
+const STORE_REVIEWS = 'https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc/reviews';
 const DEFAULTS = {
   provider: 'deepseek',
   dsKey: '', dsModel: 'deepseek-flash',
   gmKey: '', gmModel: 'gemini-flash-latest',
   cuBase: '', cuKey: '', cuModel: '',
-  target: chrome.i18n.getUILanguage().toLowerCase().startsWith('zh') ? '简体中文' : 'English',
+  target: defaultTarget(),
   thinking: false,
 };
 const cfg = async () => ({ ...DEFAULTS, ...(await chrome.storage.local.get(null)) });
@@ -13,6 +24,8 @@ const cfg = async () => ({ ...DEFAULTS, ...(await chrome.storage.local.get(null)
 async function trigger(tab) {
   const t0 = Date.now();
   if (!tab || !tab.id) [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+  // Our own welcome page can't take content scripts; it translates its sample page itself.
+  if (tab.url && tab.url.startsWith(WELCOME)) { chrome.runtime.sendMessage({ type: 'welcomeRun' }).catch(() => {}); return; }
   try {
     await chrome.scripting.executeScript({ target: { tabId: tab.id }, files: ['render.js', 'content.js'] });
   } catch (e) {
@@ -29,25 +42,53 @@ async function trigger(tab) {
     : c.provider === 'gemini' ? c.gmKey : c.dsKey;
   if (!ready) {
     chrome.tabs.sendMessage(tab.id, { type: 'toast', text: t(c.provider === 'custom' ? 'toastNoCustom' : 'toastNoKey'), error: true });
-    chrome.runtime.openOptionsPage();
+    if (c.provider === 'custom') chrome.runtime.openOptionsPage();
+    else openWelcome();
     return;
   }
-  const shot = await chrome.tabs.captureVisibleTab(tab.windowId, { format: 'png' });
+  // Chrome allows about two screenshots a second; a quick double press would hit that, so wait and retry once.
+  let shot;
+  try { shot = await chrome.tabs.captureVisibleTab(tab.windowId, { format: 'png' }); }
+  catch (e) {
+    if (!/MAX_CAPTURE_VISIBLE_TAB_CALLS_PER_SECOND/.test(String(e && e.message))) throw e;
+    await new Promise((r) => setTimeout(r, 700));
+    shot = await chrome.tabs.captureVisibleTab(tab.windowId, { format: 'png' });
+  }
   chrome.tabs.sendMessage(tab.id, { type: 'run', shot, t0 });
 }
 
 chrome.commands.onCommand.addListener((cmd, tab) => { if (cmd === 'translate-view') trigger(tab); });
+
+async function openWelcome() {
+  const [open] = await chrome.tabs.query({ url: WELCOME });
+  if (open) { chrome.tabs.update(open.id, { active: true }); chrome.windows.update(open.windowId, { focused: true }); }
+  else chrome.tabs.create({ url: WELCOME });
+}
+chrome.runtime.onInstalled.addListener(({ reason }) => { if (reason === 'install') openWelcome(); });
+
+// After a few pages translated without trouble, ask once for a rating: ratings are how other
+// readers find the extension in the store. Never asked again after that.
+async function countSuccess() {
+  const { okRuns = 0, askedRate = false } = await chrome.storage.local.get(['okRuns', 'askedRate']);
+  const n = okRuns + 1;
+  const ask = !askedRate && n >= 5;
+  await chrome.storage.local.set({ okRuns: n, ...(ask ? { askedRate: true } : {}) });
+  return ask;
+}
 chrome.action.onClicked.addListener((tab) => trigger(tab));
 
 chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
   if (msg.type === 'translate') {
     cfg().then((c) => translate(msg).then(
       (items) => reply({ items, thinking: !!c.thinking }),
-      (e) => reply({ error: String(e.message || e) })));
+      (e) => reply({ error: friendly(e, c.provider) })));
     return true;
   }
+  if (msg.type === 'config') { cfg().then(reply); return true; }
+  if (msg.type === 'ranOk') { countSuccess().then((ask) => reply({ ask, url: STORE_REVIEWS })); return true; }
+  if (msg.type === 'openReviews') { chrome.tabs.create({ url: STORE_REVIEWS }); return; }
   if (msg.type === 'listModels') {
-    listModels(msg.provider, msg.key, msg.base).then((m) => reply({ models: m }), (e) => reply({ error: String(e.message || e) }));
+    listModels(msg.provider, msg.key, msg.base).then((m) => reply({ models: m }), (e) => reply({ error: friendly(e, msg.provider) }));
     return true;
   }
 });
@@ -210,4 +251,27 @@ async function listModels(provider, key, base) {
   if (!r.ok) throw new Error(`DeepSeek ${r.status}: ${(await r.text()).slice(0, 200)}`);
   const j = await r.json();
   return (j.data || []).map((m) => m.id + ((m.input_modalities || []).includes('image') ? t('optReadsImages') : t('optNoImages')));
+}
+
+// Turn the provider's raw error into one line a reader can act on; the raw text follows in brackets.
+// Errors are thrown as "<Provider> <status>: <body>" above, or as a fetch TypeError when offline.
+function friendly(e, provider) {
+  const raw = String((e && e.message) || e);
+  const m = raw.match(/^(.+?) (\d{3}): ([\s\S]*)$/);
+  if (!m) {
+    if (/Failed to fetch|NetworkError|ERR_/i.test(raw)) return t('errNetwork');
+    if (/JSON|Unexpected token|Unexpected end/i.test(raw)) return t('errFormat');
+    return raw;
+  }
+  const [, who, code, body] = m;
+  const st = Number(code);
+  const short = body.replace(/\s+/g, ' ').slice(0, 120);
+  let key = null;
+  if (st === 401 || st === 403 || /API key not valid|invalid api key|API_KEY_INVALID|Authentication Fails|incorrect api key/i.test(body)) key = 'errKey';
+  else if (st === 402 || /Insufficient Balance|insufficient_quota|billing/i.test(body)) key = 'errBalance';
+  else if (st === 429 || /RESOURCE_EXHAUSTED|rate limit|quota/i.test(body)) key = 'errRate';
+  else if (st === 404 || /model.*not (found|exist)|does not exist|not supported for generateContent/i.test(body)) key = 'errModel';
+  else if (st === 400 && /image|vision|multimodal|image_url/i.test(body)) key = 'errVision';
+  else if (st >= 500) key = 'errServer';
+  return key ? `${t(key, who)} (${st}: ${short})` : `${who} ${st}: ${short}`;
 }
