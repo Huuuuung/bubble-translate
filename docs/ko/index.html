@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubble Translate – Chrome용 만화 번역기 (무료, 오픈 소스)</title>
+<meta name="description" content="Chrome에서 키 하나로 생(raw) 만화를 번역하세요. Bubble Translate는 원래 말풍선 안에 번역문을 그대로 넣어 줍니다. 무료 오픈 소스이며, 무료 Gemini 키나 DeepSeek, 또는 로컬 모델을 사용할 수 있습니다.">
+<link rel="canonical" href="https://huuuuung.github.io/bubble-translate/ko/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bubble Translate – 말풍선 안에서 만화를 번역합니다">
+<meta property="og:description" content="키 하나만 누르면 만화 페이지 전체가 원래 말풍선 안에서 그대로 번역됩니다. 무료, 오픈 소스, AI 키는 직접 준비하세요.">
+<meta property="og:image" content="https://huuuuung.github.io/bubble-translate/assets/og.jpg">
+<meta property="og:url" content="https://huuuuung.github.io/bubble-translate/ko/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://huuuuung.github.io/bubble-translate/">
+<link rel="alternate" hreflang="zh-CN" href="https://huuuuung.github.io/bubble-translate/zh/">
+<link rel="alternate" hreflang="es" href="https://huuuuung.github.io/bubble-translate/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://huuuuung.github.io/bubble-translate/pt/">
+<link rel="alternate" hreflang="id" href="https://huuuuung.github.io/bubble-translate/id/">
+<link rel="alternate" hreflang="ko" href="https://huuuuung.github.io/bubble-translate/ko/">
+<link rel="alternate" hreflang="vi" href="https://huuuuung.github.io/bubble-translate/vi/">
+<link rel="alternate" hreflang="x-default" href="https://huuuuung.github.io/bubble-translate/">
+<link rel="icon" href="../assets/icon-128.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../"><img src="../assets/icon-128.png" alt="">Bubble Translate</a>
+    <nav>
+      <a class="hide-sm" href="#how">사용 방법</a>
+      <a class="hide-sm" href="#cost">비용</a>
+      <a class="hide-sm" href="#faq">자주 묻는 질문</a>
+      <a href="../">English</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>원서 만화를 말풍선 안에서 바로 한국어로 읽으세요</h1>
+      <p class="lead">무료 오픈 소스 Chrome 확장 프로그램입니다. 만화 페이지에서 <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>J</kbd>를 누르면 말풍선을 찾아 원래 텍스트를 지우고 번역문을 크기에 맞춰 다시 넣어 줍니다.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc?hl=ko">Chrome에 추가 — 무료</a>
+        <a class="btn" href="https://github.com/Huuuuung/bubble-translate">GitHub에서 소스 보기</a>
+      </div>
+      <p class="note">Chrome과 Edge에서 작동 · 무료 Gemini 키, DeepSeek, 또는 로컬 모델 · 저희 쪽 계정 불필요</p>
+    </div>
+    <div class="demo">
+      <video src="../assets/demo_en.mp4" poster="../assets/demo_en_poster.jpg" autoplay muted loop playsinline aria-label="일본어 만화 페이지가 말풍선 안에서 영어로 번역되는 모습"></video>
+    </div>
+  </div>
+
+  <section id="how">
+    <h2>사용 방법</h2>
+    <p class="sub">설치부터 첫 페이지까지 2분이면 됩니다.</p>
+    <div class="grid3">
+      <div class="card"><div class="step">1</div><h3>설치</h3><p>샘플 만화 페이지가 있는 설정 페이지가 열립니다. 아무것도 설정하기 전에 버튼을 눌러 번역을 확인해 보세요.</p></div>
+      <div class="card"><div class="step">2</div><h3>키 붙여넣기</h3><p>세 단계로 무료 Gemini 키를 받거나, DeepSeek, OpenAI, OpenRouter, 또는 내 컴퓨터의 Ollama / LM Studio를 사용하세요. <a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.md">어떤 걸 써야 하나요?</a></p></div>
+      <div class="card"><div class="step">3</div><h3>읽기</h3><p>아무 만화 페이지에서 단축키를 누르거나 아이콘을 클릭하세요. 스크롤하거나 페이지를 넘기거나 다시 누르면 원본으로 돌아옵니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>텍스트가 올바른 말풍선에 들어갑니다</h2>
+    <p class="sub">확장 프로그램이 모든 말풍선을 직접 찾아 번호를 매기므로, AI는 어느 줄이 어디로 가는지만 알려 주면 됩니다. 그림 위에 떠다니는 것은 없습니다.</p>
+    <img class="ba" src="../assets/og.jpg" alt="같은 만화 페이지의 전과 후: 왼쪽은 일본어 말풍선, 오른쪽은 같은 말풍선에 영어로 넣은 모습" loading="lazy">
+    <div class="grid3" style="margin-top:16px">
+      <div class="card"><h3>어떤 사이트든, 어떤 리더든</h3><p>화면에 보이는 것을 번역하므로 canvas로 그린 페이지도 작동합니다.</p></div>
+      <div class="card"><h3>다양한 대상 언어</h3><p>영어, 스페인어, 포르투갈어, 인도네시아어, 베트남어, 태국어, 한국어, 중국어(세로쓰기 유지), 프랑스어, 독일어, 러시아어 등. 인터페이스는 17개 언어를 지원합니다.</p></div>
+      <div class="card"><h3>설계부터 프라이버시</h3><p>저희 서버는 없습니다. 페이지는 브라우저에서 선택한 AI 제공자로 바로 전송됩니다. 키는 브라우저에만 저장됩니다. 분석 도구 없음.</p></div>
+    </div>
+    <img class="ba" style="margin-top:16px" src="../assets/languages.jpg" alt="같은 만화 페이지를 한국어, 태국어, 아랍어, 독일어로 넣은 모습" loading="lazy">
+    <p class="note">같은 샘플 페이지를 한국어, 태국어, 아랍어, 독일어로. 한국어는 띄어쓰기를 유지하고, 태국어는 단어 사이에서 줄바꿈하며, 아랍어는 오른쪽에서 왼쪽으로 읽습니다.</p>
+  </section>
+
+  <section id="cost">
+    <h2>비용</h2>
+    <p class="sub">확장 프로그램은 무료입니다. 비용이 있다면 AI 제공자에게 직접 지불합니다.</p>
+    <table>
+      <tr><th>제공자</th><th>비용</th><th>추천 용도</th></tr>
+      <tr><td>Google Gemini</td><td>일일 한도가 있는 무료 티어</td><td>먼저 써 보고 몇 챕터 읽기</td></tr>
+      <tr><td>DeepSeek</td><td>페이지당 약 $0.001</td><td>중국 본토(Gemini를 사용할 수 없음), 많이 읽는 경우</td></tr>
+      <tr><td>Ollama / LM Studio</td><td>무료, 내 컴퓨터에서 실행</td><td>오프라인 사용, 완전한 프라이버시(비전 모델 필요)</td></tr>
+      <tr><td>OpenAI, OpenRouter, Qwen</td><td>각자의 가격</td><td>이미 키가 있는 경우</td></tr>
+    </table>
+    <p class="note">가격과 무료 한도는 각 제공자가 정하며 시간이 지나면 바뀝니다. 자세한 내용과 출처: <a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.md">키 받기</a>.</p>
+  </section>
+
+  <section id="faq">
+    <h2>질문</h2>
+    <details><summary>어떤 사이트에서 작동하나요?</summary><p>만화가 있는 거의 모든 페이지에서 작동합니다. 탭의 스크린샷으로 작동하기 때문에 canvas로 페이지를 그리는 리더도 포함됩니다. 화면에 보이는 부분을 번역합니다.</p></details>
+    <details><summary>정말 무료인가요?</summary><p>네, 확장 프로그램은 무료이며 오픈 소스(MIT)입니다. 번역은 직접 준비한 AI 키로 실행되므로 비용이 있다면 사용자와 해당 제공자 사이의 일입니다. Gemini 무료 티어와 로컬 모델은 비용이 들지 않습니다.</p></details>
+    <details><summary>얼마나 빠른가요?</summary><p>DeepSeek나 Gemini로 두 페이지에 약 4초입니다. 로컬 모델은 컴퓨터 성능에 따라 다릅니다.</p></details>
+    <details><summary>웹툰과 만화에도 작동하나요?</summary><p>일본어 만화로 만들어지고 테스트되었습니다. 다른 원본 언어는 모델이 읽을 수 있는 범위에서 작동하며, 세로로 긴 페이지는 한 화면씩 번역합니다.</p></details>
+    <details><summary>내 키는 안전한가요?</summary><p>키는 브라우저에만 저장되고 선택한 제공자에게만 전송됩니다. Bubble Translate 서버는 없습니다. <a href="https://github.com/Huuuuung/bubble-translate/blob/main/PRIVACY.md">개인정보 처리방침</a>을 참고하세요.</p></details>
+    <details><summary>문제가 생겼어요</summary><p>키가 잘못되었거나 잔액이 부족하거나 요청 한도를 넘으면 확장 프로그램이 쉬운 말로 알려 줍니다. 그 외의 문제는 <a href="https://github.com/Huuuuung/bubble-translate/issues">이슈를 열어 주세요</a>.</p></details>
+  </section>
+
+  <footer>
+    이미 접근 권한이 있는 만화를 읽기 위한 보조 도구입니다. 정식 발매본을 응원해 주세요. ·
+    <a href="https://github.com/Huuuuung/bubble-translate">GitHub</a> ·
+    <a href="https://github.com/Huuuuung/bubble-translate/blob/main/PRIVACY.md">개인정보</a> ·
+    MIT 라이선스
+  
+  
+  <p class="langs"><a href="../">English</a> · <a href="../zh/">中文</a> · <a href="../es/">Español</a> · <a href="../pt/">Português</a> · <a href="../id/">Bahasa Indonesia</a> · <strong>한국어</strong> · <a href="../vi/">Tiếng Việt</a></p>
+  </footer>
+</div>
+</body>
+</html>

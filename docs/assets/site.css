@@ -49,3 +49,5 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top:
   .grid3 { grid-template-columns: 1fr; }
   .top nav a.hide-sm { display: none; }
 }
+footer .langs { margin: 12px 0 0; }
+footer .langs strong { color: var(--ink); font-weight: 600; }
