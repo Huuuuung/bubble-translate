@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Yeni misiniz? Kurulum kılavuzunu açın (ücretsiz Gemini anahtarı yaklaşık 2 dakikada ve denemek için bir örnek sayfa)"
+  },
+  "optAuto": {
+    "message": "Sayfa kaydırdıkça veya çevirdikçe çevirmeye devam et"
+  },
+  "optAutoHint": {
+    "message": "Bir an durduğunuzda yeni ekran kendiliğinden çevrilir. Her yeni ekran, AI sağlayıcınıza bir istek gönderir. Durdurmak için kısayola tekrar veya Esc'ye basın."
+  },
+  "toastAutoOn": {
+    "message": "Otomatik mod açık: okumaya devam edin, her yeni ekran çevrilir. Durdurmak için Alt+Shift+J veya Esc'ye basın."
+  },
+  "toastAutoOff": {
+    "message": "Otomatik mod durduruldu."
   }
 }

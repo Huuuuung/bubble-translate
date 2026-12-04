@@ -186,8 +186,11 @@
   const NOSPACE = /[\u0E00-\u0EFF\u1000-\u109F\u1780-\u17FF]/u;
   const seg = (gran) => { try { return new Intl.Segmenter(undefined, { granularity: gran }); } catch { return null; } };
   const WORDS = seg('word'), GRAPHEMES = seg('grapheme');
+  // A word may also end a line after its own hyphen ("audio-|visual") or after an elided article
+  // ("dell'|autobus", "d'|accord"), but not inside "you're" or "can't".
+  const SOFT = /(?<=\p{L}{2}-)(?=\p{L}{2})|(?<=\p{L}['’])(?=\p{L}{4})/u;
   const tokens = (text) => (text.match(TOKEN) || []).flatMap((t) =>
-    NOSPACE.test(t) && WORDS ? [...WORDS.segment(t)].map((x) => x.segment) : [t]);
+    NOSPACE.test(t) && WORDS ? [...WORDS.segment(t)].map((x) => x.segment) : t.split(SOFT));
   // Letters a word may be broken into: whole graphemes, so a Thai vowel mark stays on its consonant.
   const letters = (t) => GRAPHEMES ? [...GRAPHEMES.segment(t)].map((x) => x.segment) : [...t];
   // Only Chinese and Japanese are ever set vertically; text in other scripts stays horizontal.
@@ -217,13 +220,17 @@
         // Pieces of about equal width, so no lone letter is left over on the last line.
         const n = Math.ceil(ctx.measureText(tok + hy).width / w);
         const limit = Math.min(w, ctx.measureText(tok).width / n + ctx.measureText(hy + 'mm').width);
+        const nLetters = (x) => (x.match(/\p{L}/gu) || []).length;
         let part = '';
         ls.forEach((ch, i) => {
-          // Never leave only punctuation ("?", "!") for the next line.
           const rest = ls.slice(i + 1).join('');
-          // and keep a doubled vowel ("oo", "ee") together.
-          if (part && ctx.measureText(part + ch + hy).width > limit && /\p{L}/u.test(ch + rest)
-            && !(hy && ch.toLowerCase() === part.slice(-1).toLowerCase() && /[aeiouyàâäéèêëíìîïóòôöúùûüåæø]/iu.test(ch))) {
+          // In hyphenated alphabets each piece keeps at least two letters ("statio-n." is worse than
+          // smaller type), and a doubled vowel ("oo", "ee") stays together. Elsewhere (Thai, Burmese),
+          // never leave only punctuation for the next line.
+          const okBreak = hy ? nLetters(part) >= 2 && nLetters(ch + rest) >= 2
+            && !(ch.toLowerCase() === part.slice(-1).toLowerCase() && /[aeiouyàâäéèêëíìîïóòôöúùûüåæø]/iu.test(ch))
+            : nLetters(ch + rest) >= 1;
+          if (part && ctx.measureText(part + ch + hy).width > limit && okBreak) {
             lines.push(part + (/\p{L}$/u.test(part) ? hy : '')); part = ch;
           } else part += ch;
         });

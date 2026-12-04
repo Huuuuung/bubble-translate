@@ -70,4 +70,4 @@ Same as v0.2, plus one new first screenshot of the setup page (`store/out/<lang>
 
 ## Edge Add-ons (Microsoft Partner Center)
 
-The same zip (`dist/bubble-translate-0.3.1.zip`) works in Edge unchanged. Paste the same descriptions. Category: Productivity. Privacy policy URL and permission notes: as in `listing.md`. The rating box links to the Chrome store; that's fine for Edge users too (they can rate there or ignore it).
+The same zip (`dist/bubble-translate-0.3.2.zip`) works in Edge unchanged. Paste the same descriptions. Category: Productivity. Privacy policy URL and permission notes: as in `listing.md`. The rating box links to the Chrome store; that's fine for Edge users too (they can rate there or ignore it).

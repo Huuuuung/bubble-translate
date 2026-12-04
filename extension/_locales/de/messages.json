@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Neu hier? Öffne die Einrichtungsanleitung (kostenloser Gemini-Schlüssel in etwa 2 Minuten und eine Beispielseite zum Ausprobieren)"
+  },
+  "optAuto": {
+    "message": "Beim Scrollen oder Umblättern weiter übersetzen"
+  },
+  "optAutoHint": {
+    "message": "Wenn du kurz innehältst, wird der neue Bildschirm von selbst übersetzt. Jeder neue Bildschirm ist eine Anfrage an deinen KI-Anbieter. Drücke erneut die Tastenkombination oder Esc, um zu stoppen."
+  },
+  "toastAutoOn": {
+    "message": "Auto-Modus ist an: Lies weiter, und jeder neue Bildschirm wird übersetzt. Drücke Alt+Shift+J oder Esc, um zu stoppen."
+  },
+  "toastAutoOff": {
+    "message": "Auto-Modus gestoppt."
   }
 }

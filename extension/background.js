@@ -18,10 +18,12 @@ const DEFAULTS = {
   cuBase: '', cuKey: '', cuModel: '',
   target: defaultTarget(),
   thinking: false,
+  auto: false,
 };
 const cfg = async () => ({ ...DEFAULTS, ...(await chrome.storage.local.get(null)) });
 
-async function trigger(tab) {
+// again: auto mode asking for the next screen after the reader scrolled or turned the page.
+async function trigger(tab, again = false) {
   const t0 = Date.now();
   if (!tab || !tab.id) [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   // Our own welcome page can't take content scripts; it translates its sample page itself.
@@ -33,7 +35,11 @@ async function trigger(tab) {
     return;
   }
   const state = await chrome.tabs.sendMessage(tab.id, { type: 'state' });
-  if (state && (state.active || state.busy)) {
+  if (again) {
+    // Only the tab the reader is looking at: the screenshot is of whatever tab is in front.
+    const [front] = await chrome.tabs.query({ active: true, windowId: tab.windowId });
+    if (!state || !state.following || state.active || state.busy || !front || front.id !== tab.id) return;
+  } else if (state && (state.active || state.busy || state.following)) {
     await chrome.tabs.sendMessage(tab.id, { type: 'clear' });
     return;
   }
@@ -54,7 +60,7 @@ async function trigger(tab) {
     await new Promise((r) => setTimeout(r, 700));
     shot = await chrome.tabs.captureVisibleTab(tab.windowId, { format: 'png' });
   }
-  chrome.tabs.sendMessage(tab.id, { type: 'run', shot, t0 });
+  chrome.tabs.sendMessage(tab.id, { type: 'run', shot, t0, auto: !!c.auto });
 }
 
 chrome.commands.onCommand.addListener((cmd, tab) => { if (cmd === 'translate-view') trigger(tab); });
@@ -78,8 +84,15 @@ async function countSuccess() {
 chrome.action.onClicked.addListener((tab) => trigger(tab));
 
 chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
+  if (msg.type === 'again' && _sender.tab) {
+    trigger(_sender.tab, true).catch((e) => {
+      chrome.tabs.sendMessage(_sender.tab.id, { type: 'clear' }).catch(() => {});
+      chrome.tabs.sendMessage(_sender.tab.id, { type: 'toast', text: t('toastError', e.message || e), error: true }).catch(() => {});
+    });
+    return;
+  }
   if (msg.type === 'translate') {
-    cfg().then((c) => translate(msg).then(
+    cfg().then((c) => cached(c, msg).then(
       (items) => reply({ items, thinking: !!c.thinking }),
       (e) => reply({ error: friendly(e, c.provider) })));
     return true;
@@ -185,6 +198,21 @@ async function chatCompletions(c, imgs, text) {
     if (Array.isArray(content)) content = content.map((p) => p.text || '').join('');
     return content;
   }
+}
+
+// The same screen asked for twice (auto mode after a click that didn't turn the page, or pressing
+// the shortcut again) is answered from memory instead of paying the provider again. Kept only while
+// the browser keeps this worker alive; nothing is written to disk.
+const CACHE = new Map();
+async function cached(c, msg) {
+  const model = c.provider === 'gemini' ? c.gmModel : c.provider === 'custom' ? c.cuBase + c.cuModel : c.dsModel;
+  const raw = new TextEncoder().encode([c.provider, model, c.target, msg.marked || '', msg.image].join('|'));
+  const key = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', raw)), (b) => b.toString(16).padStart(2, '0')).join('');
+  if (CACHE.has(key)) return CACHE.get(key);
+  const items = await translate(msg);
+  CACHE.set(key, items);
+  if (CACHE.size > 40) CACHE.delete(CACHE.keys().next().value);
+  return items;
 }
 
 async function translate({ image, marked, title }) {

@@ -86,4 +86,4 @@ Press one key on any manga page: Bubble Translate finds the speech bubbles, wipe
 - First comment: the HN comment above.
 
 ## 5. Edge Add-ons (Microsoft Partner Center)
-Needs a Microsoft account to register (free). Upload `dist/bubble-translate-0.3.1.zip` unchanged, paste the descriptions from `store/descriptions/`, privacy and permission notes from `listing.md`. Details in `listing_v0.3.md`.
+Needs a Microsoft account to register (free). Upload `dist/bubble-translate-0.3.2.zip` unchanged, paste the descriptions from `store/descriptions/`, privacy and permission notes from `listing.md`. Details in `listing_v0.3.md`.

@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Nowy tutaj? Otwórz przewodnik konfiguracji (darmowy klucz Gemini w około 2 minuty i przykładowa strona do wypróbowania)"
+  },
+  "optAuto": {
+    "message": "Tłumacz na bieżąco podczas przewijania lub zmiany strony"
+  },
+  "optAutoHint": {
+    "message": "Gdy zatrzymasz się na chwilę, nowy ekran zostanie przetłumaczony sam. Każdy nowy ekran to jedno zapytanie do Twojego dostawcy AI. Naciśnij ponownie skrót lub Esc, aby zatrzymać."
+  },
+  "toastAutoOn": {
+    "message": "Tryb automatyczny jest włączony: czytaj dalej, a każdy nowy ekran zostanie przetłumaczony. Naciśnij Alt+Shift+J lub Esc, aby zatrzymać."
+  },
+  "toastAutoOff": {
+    "message": "Tryb automatyczny zatrzymany."
   }
 }

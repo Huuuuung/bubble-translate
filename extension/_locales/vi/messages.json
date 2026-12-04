@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Mới sử dụng? Mở hướng dẫn cài đặt (khóa Gemini miễn phí trong khoảng 2 phút, và trang mẫu để thử)"
+  },
+  "optAuto": {
+    "message": "Tiếp tục dịch khi tôi cuộn hoặc lật trang"
+  },
+  "optAutoHint": {
+    "message": "Khi bạn dừng lại một chút, màn hình mới sẽ tự động được dịch. Mỗi màn hình mới là một yêu cầu gửi đến nhà cung cấp AI của bạn. Nhấn lại phím tắt, hoặc Esc, để dừng."
+  },
+  "toastAutoOn": {
+    "message": "Chế độ tự động đang bật: cứ đọc tiếp, mỗi màn hình mới sẽ được dịch. Nhấn Alt+Shift+J hoặc Esc để dừng."
+  },
+  "toastAutoOff": {
+    "message": "Đã dừng chế độ tự động."
   }
 }

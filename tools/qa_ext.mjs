@@ -31,6 +31,12 @@ const check = (label, ok, detail = '') => { if (!ok) bad++; console.log((ok ? ' 
 
 // A plain "manga reader" page on localhost with one of the repo's original demo pages.
 const server = http.createServer((req, res) => {
+  if (req.url.startsWith('/page1.jpg')) { res.writeHead(200, { 'content-type': 'image/jpeg' }); return fs.createReadStream(path.join(DEMO, 'page_1.jpg')).pipe(res); }
+  // A long-strip reader: two pages one under the other, for auto mode.
+  if (req.url.startsWith('/strip')) {
+    res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' });
+    return res.end('<!doctype html><title>Strip</title><body style="margin:0;background:#222"><img src="/page.jpg" style="display:block;width:560px;margin:0 auto"><img src="/page1.jpg" style="display:block;width:560px;margin:0 auto">');
+  }
   if (req.url.startsWith('/page.jpg')) { res.writeHead(200, { 'content-type': 'image/jpeg' }); return fs.createReadStream(path.join(DEMO, 'page_2.jpg')).pipe(res); }
   res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' });
   res.end('<!doctype html><title>Reader</title><body style="margin:0;background:#222;display:grid;place-items:center;min-height:100vh"><img src="/page.jpg" style="height:96vh">');
@@ -149,9 +155,55 @@ if (LIVE) {
     if (store) await store.close();
   }
 
-  console.log('3. error messages');
+  console.log('3. auto mode on a long strip');
+  await sw.evaluate(() => chrome.storage.local.set({ auto: true }));
+  const STRIP = READER + 'strip';
+  const strip = await ctx.newPage();
+  await strip.goto(STRIP);
+  await strip.waitForLoadState('load');
+  await strip.bringToFront();
+  await sleep(500);
+  const overlayOn = () => strip.evaluate(() => !!document.querySelector('[data-bubble-translate="overlay"]'));
+  await sw.evaluate(async (url) => { const [tab] = await chrome.tabs.query({ url }); await trigger(tab); }, STRIP);
+  await strip.waitForSelector('[data-bubble-translate="overlay"]', { timeout: 60000, state: 'attached' }).catch(() => {});
+  const onToast = await strip.evaluate(() => document.querySelector('[data-bubble-translate="toast"]')?.textContent || '');
+  check('auto: first screen translated, mode announced', (await overlayOn()) && /Auto|自动/.test(onToast), onToast);
+  await strip.mouse.move(640, 450);
+  await strip.mouse.wheel(0, 700);
+  await sleep(300);
+  check('auto: scrolling clears the old translation', !(await overlayOn()));
+  await strip.waitForSelector('[data-bubble-translate="overlay"]', { timeout: 60000, state: 'attached' }).catch(() => {});
+  const y = await strip.evaluate(() => scrollY);
+  check('auto: the next screen is translated without a key press', (await overlayOn()) && y > 300, 'scrollY ' + y);
+  await strip.screenshot({ path: path.join(shots, `auto_${LOCALE}.png`) });
+  await strip.keyboard.press('Escape');
+  await sleep(300);
+  const offToast = await strip.evaluate(() => document.querySelector('[data-bubble-translate="toast"]')?.textContent || '');
+  await strip.mouse.wheel(0, -500);
+  await sleep(2500);
+  check('auto: Esc stops it', !(await overlayOn()) && /stopped|停止/.test(offToast), offToast);
+  await sw.evaluate(() => chrome.storage.local.set({ auto: false }));
+  await strip.close();
+
+  console.log('4. the same screen twice is answered from memory');
+  await reader.bringToFront();
+  if (await reader.evaluate(() => !!document.querySelector('[data-bubble-translate="overlay"]'))) { await trigger(); await sleep(1200); }
+  let calls = 0;
+  const count = (req) => { if (req.url().startsWith('https://api.deepseek.com/')) calls++; };
+  ctx.on('request', count);
+  for (let i = 0; i < 2; i++) {
+    await reader.evaluate(() => delete document.documentElement.dataset.bubbleTranslateTiming);
+    await trigger();
+    await reader.waitForFunction(() => document.documentElement.dataset.bubbleTranslateTiming, null, { timeout: 60000 }).catch(() => {});
+    await trigger(); await sleep(1200);
+  }
+  ctx.off('request', count);
+  check('second run of the same screen costs nothing', calls === 0, calls + ' calls (page was already translated in part 2)');
+
+  console.log('5. error messages');
   for (const [status, body, want] of [[402, { error: { message: 'Insufficient Balance' } }, /balance|余额/], [429, { error: { message: 'Rate limit reached' } }, /limiting|限流/]]) {
     fake = { status, body };
+    await sw.evaluate(() => CACHE.clear()); // a remembered answer would hide the error
     await reader.bringToFront();
     if (await reader.evaluate(() => !!document.querySelector('[data-bubble-translate="overlay"]'))) { await trigger(); await sleep(1200); }
     await sleep(1200);

@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Nuovo qui? Apri la guida alla configurazione (chiave Gemini gratuita in circa 2 minuti, e una pagina di esempio da provare)"
+  },
+  "optAuto": {
+    "message": "Continua a tradurre mentre scorro o cambio pagina"
+  },
+  "optAutoHint": {
+    "message": "Quando ti fermi un momento, la nuova schermata viene tradotta da sola. Ogni nuova schermata è una richiesta al tuo provider AI. Premi di nuovo la scorciatoia, o Esc, per fermarti."
+  },
+  "toastAutoOn": {
+    "message": "La modalità automatica è attiva: continua a leggere e ogni nuova schermata viene tradotta. Premi Alt+Shift+J o Esc per fermarti."
+  },
+  "toastAutoOff": {
+    "message": "Modalità automatica fermata."
   }
 }

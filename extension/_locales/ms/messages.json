@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Baru di sini? Buka panduan persediaan (kunci Gemini percuma dalam kira-kira 2 minit, dan halaman contoh untuk dicuba)"
+  },
+  "optAuto": {
+    "message": "Terus terjemah semasa saya tatal atau tukar halaman"
+  },
+  "optAutoHint": {
+    "message": "Apabila anda berhenti seketika, skrin baharu diterjemah secara automatik. Setiap skrin baharu ialah satu permintaan kepada penyedia AI anda. Tekan pintasan sekali lagi, atau Esc, untuk berhenti."
+  },
+  "toastAutoOn": {
+    "message": "Mod auto dihidupkan: teruskan membaca, dan setiap skrin baharu akan diterjemah. Tekan Alt+Shift+J atau Esc untuk berhenti."
+  },
+  "toastAutoOff": {
+    "message": "Mod auto dihentikan."
   }
 }

@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "新手嗎？開啟設定指南（免費 Gemini 金鑰約 2 分鐘，並附範例頁面供試用）"
+  },
+  "optAuto": {
+    "message": "捲動或翻頁時持續翻譯"
+  },
+  "optAutoHint": {
+    "message": "當你停下來一下，新畫面就會自動翻譯。每個新畫面都是一次對你的 AI 供應商的請求。再按一次快捷鍵或按 Esc 即可停止。"
+  },
+  "toastAutoOn": {
+    "message": "自動模式已開啟：繼續閱讀，每個新畫面都會被翻譯。按 Alt+Shift+J 或 Esc 即可停止。"
+  },
+  "toastAutoOff": {
+    "message": "自動模式已停止。"
   }
 }

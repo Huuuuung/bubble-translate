@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Bago ka pa lang? Buksan ang setup guide (libreng Gemini key sa mga 2 minuto, at isang sample page na masusubukan)"
+  },
+  "optAuto": {
+    "message": "Magpatuloy sa pagsasalin habang nag-i-scroll o naglilipat ng pahina"
+  },
+  "optAutoHint": {
+    "message": "Kapag huminto ka sandali, kusang isinasalin ang bagong screen. Bawat bagong screen ay isang request sa iyong AI provider. Pindutin muli ang shortcut, o Esc, para huminto."
+  },
+  "toastAutoOn": {
+    "message": "Naka-on ang auto mode: magpatuloy sa pagbabasa, at isinasalin ang bawat bagong screen. Pindutin ang Alt+Shift+J o Esc para huminto."
+  },
+  "toastAutoOff": {
+    "message": "Huminto ang auto mode."
   }
 }

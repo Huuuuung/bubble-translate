@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "New here? Open the setup guide (free Gemini key in about 2 minutes, and a sample page to try)"
+  },
+  "optAuto": {
+    "message": "Keep translating as I scroll or turn the page"
+  },
+  "optAutoHint": {
+    "message": "When you stop for a moment, the new screen is translated by itself. Each new screen is one request to your AI provider. Press the shortcut again, or Esc, to stop."
+  },
+  "toastAutoOn": {
+    "message": "Auto mode is on: keep reading, and each new screen gets translated. Press Alt+Shift+J or Esc to stop."
+  },
+  "toastAutoOff": {
+    "message": "Auto mode stopped."
   }
 }

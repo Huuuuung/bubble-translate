@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "第一次用？打开上手指南（约 2 分钟拿到免费的 Gemini key，还有示例页可以试）"
+  },
+  "optAuto": {
+    "message": "滚动或翻页时自动接着翻译"
+  },
+  "optAutoHint": {
+    "message": "停下来一会儿，新的一屏就会自动翻译。每一屏都会向你的 AI 服务商发一次请求。再按一次快捷键或 Esc 就停止。"
+  },
+  "toastAutoOn": {
+    "message": "自动模式已开：接着往下看，每一屏都会自动翻译。按 Alt+Shift+J 或 Esc 停止。"
+  },
+  "toastAutoOff": {
+    "message": "自动模式已停止。"
   }
 }

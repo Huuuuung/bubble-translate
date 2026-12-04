@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Baru di sini? Buka panduan pengaturan (kunci Gemini gratis dalam sekitar 2 menit, dan halaman contoh untuk dicoba)"
+  },
+  "optAuto": {
+    "message": "Terus terjemahkan saat saya menggulir atau membalik halaman"
+  },
+  "optAutoHint": {
+    "message": "Saat Anda berhenti sejenak, layar baru diterjemahkan sendiri. Setiap layar baru adalah satu permintaan ke penyedia AI Anda. Tekan pintasan lagi, atau Esc, untuk berhenti."
+  },
+  "toastAutoOn": {
+    "message": "Mode otomatis aktif: terus baca, dan setiap layar baru akan diterjemahkan. Tekan Alt+Shift+J atau Esc untuk berhenti."
+  },
+  "toastAutoOff": {
+    "message": "Mode otomatis dihentikan."
   }
 }

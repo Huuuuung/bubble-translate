@@ -3,7 +3,7 @@ const DEFAULTS = {
   provider: 'deepseek', dsKey: '', dsModel: 'deepseek-flash',
   gmKey: '', gmModel: 'gemini-flash-latest',
   cuBase: '', cuKey: '', cuModel: '',
-  target: chrome.i18n.getUILanguage().toLowerCase().startsWith('zh') ? '简体中文' : 'English', thinking: false,
+  target: chrome.i18n.getUILanguage().toLowerCase().startsWith('zh') ? '简体中文' : 'English', thinking: false, auto: false,
 };
 const $ = (id) => document.getElementById(id);
 const FIELDS = ['provider', 'dsKey', 'dsModel', 'gmKey', 'gmModel', 'cuBase', 'cuKey', 'cuModel', 'target'];
@@ -40,6 +40,7 @@ async function load() {
   const c = { ...DEFAULTS, ...(await chrome.storage.local.get(null)) };
   for (const f of FIELDS) $(f).value = c[f];
   $('thinking').checked = !!c.thinking;
+  $('auto').checked = !!c.auto;
   showProvider();
 }
 
@@ -47,6 +48,7 @@ async function save() {
   const c = {};
   for (const f of FIELDS) c[f] = $(f).value.trim();
   c.thinking = $('thinking').checked;
+  c.auto = $('auto').checked;
   if (c.provider === 'custom') {
     try {
       c.cuBase = (await askHost()).base;

@@ -70,13 +70,34 @@
     setTimeout(() => box.remove(), 20000);
   }
 
+  // Auto mode (an option): after the reader scrolls or turns the page and then stays put for a
+  // moment, the new screen is translated without another key press. The shortcut or Esc stops it.
+  const SETTLE_MS = 900;
+  let follow = false, settleTimer = 0;
+  function stopFollow(say) {
+    const was = follow;
+    follow = false; clearTimeout(settleTimer);
+    if (was && say) toast(t('toastAutoOff'), { ms: 2000 });
+  }
+  function settleThenAgain() {
+    clearTimeout(settleTimer);
+    settleTimer = setTimeout(() => {
+      if (!follow || overlay) return;
+      // A cancelled request may still be on its way back, or the tab is in the background: wait.
+      if (busy || document.visibilityState !== 'visible') { settleThenAgain(); return; }
+      chrome.runtime.sendMessage({ type: 'again' }).catch(() => stopFollow(false));
+    }, SETTLE_MS);
+  }
+
   function onInput(e) {
     // Holding the shortcut's modifier keys shouldn't count as "the reader moved on".
     if (e && e.type === 'keydown' && ['Alt', 'Shift', 'Control', 'Meta'].includes(e.key)) return;
     // Clicks on the rating box are not the reader moving on.
     if (e && e.target && e.target.closest && e.target.closest('[data-bubble-translate="rate"]')) return;
+    if (e && e.type === 'keydown' && e.key === 'Escape') { stopFollow(true); clear(); return; }
     if (busy) cancelled = true;
     clear();
+    if (follow) { listen(true); settleThenAgain(); }
   }
   function listen(on) {
     for (const ev of INPUT_EVENTS) (on ? window.addEventListener : window.removeEventListener).call(window, ev, onInput, true);
@@ -85,7 +106,7 @@
     if (overlay) { overlay.remove(); overlay = null; }
     removeStale();
     listen(false);
-    if (busy) { cancelled = true; toast(t('toastCancelled'), { ms: 1200 }); } else hideToast();
+    if (busy) { cancelled = true; if (!follow) toast(t('toastCancelled'), { ms: 1200 }); } else if (!follow) hideToast();
   }
 
   // Big visible images / canvases are the manga pages. Falls back to the whole viewport.
@@ -134,7 +155,9 @@
     return { image, marked: c.toDataURL('image/jpeg', 0.9) };
   }
 
-  async function run(shotUrl, tStart) {
+  async function run(shotUrl, tStart, auto) {
+    const first = auto && !follow;
+    follow = !!auto;
     busy = true; cancelled = false;
     listen(true);
     const tRun = Date.now();
@@ -183,7 +206,8 @@
       const think = results.some((r) => r && r.thinking);
       const detail = `${t('tCapture')} ${s(tRun - t0)} · ${t('tDetect')} ${s(tModel - tRun)} · ${t('tModel')} ${s(tDraw - tModel)} · ${t('tDraw')} ${s(tEnd - tDraw)}${think ? ' · ' + t('tThinking') : ''}`;
       document.documentElement.dataset.bubbleTranslateTiming = `${s(tEnd - t0)}s | ${detail}`;
-      toast(n ? t('toastDone', n, s(tEnd - t0), detail) : t('toastNone'), { ms: 5000, error: !n });
+      if (first) toast(t('toastAutoOn'), { ms: 6000 });
+      else toast(n ? t('toastDone', n, s(tEnd - t0), detail) : t('toastNone'), { ms: follow ? 2500 : 5000, error: !n });
       if (n) chrome.runtime.sendMessage({ type: 'ranOk' }).then((r) => { if (r && r.ask) setTimeout(askRating, 5200); }).catch(() => {});
     } finally {
       busy = false;
@@ -194,15 +218,15 @@
     if (msg.type === 'state') {
       // Clear leftovers before the screenshot is taken, and wait for the page to repaint without them.
       const removed = removeStale();
-      const send = () => reply({ active: !!overlay, busy });
+      const send = () => reply({ active: !!overlay, busy, following: follow });
       if (!removed) { send(); return; }
       requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(send, 50)));
       return true;
     }
-    if (msg.type === 'clear') { clear(); reply({}); return; }
+    if (msg.type === 'clear') { const was = follow; stopFollow(false); clear(); if (was) toast(t('toastAutoOff'), { ms: 2000 }); reply({}); return; }
     if (msg.type === 'toast') { toast(msg.text, { error: msg.error, ms: 4000 }); reply({}); return; }
     if (msg.type === 'run') {
-      run(msg.shot, msg.t0).catch((e) => { listen(false); toast(t('toastError', e.message || e), { error: true, ms: 8000 }); });
+      run(msg.shot, msg.t0, msg.auto).catch((e) => { stopFollow(false); listen(false); toast(t('toastError', e.message || e), { error: true, ms: 8000 }); });
       reply({});
     }
   });

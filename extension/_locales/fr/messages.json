@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "Nouveau ici ? Ouvrez le guide de configuration (clé Gemini gratuite en environ 2 minutes, et une page d'exemple à essayer)"
+  },
+  "optAuto": {
+    "message": "Continuer à traduire quand je fais défiler ou tourne la page"
+  },
+  "optAutoHint": {
+    "message": "Quand vous vous arrêtez un instant, le nouvel écran est traduit tout seul. Chaque nouvel écran est une requête envoyée à votre fournisseur d'IA. Appuyez à nouveau sur le raccourci, ou sur Échap, pour arrêter."
+  },
+  "toastAutoOn": {
+    "message": "Le mode auto est activé : continuez à lire, et chaque nouvel écran est traduit. Appuyez sur Alt+Shift+J ou sur Échap pour arrêter."
+  },
+  "toastAutoOff": {
+    "message": "Mode auto arrêté."
   }
 }

@@ -369,5 +369,17 @@
   },
   "optGuide": {
     "message": "¿Eres nuevo? Abre la guía de configuración (clave gratuita de Gemini en unos 2 minutos, y una página de muestra para probar)"
+  },
+  "optAuto": {
+    "message": "Seguir traduciendo al desplazarte o pasar de página"
+  },
+  "optAutoHint": {
+    "message": "Cuando te detienes un momento, la nueva pantalla se traduce sola. Cada pantalla nueva es una solicitud a tu proveedor de IA. Pulsa el atajo otra vez, o Esc, para detenerte."
+  },
+  "toastAutoOn": {
+    "message": "El modo automático está activado: sigue leyendo y cada pantalla nueva se traduce. Pulsa Alt+Shift+J o Esc para detenerte."
+  },
+  "toastAutoOff": {
+    "message": "Modo automático detenido."
   }
 }
