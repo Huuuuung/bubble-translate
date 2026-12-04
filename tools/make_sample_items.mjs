@@ -17,7 +17,7 @@ const { chromium } = require('patchright');
 const EXE = path.join(os.homedir(), 'AppData/Local/ms-playwright/chromium-1248/chrome-win64/chrome.exe');
 const here = path.dirname(fileURLToPath(import.meta.url));
 const EXT = path.resolve(here, '../extension');
-const OUT = path.join(EXT, 'sample/items.json');
+const OUT = process.env.BT_ITEMS_OUT || path.join(EXT, 'sample/items.json');
 const shots = process.argv[2];
 if (shots) fs.mkdirSync(shots, { recursive: true });
 const RENDER = process.argv.includes('--render');
