@@ -242,10 +242,10 @@
     "message": "That's what it does on any manga site. To do it live, it needs a key from an AI provider (step 2)."
   },
   "w2Title": {
-    "message": "Get a free key (about 2 minutes)"
+    "message": "Get a key (about 2 minutes)"
   },
   "w2Body": {
-    "message": "The extension has no server: it sends the page straight to an AI model you choose, with your own key. Google Gemini has a free tier, so you can start without paying."
+    "message": "The extension has no server: it sends the page straight to an AI model you choose, with your own key. Google Gemini has a free tier with a daily request limit, enough to try it and read a few chapters without paying. (Gemini isn't available in mainland China: use DeepSeek, below. It needs a small top-up, and two pages cost less than a cent.)"
   },
   "w2Step1": {
     "message": "Open Google AI Studio and sign in with a Google account:"

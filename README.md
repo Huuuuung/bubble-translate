@@ -5,7 +5,7 @@
 <p align="center">Translate manga on any web page with <b>your own</b> API key: DeepSeek, Gemini, or any OpenAI-compatible API.<br>
 About 4 seconds and a fraction of a cent for two pages. No server, no subscription.</p>
 
-<p align="center"><a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><a href="https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc"><b>Chrome Web Store</b></a> · <a href="docs/get-a-key.md">Get a key</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <p align="center"><img src="demo/before-after.jpg" width="820"></p>
 <p align="center"><sub>Demo pages are original art made for this repo. Left: original. Right: Bubble Translate, DeepSeek, about 4 s.</sub></p>
@@ -30,14 +30,17 @@ Turn the page, scroll, or press the shortcut again to get the original back.
 
 ## Install
 
-Not on the Chrome Web Store yet. Load it unpacked:
+**[Add to Chrome from the Chrome Web Store](https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc)** (also works in Edge, Brave and other Chromium browsers).
+
+A setup page opens after install: try it on a sample page without a key, then get a key in about two minutes. Gemini has a free tier; in mainland China use DeepSeek. Step by step: **[docs/get-a-key.md](docs/get-a-key.md)**.
+
+<details><summary>Or load it from source</summary>
 
 1. Download this repo (Code → Download ZIP) and unzip it.
 2. Open `chrome://extensions`, turn on **Developer mode**.
 3. Click **Load unpacked** and pick the `extension` folder.
-4. Right-click the Bubble Translate icon → **Options**, choose DeepSeek or Gemini, paste your key, press **Test**, then **Save**.
 
-Get a key: [DeepSeek](https://platform.deepseek.com/api_keys) · [Gemini](https://aistudio.google.com/apikey)
+</details>
 
 ### Other models (OpenAI-compatible)
 

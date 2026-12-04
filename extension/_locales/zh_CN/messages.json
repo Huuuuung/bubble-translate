@@ -242,10 +242,10 @@
     "message": "在任何漫画网站上都是这样。要实时翻译，需要一个 AI 服务的 key（第 2 步）。"
   },
   "w2Title": {
-    "message": "免费拿一个 key（约 2 分钟）"
+    "message": "拿一个 key（约 2 分钟）"
   },
   "w2Body": {
-    "message": "插件没有自己的服务器：页面直接发给你选的 AI 模型，用的是你自己的 key。Google Gemini 有免费额度，不花钱也能用。"
+    "message": "插件没有自己的服务器：页面直接发给你选的 AI 模型，用的是你自己的 key。Google Gemini 有免费额度（每天有次数上限），不花钱也能试用、看几话。中国大陆用不了 Gemini，请用下面的 DeepSeek（要先充值，两页不到一分钱）。"
   },
   "w2Step1": {
     "message": "打开 Google AI Studio，用 Google 账号登录："

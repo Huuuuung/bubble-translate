@@ -5,7 +5,7 @@
 <p align="center">用<b>你自己的</b> API key（DeepSeek、Gemini 或任何 OpenAI 兼容接口）翻译任意网页上的漫画。<br>
 两页约 4 秒，花费不到一分钱。没有服务器，不用订阅。</p>
 
-<p align="center"><a href="README.md">English</a></p>
+<p align="center"><a href="https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc"><b>Chrome 应用商店</b></a> · <a href="docs/get-a-key.zh-CN.md">申请 key</a> · <a href="README.md">English</a></p>
 
 <p align="center"><img src="demo/before-after.zh-CN.jpg" width="820"></p>
 <p align="center"><sub>演示页是为本仓库原创的图。左：原图；右：气泡翻译 + DeepSeek，约 4 秒。</sub></p>
@@ -30,14 +30,17 @@
 
 ## 安装
 
-还没上架 Chrome 商店，先用开发者模式加载：
+**[在 Chrome 应用商店安装](https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc)**（Edge、Brave 等 Chromium 浏览器也能用）。
+
+装好后会打开上手页：不用 key 先在示例页上看效果，再花约 2 分钟拿一个 key。Gemini 有免费额度；中国大陆请用 DeepSeek。详细步骤：**[docs/get-a-key.zh-CN.md](docs/get-a-key.zh-CN.md)**。
+
+<details><summary>或者从源码加载</summary>
 
 1. 下载本仓库（Code → Download ZIP）并解压。
 2. 打开 `chrome://extensions`，打开右上角**开发者模式**。
 3. 点**加载已解压的扩展程序**，选 `extension` 文件夹。
-4. 右键 气泡翻译 图标 → **选项**，选 DeepSeek 或 Gemini，粘贴 key，点**测试**，再点**保存**。
 
-申请 key：[DeepSeek](https://platform.deepseek.com/api_keys) · [Gemini](https://aistudio.google.com/apikey)
+</details>
 
 ### 其他模型（OpenAI 兼容接口）
 
