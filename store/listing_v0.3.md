@@ -1,10 +1,10 @@
-# Store listing for v0.3.0 (paste into the Chrome Web Store dashboard, and Edge Add-ons)
+# Store listing for v0.3.1 (paste into the Chrome Web Store dashboard, and Edge Add-ons)
 
 What changed from the v0.2 listing (`listing.md`, still valid for the Privacy and Distribution tabs):
 - The first lines carry the words people search for (manga translator, raw manga, translate manga) and say it works with a free key.
 - New section about the setup page (sample page without a key, free Gemini key).
 - 15 more languages: the name and summary come from `extension/_locales/*/messages.json`; the long descriptions are in `store/descriptions/<locale>.txt`, one per dashboard language.
-- Permissions are unchanged from v0.2 (no new review questions). The package grows from about 51 KB to about 0.9 MB (sample pages for the setup page).
+- Permissions are unchanged from v0.2 (no new review questions). The package grows from about 51 KB to about 0.5 MB (the sample page for the setup page and its translation in 18 languages).
 
 ## Description (English)
 
@@ -70,4 +70,4 @@ Same as v0.2, plus one new first screenshot of the setup page (`store/out/<lang>
 
 ## Edge Add-ons (Microsoft Partner Center)
 
-The same zip (`dist/bubble-translate-0.3.0.zip`) works in Edge unchanged. Paste the same descriptions. Category: Productivity. Privacy policy URL and permission notes: as in `listing.md`. The rating box links to the Chrome store; that's fine for Edge users too (they can rate there or ignore it).
+The same zip (`dist/bubble-translate-0.3.1.zip`) works in Edge unchanged. Paste the same descriptions. Category: Productivity. Privacy policy URL and permission notes: as in `listing.md`. The rating box links to the Chrome store; that's fine for Edge users too (they can rate there or ignore it).

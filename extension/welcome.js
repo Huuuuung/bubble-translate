@@ -48,7 +48,6 @@ chrome.commands.getAll().then((cmds) => {
 let shown = false, running = false;
 
 function reset() {
-  $('after').hidden = true;
   $('badge').hidden = true;
   document.querySelector('#viewer canvas')?.remove();
   shown = false;
@@ -65,7 +64,9 @@ function loadImage(src) {
 }
 
 // Same steps as content.js on a web page, with the sample image as the "screenshot".
-async function live() {
+let prepared;
+async function prepare() {
+  if (prepared) return prepared;
   const img = await loadImage('sample/page.webp');
   const shot = document.createElement('canvas');
   shot.width = img.naturalWidth; shot.height = img.naturalHeight;
@@ -77,34 +78,51 @@ async function live() {
     const cx = (q.x0 + q.x1) / 2, cy = (q.y0 + q.y1) / 2;
     return cx > b.x0 && cx < b.x1 && cy > b.y0 && cy < b.y1;
   }));
+  prepared = { shot, rect, bubbles, blocks };
+  return prepared;
+}
+
+// Lettering sizes are in screen pixels, like on a web page: the sample is shown smaller than its
+// own size, so the renderer is told how many image pixels make one screen pixel. (Bubble finding
+// stays at 1, so the saved answers' bubble numbers still match.)
+const textScale = (p) => Math.min(2.4, Math.max(1, p.shot.width / Math.max(320, $('viewer').clientWidth)));
+
+function paint(p, items, reveal) {
+
+  const painted = BubbleTranslate.render(p.shot, [{ rect: p.rect, bubbles: p.bubbles, blocks: p.blocks, items }], { k: textScale(p) });
+  if (reveal) { painted.style.transition = 'clip-path .9s ease-out'; painted.style.clipPath = 'inset(0 0 100% 0)'; }
+  $('viewer').insertBefore(painted, $('scan'));
+  if (reveal) { void painted.offsetWidth; painted.style.clipPath = 'inset(0 0 0 0)'; }
+}
+
+async function live() {
+  const p = await prepare();
   const c = document.createElement('canvas');
-  c.width = shot.width; c.height = shot.height;
+  c.width = p.shot.width; c.height = p.shot.height;
   const ctx = c.getContext('2d');
-  ctx.drawImage(shot, 0, 0);
+  ctx.drawImage(p.shot, 0, 0);
   const image = c.toDataURL('image/jpeg', 0.9);
   let marked;
-  if (bubbles.length) { BubbleTranslate.markBubbles(ctx, bubbles, rect, 1); marked = c.toDataURL('image/jpeg', 0.9); }
+  if (p.bubbles.length) { BubbleTranslate.markBubbles(ctx, p.bubbles, p.rect, 1); marked = c.toDataURL('image/jpeg', 0.9); }
   const t0 = Date.now();
   const [res] = await Promise.all([
     chrome.runtime.sendMessage({ type: 'translate', image, marked, title: 'Bubble Translate sample' }),
     scan(),
   ]);
   if (res.error) throw new Error(res.error);
-  const painted = BubbleTranslate.render(shot, [{ rect, bubbles, blocks, items: res.items }], { k: 1 });
-  $('viewer').appendChild(painted);
+  paint(p, res.items);
   chrome.runtime.sendMessage({ type: 'ranOk' });
   return { n: res.items.length, s: ((Date.now() - t0) / 1000).toFixed(1) };
 }
 
+// Without a key: the model's answer for this page, saved earlier for each target language
+// (sample/items.json), painted by the same renderer. Unknown target languages fall back to English.
+let saved;
 async function sample() {
-  const zh = ui.startsWith('zh');
-  const after = $('after');
-  after.src = zh ? 'sample/page_zh.webp' : 'sample/page_en.webp';
-  await after.decode().catch(() => {});
-  after.style.clipPath = 'inset(0 0 100% 0)';
-  after.hidden = false;
-  void after.offsetWidth;
-  after.style.clipPath = 'inset(0 0 0 0)';
+  saved = saved || await (await fetch('sample/items.json')).json();
+  const target = (await cfg()).target;
+  const p = await prepare();
+  paint(p, saved[target] || saved.English, true);
   await scan();
   $('badge').textContent = t('w1BadgeSample');
   $('badge').hidden = false;

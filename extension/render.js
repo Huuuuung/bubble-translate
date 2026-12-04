@@ -8,7 +8,7 @@
   // version, and the new one must replace it.
   const root = typeof window !== 'undefined' ? window : globalThis;
   const FONT = '"Microsoft YaHei","PingFang SC","Noto Sans SC","Source Han Sans SC",sans-serif';
-  const NO_LINE_START = '，。！？、…）」』”’,.!?)~～ー－-';
+  const NO_LINE_START = '，。！？、…）」』”’,.!?)~～ー－-،؟؛';
   const THR = 200; // luminance that counts as "white paper"
 
   const lum = (d, i) => (d[i] * 299 + d[i + 1] * 587 + d[i + 2] * 114) / 1000;
@@ -178,13 +178,25 @@
   }
 
   // ---------- text layout ----------
-  // CJK breaks between any two characters; other scripts (English etc.) break between words.
-  const CJK = '\u2E80-\u9FFF\u3000-\u303F\uAC00-\uD7AF\uFF00-\uFFEF';
+  // Chinese and Japanese break between any two characters; other scripts break between words.
+  // Korean is written with spaces between words, so it keeps them and breaks there like English.
+  // Thai, Lao, Khmer and Burmese have no spaces: the browser's word segmenter finds the breaks.
+  const CJK = '\u2E80-\u9FFF\u3000-\u303F\uFF00-\uFFEF';
   const TOKEN = new RegExp(`[^\\s${CJK}]+|\\s+|[\\s\\S]`, 'gu');
+  const NOSPACE = /[\u0E00-\u0EFF\u1000-\u109F\u1780-\u17FF]/u;
+  const seg = (gran) => { try { return new Intl.Segmenter(undefined, { granularity: gran }); } catch { return null; } };
+  const WORDS = seg('word'), GRAPHEMES = seg('grapheme');
+  const tokens = (text) => (text.match(TOKEN) || []).flatMap((t) =>
+    NOSPACE.test(t) && WORDS ? [...WORDS.segment(t)].map((x) => x.segment) : [t]);
+  // Letters a word may be broken into: whole graphemes, so a Thai vowel mark stays on its consonant.
+  const letters = (t) => GRAPHEMES ? [...GRAPHEMES.segment(t)].map((x) => x.segment) : [...t];
+  // Only Chinese and Japanese are ever set vertically; text in other scripts stays horizontal.
+  const canVertical = (text) => /[\u3040-\u30FF\u3400-\u9FFF]/u.test(text)
+    && !/[A-Za-z\u00C0-\u024F\u0400-\u04FF\uAC00-\uD7AF\u0600-\u06FF\u0E00-\u0EFF]{2}/u.test(text);
+  const horizontalOnly = (text) => /\p{L}{2}/u.test(text) && !canVertical(text);
   // Outside any bubble, a short run of katakana and long marks (ザーッ, ドドド) is a sound effect
   // drawn into the art. The model sometimes returns one anyway; leave it alone.
   const SFX = /^[゠-ヿｦ-ﾟ〜～~ー―－・…！!？?s]{1,8}$/u;
-  const isLatin = (text) => /[A-Za-z\u00C0-\u024F\u0400-\u04FF]{2}/.test(text);
   function layout(ctx, text, w, h, size) {
     ctx.font = `600 ${size}px ${FONT}`;
     const lines = [];
@@ -194,15 +206,35 @@
         lines.push(line.trimEnd()); line = tok.trimStart();
       } else line += tok;
     };
-    for (const tok of text.match(TOKEN) || []) {
-      // A word too long for the box on its own gets broken by letter rather than sticking out.
-      if (tok.length > 1 && ctx.measureText(tok).width > w) { split = true; for (const ch of tok) push(ch); }
-      else push(tok);
+    for (const tok of tokens(text)) {
+      // A word too long for the box on its own gets broken by letter rather than sticking out. It
+      // starts on a line of its own, and in alphabets that hyphenate each broken piece ends in "-".
+      if (tok.length > 1 && ctx.measureText(tok).width > w) {
+        split = true;
+        const hy = /[\p{Script=Latin}\p{Script=Cyrillic}\p{Script=Greek}]{2}/u.test(tok) ? '-' : '';
+        if (line.trim()) { lines.push(line.trimEnd()); line = ''; }
+        const ls = letters(tok);
+        // Pieces of about equal width, so no lone letter is left over on the last line.
+        const n = Math.ceil(ctx.measureText(tok + hy).width / w);
+        const limit = Math.min(w, ctx.measureText(tok).width / n + ctx.measureText(hy + 'mm').width);
+        let part = '';
+        ls.forEach((ch, i) => {
+          // Never leave only punctuation ("?", "!") for the next line.
+          const rest = ls.slice(i + 1).join('');
+          // and keep a doubled vowel ("oo", "ee") together.
+          if (part && ctx.measureText(part + ch + hy).width > limit && /\p{L}/u.test(ch + rest)
+            && !(hy && ch.toLowerCase() === part.slice(-1).toLowerCase() && /[aeiouyàâäéèêëíìîïóòôöúùûüåæø]/iu.test(ch))) {
+            lines.push(part + (/\p{L}$/u.test(part) ? hy : '')); part = ch;
+          } else part += ch;
+        });
+        line = part;
+      } else push(tok);
     }
     if (line.trim()) lines.push(line.trimEnd());
     const lh = size * 1.18;
     const widest = Math.max(...lines.map((l) => ctx.measureText(l).width));
-    return { lines, lh, ok: !split && lines.length * lh <= h && widest <= w * 1.08 };
+    const fits = lines.length * lh <= h && widest <= w * 1.08;
+    return { lines, lh, fits, ok: !split && fits };
   }
 
   // Vertical text: columns right-to-left, punctuation swapped for its vertical form.
@@ -241,9 +273,17 @@
 
   // Biggest size this text can take in r, and whether vertical fits better.
   function plan(ctx, text, r, minSize, maxSize) {
-    const hz = fit((s) => layout(ctx, text, r.w, r.h, s), minSize, maxSize);
+    let hz = fit((s) => layout(ctx, text, r.w, r.h, s), minSize, maxSize);
+    // Rather than break a word at the smallest size, go a little smaller, unless breaking words keeps
+    // the text clearly bigger (a narrow caption box). Either way it stays "tight", so a wider spot
+    // is still preferred when there is one.
+    if (hz.tight) {
+      const whole = fit((s) => layout(ctx, text, r.w, r.h, s), minSize * 0.6, minSize);
+      const broken = fit((s) => { const l = layout(ctx, text, r.w, r.h, s); return { ...l, ok: l.fits }; }, minSize * 0.6, minSize);
+      hz = { ...(!whole.tight && whole.size >= broken.size * 0.8 ? whole : broken), tight: true };
+    }
     // Horizontal reads best and keeps the page uniform; vertical only when horizontal gets cramped.
-    const vt = r.h > 1.6 * r.w && !isLatin(text) ? fit((s) => vlayout(text, r.w, r.h, s), minSize, maxSize) : null;
+    const vt = r.h > 1.6 * r.w && canVertical(text) ? fit((s) => vlayout(text, r.w, r.h, s), minSize, maxSize) : null;
     // A short line that fits one column reads naturally top to bottom, and horizontal would chop its words.
     const oneCol = vt && !vt.tight && vt.lay.cols.length === 1 && vt.size >= hz.size;
     if (vt && !vt.tight && (hz.tight || oneCol || vt.size > hz.size * 1.4)) return { vertical: true, size: vt.size };
@@ -265,7 +305,10 @@
     }
     const lay = layout(ctx, text, r.w, r.h, size);
     const cx = r.x + r.w / 2, top = r.y + r.h / 2 - (lay.lines.length * lay.lh) / 2 + lay.lh / 2;
+    // Arabic and Hebrew lines read right to left, so a line-end "؟" or "." belongs on the left.
+    ctx.direction = /[֐-ࣿ]/u.test(text) ? 'rtl' : 'ltr';
     lay.lines.forEach((l, i) => ctx.fillText(l, cx, top + i * lay.lh));
+    ctx.direction = 'inherit';
   }
 
   // ---------- fallback for lines outside any detected bubble ----------
@@ -569,7 +612,7 @@
         // Horizontal text in a tall, narrow spot (vertical lettering): make room sideways over blank paper.
         // No white label here: a rectangle would spill over the balloon's curved edge. Only the original
         // lettering is whitened, and the English goes in an area that is blank paper on every row.
-        if (isLatin(tr) && g.x1 - g.x0 < 0.8 * (g.y1 - g.y0)) {
+        if (horizontalOnly(tr) && g.x1 - g.x0 < 0.8 * (g.y1 - g.y0)) {
           // The lettering box can be a pixel short of the glyphs' edges; take a little margin.
           const e = Math.max(2, Math.round(2 * k)), gcy = (g.y0 + g.y1) / 2, hh = (g.y1 - g.y0) * 0.35;
           const g0 = { x0: Math.max(0, g.x0 - e), y0: Math.max(0, g.y0 - e), x1: Math.min(W - 1, g.x1 + e), y1: Math.min(H - 1, g.y1 + e) };

@@ -92,12 +92,13 @@ await welcome.emulateMedia({ colorScheme: 'light' });
 await welcome.setViewportSize({ width: 1280, height: 800 }); // the store's screenshot size
 await welcome.evaluate(() => scrollTo(0, 0));
 await welcome.click('#run');
-await sleep(1800);
-check('sample result shows without a key', await welcome.evaluate(() => !document.getElementById('after').hidden && !document.getElementById('badge').hidden));
+await welcome.waitForFunction(() => !document.getElementById('badge').hidden, null, { timeout: 8000 }).catch(() => {});
+await sleep(300);
+check('sample result shows without a key', await welcome.evaluate(() => !!document.querySelector('#viewer canvas') && !document.getElementById('badge').hidden));
 await welcome.screenshot({ path: path.join(shots, `welcome_sample_${LOCALE}.png`) });
 await welcome.click('#run');
 await sleep(300);
-check('second press restores the original', await welcome.evaluate(() => document.getElementById('after').hidden));
+check('second press restores the original', await welcome.evaluate(() => !document.querySelector('#viewer canvas')));
 
 await welcome.fill('#key', 'hello');
 await welcome.click('#saveKey');
