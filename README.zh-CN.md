@@ -5,7 +5,7 @@
 <p align="center">用<b>你自己的</b> API key（DeepSeek、Gemini 或任何 OpenAI 兼容接口）翻译任意网页上的漫画。<br>
 两页约 4 秒，花费不到一分钱。没有服务器，不用订阅。</p>
 
-<p align="center"><a href="https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc"><b>Chrome 应用商店</b></a> · <a href="docs/get-a-key.zh-CN.md">申请 key</a> · <a href="README.md">English</a></p>
+<p align="center"><a href="https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc"><b>Chrome 应用商店</b></a> · <a href="https://huuuuung.github.io/bubble-translate/zh/">官网</a> · <a href="docs/get-a-key.zh-CN.md">申请 key</a> · <a href="README.md">English</a></p>
 
 <p align="center"><img src="demo/before-after.zh-CN.jpg" width="820"></p>
 <p align="center"><sub>演示页是为本仓库原创的图。左：原图；右：气泡翻译 + DeepSeek，约 4 秒。</sub></p>
