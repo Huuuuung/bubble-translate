@@ -1,11 +1,11 @@
 # Post drafts (for the places that need your login)
 
-Written 2026-12-05 for v0.3.0. Each one is ready to paste. Post one or two a day, not all at once, and stay for an hour to answer comments. Links:
+Written 2026-12-05 for v0.3.x. Each one is ready to paste. Post one or two a day, not all at once, and stay for an hour to answer comments. Links:
 - Store: https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc
 - GitHub: https://github.com/Huuuuung/bubble-translate
 - GIF for posts that take images: `demo/demo.gif` (English), `demo/demo.zh-CN.gif` (Chinese)
 
-Already done without your login (12-05 night): GitHub release v0.3.0, two awesome-list PRs (xyNNN/awesome-chrome #275, taishi-i/awesome-japanese-nlp-resources #41), repo topics and homepage.
+Already done without your login (12-05 night): GitHub releases v0.3.0 and v0.3.1, the website (huuuuung.github.io/bubble-translate), two awesome-list PRs (xyNNN/awesome-chrome #275, taishi-i/awesome-japanese-nlp-resources #41), repo topics and homepage.
 
 ---
 
@@ -86,4 +86,4 @@ Press one key on any manga page: Bubble Translate finds the speech bubbles, wipe
 - First comment: the HN comment above.
 
 ## 5. Edge Add-ons (Microsoft Partner Center)
-Needs a Microsoft account to register (free). Upload `dist/bubble-translate-0.3.0.zip` unchanged, paste the descriptions from `store/descriptions/`, privacy and permission notes from `listing.md`. Details in `listing_v0.3.md`.
+Needs a Microsoft account to register (free). Upload `dist/bubble-translate-0.3.1.zip` unchanged, paste the descriptions from `store/descriptions/`, privacy and permission notes from `listing.md`. Details in `listing_v0.3.md`.
