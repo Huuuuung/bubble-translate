@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>气泡翻译 Bubble Translate – 生肉漫画翻译 Chrome 插件（免费开源）</title>
+<meta name="description" content="在 Chrome 里按一个键翻译生肉漫画：气泡翻译把译文直接排进原来的对话框。免费开源，用 DeepSeek、Gemini 或本地模型。">
+<link rel="canonical" href="https://huuuuung.github.io/bubble-translate/zh/">
+<link rel="alternate" hreflang="en" href="https://huuuuung.github.io/bubble-translate/">
+<link rel="alternate" hreflang="zh-CN" href="https://huuuuung.github.io/bubble-translate/zh/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="气泡翻译：漫画译文直接排进原来的对话框">
+<meta property="og:description" content="按一个键，整页生肉漫画在原来的对话框里变成中文。免费开源，用你自己的 AI key。">
+<meta property="og:image" content="https://huuuuung.github.io/bubble-translate/assets/og_zh.jpg">
+<meta property="og:url" content="https://huuuuung.github.io/bubble-translate/zh/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon-128.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="../assets/icon-128.png" alt="">气泡翻译</a>
+    <nav>
+      <a class="hide-sm" href="#how">怎么用</a>
+      <a class="hide-sm" href="#cost">费用</a>
+      <a class="hide-sm" href="#faq">常见问题</a>
+      <a href="../">English</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>看生肉漫画，译文直接排进原来的对话框</h1>
+      <p class="lead">免费开源的 Chrome 插件。在漫画页按 <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>J</kbd>：它会找出对话框、抹掉原文，把译文按气泡大小排回去，中文保留竖排。</p>
+      <div class="cta">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc">添加到 Chrome（免费）</a>
+        <a class="btn" href="https://github.com/Huuuuung/bubble-translate/blob/main/README.zh-CN.md">GitHub 源码</a>
+      </div>
+      <p class="note">Chrome、Edge 都能用 · DeepSeek、Gemini 或本地模型 · 不用注册我们的账号</p>
+    </div>
+    <div class="demo">
+      <video src="../assets/demo_zh.mp4" poster="../assets/demo_zh_poster.jpg" autoplay muted loop playsinline aria-label="一页日文漫画在原来的对话框里变成中文"></video>
+    </div>
+  </div>
+
+  <section id="how">
+    <h2>怎么用</h2>
+    <p class="sub">从安装到翻译第一页，两分钟。</p>
+    <div class="grid3">
+      <div class="card"><div class="step">1</div><h3>安装</h3><p>装好后会打开上手页，里面有一页示例漫画：什么都不用设置，先按按钮看效果。</p></div>
+      <div class="card"><div class="step">2</div><h3>粘贴 key</h3><p>中国大陆请用 DeepSeek（充一点钱，两页不到一分钱）；其他地区可用 Gemini 免费额度，也能接 OpenAI 兼容接口或 Ollama / LM Studio 本地模型。<a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.zh-CN.md">怎么选？</a></p></div>
+      <div class="card"><div class="step">3</div><h3>开始看</h3><p>在任意漫画页按快捷键或点插件图标。滚动、翻页或再按一次就恢复原图。</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>译文放进对的气泡</h2>
+    <p class="sub">插件自己先找出并编号每个对话框，AI 只需要说哪句放进几号框，译文不会飘到画面上。</p>
+    <img class="ba" src="../assets/og_zh.jpg" alt="同一页漫画翻译前后：左边日文，右边中文排进同样的对话框" loading="lazy">
+    <div class="grid3" style="margin-top:16px">
+      <div class="card"><h3>什么网站都能用</h3><p>翻译的是你屏幕上看到的内容，所以用 canvas 画的阅读器也能用。</p></div>
+      <div class="card"><h3>多种目标语言</h3><p>中文（保留竖排）、英文、韩文、西班牙文、印尼文、越南文、泰文等，模型懂的语言都行。界面有 17 种语言。</p></div>
+      <div class="card"><h3>隐私</h3><p>我们没有服务器。页面截图从你的浏览器直接发给你选的 AI 服务商；key 只存在你的浏览器里；没有统计。</p></div>
+    </div>
+  </section>
+
+  <section id="cost">
+    <h2>费用</h2>
+    <p class="sub">插件免费。要付钱的话，也是直接付给你选的 AI 服务商。</p>
+    <table>
+      <tr><th>服务商</th><th>费用</th><th>适合</th></tr>
+      <tr><td>DeepSeek</td><td>每页约 0.001 美元</td><td>中国大陆（Gemini 在大陆用不了）、看得多</td></tr>
+      <tr><td>Google Gemini</td><td>免费额度，每天有上限</td><td>先试试、看几话</td></tr>
+      <tr><td>Ollama / LM Studio</td><td>免费，在自己电脑上跑</td><td>离线、完全私密（要能看图的模型）</td></tr>
+      <tr><td>OpenAI、OpenRouter、通义千问</td><td>按各家价格</td><td>已经有 key 的人</td></tr>
+    </table>
+    <p class="note">价格和免费额度由各家决定，会变。详情和出处见<a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.zh-CN.md">申请 key 指南</a>。</p>
+  </section>
+
+  <section id="faq">
+    <h2>常见问题</h2>
+    <details><summary>哪些网站能用？</summary><p>几乎所有有漫画的页面，包括用 canvas 画的阅读器，因为它是对当前标签页截图来翻译的。翻的是你能看到的那部分。</p></details>
+    <details><summary>真的免费吗？</summary><p>插件免费开源（MIT）。翻译用你自己的 AI key，费用在你和服务商之间；Gemini 免费额度和本地模型不花钱。</p></details>
+    <details><summary>多快？</summary><p>用 DeepSeek 或 Gemini，两页大约 4 秒。本地模型看你的电脑。</p></details>
+    <details><summary>条漫、韩漫能用吗？</summary><p>它是按日漫做和测试的。其他原文语言取决于模型能不能读懂；长条漫一次翻一屏。</p></details>
+    <details><summary>key 安全吗？</summary><p>只存在你的浏览器里，只发给你选的服务商。没有气泡翻译的服务器。见<a href="https://github.com/Huuuuung/bubble-translate/blob/main/PRIVACY.md">隐私政策</a>。</p></details>
+    <details><summary>出错了怎么办？</summary><p>key 不对、余额不足、请求太多时，插件会直接用中文告诉你。其他问题请<a href="https://github.com/Huuuuung/bubble-translate/issues">提 issue</a>。</p></details>
+  </section>
+
+  <footer>
+    这是帮你阅读已有漫画的工具，请支持正版。 ·
+    <a href="https://github.com/Huuuuung/bubble-translate">GitHub</a> ·
+    <a href="https://github.com/Huuuuung/bubble-translate/blob/main/PRIVACY.md">隐私政策</a> ·
+    MIT 许可
+  </footer>
+</div>
+</body>
+</html>

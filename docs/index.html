@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubble Translate – Manga Translator for Chrome (free, open source)</title>
+<meta name="description" content="Translate raw manga in Chrome with one key: Bubble Translate letters the translation right inside the original speech bubbles. Free and open source; use a free Gemini key, DeepSeek or a local model.">
+<link rel="canonical" href="https://huuuuung.github.io/bubble-translate/">
+<link rel="alternate" hreflang="en" href="https://huuuuung.github.io/bubble-translate/">
+<link rel="alternate" hreflang="zh-CN" href="https://huuuuung.github.io/bubble-translate/zh/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bubble Translate – translate manga inside its speech bubbles">
+<meta property="og:description" content="One key, and the whole manga page is translated right inside the original bubbles. Free, open source, bring your own AI key.">
+<meta property="og:image" content="https://huuuuung.github.io/bubble-translate/assets/og.jpg">
+<meta property="og:url" content="https://huuuuung.github.io/bubble-translate/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-128.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bubble Translate","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Chrome extension that translates manga pages inside their speech bubbles with your own AI key.","url":"https://huuuuung.github.io/bubble-translate/","downloadUrl":"https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc","license":"https://opensource.org/licenses/MIT"}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="assets/icon-128.png" alt="">Bubble Translate</a>
+    <nav>
+      <a class="hide-sm" href="#how">How it works</a>
+      <a class="hide-sm" href="#cost">Cost</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a href="zh/">中文</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Read raw manga in your language, right inside the bubbles</h1>
+      <p class="lead">A free, open-source Chrome extension. Press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>J</kbd> on a manga page: it finds the speech bubbles, wipes the original text and letters the translation back in, sized to fit.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc">Add to Chrome — free</a>
+        <a class="btn" href="https://github.com/Huuuuung/bubble-translate">Source on GitHub</a>
+      </div>
+      <p class="note">Works in Chrome and Edge · Free Gemini key, DeepSeek, or a local model · No account with us</p>
+    </div>
+    <div class="demo">
+      <video src="assets/demo_en.mp4" poster="assets/demo_en_poster.jpg" autoplay muted loop playsinline aria-label="A Japanese manga page being translated into English inside its bubbles"></video>
+    </div>
+  </div>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <p class="sub">Two minutes from install to your first page.</p>
+    <div class="grid3">
+      <div class="card"><div class="step">1</div><h3>Install</h3><p>A setup page opens with a sample manga page. Press the button and see a translation before you set anything up.</p></div>
+      <div class="card"><div class="step">2</div><h3>Paste a key</h3><p>Get a free Gemini key in three steps, or use DeepSeek, OpenAI, OpenRouter, or Ollama / LM Studio on your own computer. <a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.md">Which one?</a></p></div>
+      <div class="card"><div class="step">3</div><h3>Read</h3><p>On any manga page press the shortcut or click the icon. Scroll, turn the page or press again to get the original back.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Text lands in the right bubble</h2>
+    <p class="sub">The extension finds and numbers every bubble itself, so the AI only says which line goes where. Nothing floats over the art.</p>
+    <img class="ba" src="assets/og.jpg" alt="The same manga page before and after: Japanese bubbles on the left, English lettered into the same bubbles on the right" loading="lazy">
+    <div class="grid3" style="margin-top:16px">
+      <div class="card"><h3>Any site, any reader</h3><p>It translates what's on your screen, so pages drawn on a canvas work too.</p></div>
+      <div class="card"><h3>Many target languages</h3><p>English, Spanish, Portuguese, Indonesian, Vietnamese, Thai, Korean, Chinese (vertical text kept), French, German, Russian and more. The interface comes in 17 languages.</p></div>
+      <div class="card"><h3>Private by design</h3><p>No server of ours. The page goes from your browser straight to the AI provider you picked. Your key stays in your browser. No analytics.</p></div>
+    </div>
+  </section>
+
+  <section id="cost">
+    <h2>What it costs</h2>
+    <p class="sub">The extension is free. You pay your AI provider directly, if anything.</p>
+    <table>
+      <tr><th>Provider</th><th>Cost</th><th>Good for</th></tr>
+      <tr><td>Google Gemini</td><td>Free tier with a daily limit</td><td>Trying it out and reading a few chapters</td></tr>
+      <tr><td>DeepSeek</td><td>About $0.001 per page</td><td>Mainland China (Gemini isn't available there), heavy reading</td></tr>
+      <tr><td>Ollama / LM Studio</td><td>Free, runs on your computer</td><td>Offline use, full privacy (needs a vision model)</td></tr>
+      <tr><td>OpenAI, OpenRouter, Qwen</td><td>Their own prices</td><td>If you already have a key</td></tr>
+    </table>
+    <p class="note">Prices and free limits are set by each provider and change over time. Details and sources: <a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.md">get a key</a>.</p>
+  </section>
+
+  <section id="faq">
+    <h2>Questions</h2>
+    <details><summary>Which sites does it work on?</summary><p>Almost any page with manga on it, including readers that draw pages on a canvas, because it works from a screenshot of the tab. It translates the part of the page you can see.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes, the extension is free and open source (MIT). Translation runs on your own AI key, so any cost is between you and that provider; Gemini's free tier and local models cost nothing.</p></details>
+    <details><summary>How fast is it?</summary><p>About four seconds for two pages with DeepSeek or Gemini. Local models depend on your computer.</p></details>
+    <details><summary>Does it work for webtoons and manhwa?</summary><p>It was built and tested on Japanese manga. Other source languages work as far as the model reads them; long-strip pages are translated one screen at a time.</p></details>
+    <details><summary>Is my key safe?</summary><p>It's stored only in your browser and sent only to the provider you chose. There is no Bubble Translate server. See the <a href="https://github.com/Huuuuung/bubble-translate/blob/main/PRIVACY.md">privacy policy</a>.</p></details>
+    <details><summary>Something went wrong</summary><p>The extension tells you in plain words when a key is wrong, out of balance or rate-limited. For anything else, <a href="https://github.com/Huuuuung/bubble-translate/issues">open an issue</a>.</p></details>
+  </section>
+
+  <footer>
+    A reading aid for manga you already have access to; please support official releases. ·
+    <a href="https://github.com/Huuuuung/bubble-translate">GitHub</a> ·
+    <a href="https://github.com/Huuuuung/bubble-translate/blob/main/PRIVACY.md">Privacy</a> ·
+    MIT license
+  </footer>
+</div>
+</body>
+</html>
