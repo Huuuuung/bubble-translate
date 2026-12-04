@@ -1,0 +1,373 @@
+{
+  "extName": {
+    "message": "Bubble Translate – Manga Çevirmeni"
+  },
+  "extDesc": {
+    "message": "Herhangi bir sayfadaki mangayı kendi Gemini, DeepSeek veya OpenAI anahtarınızla doğrudan konuşma balonlarında çevirin."
+  },
+  "actionTitle": {
+    "message": "Ekrandakini çevir (geri yüklemek için tekrar basın)"
+  },
+  "cmdDesc": {
+    "message": "Ekrandakini çevir / geri yükle"
+  },
+  "toastNoKey": {
+    "message": "Henüz API anahtarı yok. Kurulum sayfası açıldı: ücretsiz Gemini anahtarı yaklaşık 2 dakika sürer."
+  },
+  "toastWorking": {
+    "message": "Çevriliyor…",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastDone": {
+    "message": "$n$ satır $s$ saniyede çevrildi ($d$). Sayfayı çevirin veya geri yüklemek için tekrar basın.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "s": {
+        "content": "$2"
+      },
+      "d": {
+        "content": "$3"
+      }
+    }
+  },
+  "toastNone": {
+    "message": "Çevrilecek metin bulunamadı"
+  },
+  "toastCancelled": {
+    "message": "İptal edildi"
+  },
+  "toastError": {
+    "message": "Hata: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "tCapture": {
+    "message": "yakalama"
+  },
+  "tDetect": {
+    "message": "balonlar"
+  },
+  "tModel": {
+    "message": "model"
+  },
+  "tDraw": {
+    "message": "harflendirme"
+  },
+  "tThinking": {
+    "message": "düşünme modu açık"
+  },
+  "optTitle": {
+    "message": "Bubble Translate ayarları"
+  },
+  "optSub": {
+    "message": "Ekrandakini çevirmek için Alt+Shift+J'ye basın (veya simgeye tıklayın); sayfayı çevirin, kaydırın veya geri yüklemek için tekrar basın. Anahtarınız yalnızca bu tarayıcıda saklanır."
+  },
+  "optProvider": {
+    "message": "Model sağlayıcı"
+  },
+  "optProviderDs": {
+    "message": "DeepSeek (deepseek-flash, görselleri okur)"
+  },
+  "optProviderGm": {
+    "message": "Google Gemini"
+  },
+  "optTarget": {
+    "message": "Şu dile çevir"
+  },
+  "optThinking": {
+    "message": "Modelin yanıtlamadan önce düşünmesine izin ver"
+  },
+  "optThinkingHint": {
+    "message": "Kapalıyken çok daha hızlıdır (DeepSeek ile sayfa başına yaklaşık 2 sn). Açıkken sayfa başına 10+ sn sürer ve nadiren daha doğrudur."
+  },
+  "optDsKey": {
+    "message": "DeepSeek API anahtarı"
+  },
+  "optGmKey": {
+    "message": "Gemini API anahtarı"
+  },
+  "optModel": {
+    "message": "Model"
+  },
+  "optTest": {
+    "message": "Test et"
+  },
+  "optSave": {
+    "message": "Kaydet"
+  },
+  "optSaved": {
+    "message": "Kaydedildi"
+  },
+  "optNeedKey": {
+    "message": "Önce bir anahtar girin"
+  },
+  "optConnecting": {
+    "message": "Bağlanıyor…"
+  },
+  "optFailed": {
+    "message": "Başarısız: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOk": {
+    "message": "Bağlandı: $m$",
+    "placeholders": {
+      "m": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkGemini": {
+    "message": "Bağlandı, $n$ model mevcut. Önerilen (flash): $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optReadsImages": {
+    "message": " (görselleri okur)"
+  },
+  "optNoImages": {
+    "message": " (yalnızca metin)"
+  },
+  "toastNoCustom": {
+    "message": "Özel sağlayıcı henüz ayarlanmadı: uzantı simgesine sağ tıklayın → Seçenekler, URL ve modeli girin, ardından Kaydet'e basın"
+  },
+  "optProviderCu": {
+    "message": "Özel (OpenAI uyumlu)"
+  },
+  "optCuBase": {
+    "message": "API temel URL'si"
+  },
+  "optCuBaseHint": {
+    "message": "/chat/completions öncesi kısım, örn. https://api.openai.com/v1 · https://openrouter.ai/api/v1 · https://dashscope.aliyuncs.com/compatible-mode/v1 · http://localhost:11434/v1 (Ollama). Test et veya Kaydet'e bastığınızda Chrome bu tek siteye erişim için bir kez izin ister."
+  },
+  "optCuKey": {
+    "message": "API anahtarı (yerel sunucu için boş bırakın)"
+  },
+  "optCuModelHint": {
+    "message": "Model görselleri okumalıdır (bir görüntü modeli). Sunucunun sunduklarını listelemek için Test et'e basın."
+  },
+  "optBadBase": {
+    "message": "https:// veya http:// ile başlayan bir URL girin"
+  },
+  "optPermDenied": {
+    "message": "$o$ erişimine izin verilmedi, bu yüzden uzantı ona ulaşamıyor",
+    "placeholders": {
+      "o": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkCustom": {
+    "message": "Bağlandı, $n$ model: $m$. Görselleri okuyan birini seçin.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optOkCustomVision": {
+    "message": "Bağlandı, $n$ model. Görselleri okuyanlar: $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "wTitle": {
+    "message": "Bubble Translate hazır"
+  },
+  "wSub": {
+    "message": "Ham mangayı kendi dilinizde, doğrudan konuşma balonlarının içinde okuyun."
+  },
+  "w1Title": {
+    "message": "İşleyişini görün"
+  },
+  "w1Body": {
+    "message": "Bu bir Japon manga sayfası. Düğmeye (veya kısayola) basın ve her balonun içindeki metnin değişmesini izleyin. Orijinali geri almak için tekrar basın."
+  },
+  "w1Button": {
+    "message": "Bu sayfayı çevir"
+  },
+  "w1Art": {
+    "message": "Örnek sayfa bu uzantı için özel olarak yapılmış özgün bir çizimdir."
+  },
+  "w1Live": {
+    "message": "Anahtarınız ayarlandı: bu sayfa canlı olarak çevrilecek."
+  },
+  "w1Sample": {
+    "message": "Henüz anahtar yok: aynı uzantıyla daha önce yapılmış bir sonuç göreceksiniz."
+  },
+  "w1BadgeSample": {
+    "message": "Örnek sonuç · herhangi bir sayfayı çevirmek için anahtar ekleyin"
+  },
+  "w1BadgeLive": {
+    "message": "Canlı: $p1$ satır $p2$ saniyede",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "Bu canlıydı, kendi anahtarınızla. Şimdi herhangi bir manga sayfası açın ve kısayola basın."
+  },
+  "w1SampleDone": {
+    "message": "Herhangi bir manga sitesinde yaptığı budur. Canlı yapmak için bir yapay zeka sağlayıcısından anahtar gerekir (adım 2)."
+  },
+  "w2Title": {
+    "message": "Anahtar alın (yaklaşık 2 dakika)"
+  },
+  "w2Body": {
+    "message": "Uzantının sunucusu yoktur: sayfayı doğrudan seçtiğiniz bir yapay zeka modeline, kendi anahtarınızla gönderir. Google Gemini'nin günlük istek sınırı olan ücretsiz bir katmanı vardır; denemek ve birkaç bölümü ödemeden okumak için yeterlidir. (Gemini anakara Çin'de kullanılamaz: aşağıdaki DeepSeek'i kullanın. Küçük bir bakiye yüklemesi gerekir ve iki sayfa bir sentten az tutar.)"
+  },
+  "w2Step1": {
+    "message": "Google AI Studio'yu açın ve bir Google hesabıyla oturum açın:"
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "\"Create API key\" düğmesine tıklayın ve anahtarı kopyalayın (AIza ile başlar)."
+  },
+  "w2Step3": {
+    "message": "Buraya yapıştırın ve Kaydet'e basın. Uzantı önce kontrol eder."
+  },
+  "w2Placeholder": {
+    "message": "Anahtarınızı buraya yapıştırın (AIza… veya sk-…)"
+  },
+  "w2Save": {
+    "message": "Kontrol et ve kaydet"
+  },
+  "w2Other": {
+    "message": "Bunun yerine DeepSeek, OpenAI, OpenRouter veya yerel bir model kullanın"
+  },
+  "w2OtherBody": {
+    "message": "DeepSeek iki sayfa için bir sentten az tutar ve burada da çalışır: anahtarını (sk-…) yukarıya yapıştırın. OpenAI, OpenRouter, Qwen, Ollama veya LM Studio için tam ayarları açın ve Özel'i seçin."
+  },
+  "w2Options": {
+    "message": "Tam ayarlar"
+  },
+  "w2Privacy": {
+    "message": "Anahtarınız yalnızca bu tarayıcıda saklanır. Sayfalar tarayıcınızdan seçtiğiniz sağlayıcıya gider, başka hiçbir yere gitmez."
+  },
+  "w2Ready": {
+    "message": "Hazır: $p1$ kullanılıyor. Örnek sayfayı tekrar deneyin veya herhangi bir manga sayfası açın.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "Bu bir Gemini (AIza…) veya DeepSeek (sk-…) anahtarına benzemiyor. Diğer sağlayıcılar için aşağıdaki Tam ayarlar'ı kullanın."
+  },
+  "w2TryNow": {
+    "message": "Anahtar kaydedildi. Örneği canlı çevirmek için düğmeye tekrar basın."
+  },
+  "w3Title": {
+    "message": "Oku"
+  },
+  "w3Pin": {
+    "message": "Uzantıyı sabitleyin: araç çubuğundaki bulmaca simgesine tıklayın, ardından Bubble Translate'in yanındaki raptiyeye tıklayın."
+  },
+  "w3Use": {
+    "message": "Herhangi bir manga sayfasında kısayola basın veya simgeye tıklayın. Sayfayı çevirin, kaydırın veya orijinali geri yüklemek için tekrar basın."
+  },
+  "w3Shortcut": {
+    "message": "Farklı bir kısayol mu istiyorsunuz?"
+  },
+  "w3ShortcutLink": {
+    "message": "Değiştir"
+  },
+  "wIssue": {
+    "message": "Sorun bildir"
+  },
+  "rateAsk": {
+    "message": "Bubble Translate iyi çalışıyor mu? Bir derecelendirme, diğer okuyucuların onu bulmasına yardımcı olur."
+  },
+  "rateGo": {
+    "message": "Değerlendir ★"
+  },
+  "rateNo": {
+    "message": "Hayır, teşekkürler"
+  },
+  "errKey": {
+    "message": "$p1$ API anahtarını reddetti. Uzantının seçeneklerinde kontrol edin.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "$p1$ hesapta bakiye kalmadığını söylüyor. Bakiye yükleyin veya Gemini'nin ücretsiz katmanına geçin.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "$p1$ istekleri sınırlıyor (çok fazla veya ücretsiz kota doldu). Bir dakika bekleyip tekrar deneyin.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "$p1$ bu modeli içermiyor. Uzantının seçeneklerinde başka bir tane seçin (listelemek için Test et'e basın).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "Bu model görselleri okuyamaz. Uzantının seçeneklerinde bir görüntü modeli seçin."
+  },
+  "errServer": {
+    "message": "$p1$ sunucu hatası verdi. Birazdan tekrar deneyin.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "Yapay zeka sağlayıcısına ulaşılamadı. İnternet bağlantınızı (veya özel sağlayıcı için adresi) kontrol edin."
+  },
+  "errFormat": {
+    "message": "Modelin yanıtı beklenen biçimde değildi. Tekrar deneyin veya farklı bir model seçin."
+  },
+  "optGuide": {
+    "message": "Yeni misiniz? Kurulum kılavuzunu açın (ücretsiz Gemini anahtarı yaklaşık 2 dakikada ve denemek için bir örnek sayfa)"
+  }
+}

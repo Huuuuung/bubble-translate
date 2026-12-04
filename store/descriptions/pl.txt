@@ -1,0 +1,24 @@
+Tłumacz mangi do surowych mang: naciśnij jeden klawisz, a cała strona zostanie przetłumaczona bezpośrednio w dymkach.
+
+Naciśnij Alt+Shift+J (lub kliknij ikonę) na dowolnej stronie mangi. Bubble Translate znajduje dymki, usuwa oryginalny japoński tekst i wpisuje tłumaczenie z powrotem do tych samych dymków, dopasowując rozmiar. Naciśnij ponownie, przewiń lub przewróć stronę, aby odzyskać oryginał.
+
+ZACZNIJ W DWIE MINUTY
+• Po instalacji otwiera się strona konfiguracji z przykładową stroną mangi: zobacz tłumaczenie, zanim cokolwiek skonfigurujesz.
+• Następnie wklej klucz API. Google Gemini ma darmowy plan (z dziennym limitem); strona przeprowadzi Cię przez uzyskanie klucza w trzech krokach. W Chinach kontynentalnych użyj DeepSeek: dwie strony kosztują mniej niż centa.
+
+JAK TO DZIAŁA
+• Najpierw znajduje i numeruje każdy dymek na stronie, więc AI musi tylko wskazać, która linia gdzie trafia. Tekst trafia do właściwego dymka, zamiast unosić się nad grafiką.
+• Działa na prawie każdej stronie i w każdym czytniku, w tym na stronach rysowanych na canvas: tłumaczy to, co jest na ekranie.
+• Tłumaczy na angielski, hiszpański, portugalski, indonezyjski, wietnamski, tajski, koreański, chiński, francuski, niemiecki, rosyjski lub dowolny język, który zna model.
+
+UŻYJ WŁASNEGO KLUCZA
+• Google Gemini, DeepSeek lub dowolne API zgodne z OpenAI (OpenAI, OpenRouter, Qwen lub model lokalny z Ollama lub LM Studio). Bez subskrypcji, bez konta u nas.
+• Około czterech sekund na dwie strony.
+
+PRYWATNOŚĆ
+• Nie mamy własnego serwera. Zrzuty ekranu strony trafiają bezpośrednio z Twojej przeglądarki do wybranego przez Ciebie dostawcy AI i nigdzie indziej.
+• Twój klucz jest przechowywany tylko w Twojej przeglądarce.
+• Bez analityki, bez śledzenia, bez zdalnego kodu.
+
+Pomoc w czytaniu mangi, do której masz już dostęp; prosimy o wspieranie oficjalnych wydań.
+Darmowe i open source (MIT): https://github.com/Huuuuung/bubble-translate

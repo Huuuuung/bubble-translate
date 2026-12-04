@@ -1,0 +1,24 @@
+Manga translator for raw manga: press one key and the whole page is translated right inside its speech bubbles.
+
+Press Alt+Shift+J (or click the icon) on any manga page. Bubble Translate finds the speech bubbles, wipes the original Japanese and letters the translation back into the same bubbles, sized to fit. Press again, scroll or turn the page to get the original back.
+
+START IN TWO MINUTES
+• After you install, a setup page opens with a sample manga page: see a translation before you set anything up.
+• Then paste an API key. Google Gemini has a free tier (with a daily limit); the page walks you through getting a key in three steps. In mainland China, use DeepSeek: two pages cost less than a cent.
+
+HOW IT WORKS
+• It finds and numbers every bubble on the page first, so the AI only has to say which line goes where. Text lands in the right bubble instead of floating over the art.
+• Works on almost any site and reader, including pages drawn on a canvas: it translates what's on your screen.
+• Translate into English, Spanish, Portuguese, Indonesian, Vietnamese, Thai, Korean, Chinese, French, German, Russian or any language the model knows.
+
+BRING YOUR OWN KEY
+• Google Gemini, DeepSeek, or any OpenAI-compatible API (OpenAI, OpenRouter, Qwen, or a local model with Ollama or LM Studio). No subscription, no account with us.
+• About four seconds for two pages.
+
+PRIVACY
+• There is no server of ours. Screenshots of the page go straight from your browser to the AI provider you picked, and nowhere else.
+• Your key is stored only in your browser.
+• No analytics, no tracking, no remote code.
+
+A reading aid for manga you already have access to; please support official releases.
+Free and open source (MIT): https://github.com/Huuuuung/bubble-translate

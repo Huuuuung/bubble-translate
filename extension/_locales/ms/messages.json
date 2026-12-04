@@ -1,0 +1,373 @@
+{
+  "extName": {
+    "message": "Bubble Translate – Penterjemah Manga"
+  },
+  "extDesc": {
+    "message": "Terjemah manga di mana-mana halaman dengan kunci Gemini, DeepSeek atau OpenAI anda sendiri, terus dalam belon dialog."
+  },
+  "actionTitle": {
+    "message": "Terjemah apa yang ada di skrin (tekan lagi untuk pulihkan)"
+  },
+  "cmdDesc": {
+    "message": "Terjemah apa yang ada di skrin / pulihkan"
+  },
+  "toastNoKey": {
+    "message": "Tiada kunci API lagi. Halaman persediaan telah dibuka: kunci Gemini percuma mengambil masa kira-kira 2 minit."
+  },
+  "toastWorking": {
+    "message": "Menterjemah…",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastDone": {
+    "message": "Diterjemah $n$ baris dalam $s$ s ($d$). Tukar halaman atau tekan lagi untuk pulihkan.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "s": {
+        "content": "$2"
+      },
+      "d": {
+        "content": "$3"
+      }
+    }
+  },
+  "toastNone": {
+    "message": "Tiada teks untuk diterjemah ditemui"
+  },
+  "toastCancelled": {
+    "message": "Dibatalkan"
+  },
+  "toastError": {
+    "message": "Ralat: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "tCapture": {
+    "message": "tangkap"
+  },
+  "tDetect": {
+    "message": "gelembung"
+  },
+  "tModel": {
+    "message": "model"
+  },
+  "tDraw": {
+    "message": "penulisan huruf"
+  },
+  "tThinking": {
+    "message": "mod berfikir dihidupkan"
+  },
+  "optTitle": {
+    "message": "Tetapan Bubble Translate"
+  },
+  "optSub": {
+    "message": "Tekan Alt+Shift+J (atau klik ikon) untuk menterjemah apa yang ada di skrin; tukar halaman, tatal atau tekan lagi untuk pulihkan. Kunci anda disimpan hanya dalam pelayar ini."
+  },
+  "optProvider": {
+    "message": "Penyedia model"
+  },
+  "optProviderDs": {
+    "message": "DeepSeek (deepseek-flash, membaca imej)"
+  },
+  "optProviderGm": {
+    "message": "Google Gemini"
+  },
+  "optTarget": {
+    "message": "Terjemah ke"
+  },
+  "optThinking": {
+    "message": "Biarkan model berfikir sebelum menjawab"
+  },
+  "optThinkingHint": {
+    "message": "Mati jauh lebih pantas (kira-kira 2 s setiap halaman dengan DeepSeek). Hidup mengambil masa 10+ s setiap halaman dan jarang lebih tepat."
+  },
+  "optDsKey": {
+    "message": "Kunci API DeepSeek"
+  },
+  "optGmKey": {
+    "message": "Kunci API Gemini"
+  },
+  "optModel": {
+    "message": "Model"
+  },
+  "optTest": {
+    "message": "Uji"
+  },
+  "optSave": {
+    "message": "Simpan"
+  },
+  "optSaved": {
+    "message": "Disimpan"
+  },
+  "optNeedKey": {
+    "message": "Masukkan kunci dahulu"
+  },
+  "optConnecting": {
+    "message": "Menyambung…"
+  },
+  "optFailed": {
+    "message": "Gagal: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOk": {
+    "message": "Disambungkan: $m$",
+    "placeholders": {
+      "m": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkGemini": {
+    "message": "Disambungkan, $n$ model tersedia. Disyorkan (flash): $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optReadsImages": {
+    "message": " (membaca imej)"
+  },
+  "optNoImages": {
+    "message": " (teks sahaja)"
+  },
+  "toastNoCustom": {
+    "message": "Penyedia tersuai belum disediakan: klik kanan ikon sambungan → Pilihan, isi URL dan model, kemudian Simpan"
+  },
+  "optProviderCu": {
+    "message": "Tersuai (serasi OpenAI)"
+  },
+  "optCuBase": {
+    "message": "URL asas API"
+  },
+  "optCuBaseHint": {
+    "message": "Bahagian sebelum /chat/completions, cth. https://api.openai.com/v1 · https://openrouter.ai/api/v1 · https://dashscope.aliyuncs.com/compatible-mode/v1 · http://localhost:11434/v1 (Ollama). Chrome meminta sekali akses ke laman ini apabila anda menekan Uji atau Simpan."
+  },
+  "optCuKey": {
+    "message": "Kunci API (biarkan kosong untuk pelayan tempatan)"
+  },
+  "optCuModelHint": {
+    "message": "Model mesti membaca imej (model penglihatan). Tekan Uji untuk menyenaraikan apa yang ditawarkan pelayan."
+  },
+  "optBadBase": {
+    "message": "Masukkan URL yang bermula dengan https:// atau http://"
+  },
+  "optPermDenied": {
+    "message": "Akses ke $o$ tidak dibenarkan, jadi sambungan tidak dapat mencapainya",
+    "placeholders": {
+      "o": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkCustom": {
+    "message": "Disambungkan, $n$ model: $m$. Pilih satu yang membaca imej.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optOkCustomVision": {
+    "message": "Disambungkan, $n$ model. Ini membaca imej: $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "wTitle": {
+    "message": "Bubble Translate sudah sedia"
+  },
+  "wSub": {
+    "message": "Baca manga mentah dalam bahasa anda sendiri, terus di dalam gelembung percakapan."
+  },
+  "w1Title": {
+    "message": "Lihat ia berfungsi"
+  },
+  "w1Body": {
+    "message": "Ini adalah halaman manga Jepun. Tekan butang (atau pintasan) dan lihat teks berubah di dalam setiap gelembung. Tekan lagi untuk mendapatkan semula yang asal."
+  },
+  "w1Button": {
+    "message": "Terjemah halaman ini"
+  },
+  "w1Art": {
+    "message": "Halaman contoh adalah karya asli yang dibuat untuk sambungan ini."
+  },
+  "w1Live": {
+    "message": "Kunci anda telah ditetapkan: ini akan menterjemah halaman secara langsung."
+  },
+  "w1Sample": {
+    "message": "Tiada kunci lagi: anda akan melihat hasil yang dibuat lebih awal dengan sambungan yang sama."
+  },
+  "w1BadgeSample": {
+    "message": "Hasil contoh · tambah kunci untuk menterjemah mana-mana halaman"
+  },
+  "w1BadgeLive": {
+    "message": "Langsung: $p1$ baris dalam $p2$ s",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "Itu adalah langsung, dengan kunci anda sendiri. Sekarang buka mana-mana halaman manga dan tekan pintasan."
+  },
+  "w1SampleDone": {
+    "message": "Itulah yang dilakukannya pada mana-mana laman manga. Untuk melakukannya secara langsung, ia memerlukan kunci daripada penyedia AI (langkah 2)."
+  },
+  "w2Title": {
+    "message": "Dapatkan kunci (kira-kira 2 minit)"
+  },
+  "w2Body": {
+    "message": "Sambungan ini tiada pelayan: ia menghantar halaman terus kepada model AI pilihan anda, dengan kunci anda sendiri. Google Gemini mempunyai tahap percuma dengan had permintaan harian, cukup untuk mencubanya dan membaca beberapa bab tanpa membayar. (Gemini tidak tersedia di tanah besar China: gunakan DeepSeek, di bawah. Ia memerlukan tambah nilai kecil, dan dua halaman berharga kurang daripada satu sen.)"
+  },
+  "w2Step1": {
+    "message": "Buka Google AI Studio dan log masuk dengan akaun Google:"
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "Klik \"Create API key\" dan salin kunci (ia bermula dengan AIza)."
+  },
+  "w2Step3": {
+    "message": "Tampal di sini dan tekan Simpan. Sambungan menyemaknya terlebih dahulu."
+  },
+  "w2Placeholder": {
+    "message": "Tampal kunci anda di sini (AIza… atau sk-…)"
+  },
+  "w2Save": {
+    "message": "Semak dan simpan"
+  },
+  "w2Other": {
+    "message": "Gunakan DeepSeek, OpenAI, OpenRouter atau model tempatan sebaliknya"
+  },
+  "w2OtherBody": {
+    "message": "DeepSeek berharga kurang daripada satu sen untuk dua halaman dan juga berfungsi di sini: tampal kuncinya (sk-…) di atas. Untuk OpenAI, OpenRouter, Qwen, Ollama atau LM Studio, buka tetapan penuh dan pilih Tersuai."
+  },
+  "w2Options": {
+    "message": "Tetapan penuh"
+  },
+  "w2Privacy": {
+    "message": "Kunci anda disimpan hanya dalam pelayar ini. Halaman pergi dari pelayar anda ke penyedia pilihan anda, tidak ke tempat lain."
+  },
+  "w2Ready": {
+    "message": "Sedia: menggunakan $p1$. Cuba halaman contoh sekali lagi, atau buka mana-mana halaman manga.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "Itu tidak kelihatan seperti kunci Gemini (AIza…) atau DeepSeek (sk-…). Untuk penyedia lain, gunakan Tetapan penuh di bawah."
+  },
+  "w2TryNow": {
+    "message": "Kunci disimpan. Tekan butang sekali lagi untuk menterjemah contoh secara langsung."
+  },
+  "w3Title": {
+    "message": "Baca"
+  },
+  "w3Pin": {
+    "message": "Sematkan sambungan: klik ikon teka-teki di bar alat, kemudian pin di sebelah Bubble Translate."
+  },
+  "w3Use": {
+    "message": "Pada mana-mana halaman manga, tekan pintasan atau klik ikon. Tukar halaman, tatal atau tekan lagi untuk memulihkan yang asal."
+  },
+  "w3Shortcut": {
+    "message": "Mahu pintasan yang berbeza?"
+  },
+  "w3ShortcutLink": {
+    "message": "Tukar"
+  },
+  "wIssue": {
+    "message": "Laporkan masalah"
+  },
+  "rateAsk": {
+    "message": "Bubble Translate berfungsi dengan baik? Penilaian membantu pembaca lain menemukannya."
+  },
+  "rateGo": {
+    "message": "Nilai ★"
+  },
+  "rateNo": {
+    "message": "Tidak, terima kasih"
+  },
+  "errKey": {
+    "message": "$p1$ menolak kunci API. Semak dalam pilihan sambungan.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "$p1$ mengatakan akaun tiada baki. Tambah nilai, atau tukar ke tahap percuma Gemini.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "$p1$ mengehadkan permintaan (terlalu banyak, atau kuota percuma habis). Tunggu sebentar dan cuba lagi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "$p1$ tiada model ini. Pilih yang lain dalam pilihan sambungan (tekan Uji untuk menyenaraikannya).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "Model ini tidak dapat membaca imej. Pilih model penglihatan dalam pilihan sambungan."
+  },
+  "errServer": {
+    "message": "$p1$ mengalami ralat pelayan. Cuba lagi sebentar.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "Tidak dapat menghubungi penyedia AI. Semak sambungan internet anda (atau alamat, untuk penyedia tersuai)."
+  },
+  "errFormat": {
+    "message": "Jawapan model tidak dalam format yang dijangka. Cuba lagi, atau pilih model lain."
+  },
+  "optGuide": {
+    "message": "Baru di sini? Buka panduan persediaan (kunci Gemini percuma dalam kira-kira 2 minit, dan halaman contoh untuk dicuba)"
+  }
+}

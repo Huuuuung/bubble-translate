@@ -89,7 +89,8 @@ await welcome.screenshot({ path: path.join(shots, `welcome_narrow_${LOCALE}.png`
 await welcome.emulateMedia({ colorScheme: 'dark' });
 await welcome.screenshot({ path: path.join(shots, `welcome_dark_${LOCALE}.png`) });
 await welcome.emulateMedia({ colorScheme: 'light' });
-await welcome.setViewportSize({ width: 1280, height: 900 });
+await welcome.setViewportSize({ width: 1280, height: 800 }); // the store's screenshot size
+await welcome.evaluate(() => scrollTo(0, 0));
 await welcome.click('#run');
 await sleep(1800);
 check('sample result shows without a key', await welcome.evaluate(() => !document.getElementById('after').hidden && !document.getElementById('badge').hidden));
@@ -109,7 +110,7 @@ await welcome.click('#saveKey');
 await welcome.waitForFunction(() => !/…|\.\.\./.test(document.getElementById('keyOut').textContent), null, { timeout: 30000 }).catch(() => {});
 const kout = await welcome.textContent('#keyOut');
 if (LIVE) check('placeholder key + real key from env: saved', /DeepSeek/.test(kout) && (await welcome.evaluate(() => document.body.classList.contains('done'))), kout);
-else check('rejected key gets a plain message', /rejected|不接受/.test(kout), kout);
+else check('rejected key gets a plain message', /rejected|不接受/.test(kout) || (/\(401:/.test(kout) && kout.split('(401:')[0].trim().length > 10), kout);
 
 if (LIVE) {
   await welcome.click('#run');

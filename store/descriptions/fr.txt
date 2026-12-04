@@ -1,0 +1,24 @@
+Traducteur de manga pour raw manga : appuyez sur une touche et toute la page est traduite directement dans ses bulles.
+
+Appuyez sur Alt+Shift+J (ou cliquez sur l'icône) sur n'importe quelle page de manga. Bubble Translate trouve les bulles, efface le japonais original et réinscrit la traduction dans les mêmes bulles, ajustée pour tenir. Appuyez à nouveau, faites défiler ou tournez la page pour retrouver l'original.
+
+DÉMARREZ EN DEUX MINUTES
+• Après l'installation, une page de configuration s'ouvre avec un exemple de page de manga : voyez une traduction avant même de tout configurer.
+• Ensuite, collez une clé API. Google Gemini propose un niveau gratuit (avec une limite quotidienne) ; la page vous guide en trois étapes pour obtenir une clé. En Chine continentale, utilisez DeepSeek : deux pages coûtent moins d'un centime.
+
+COMMENT ÇA MARCHE
+• Il repère et numérote d'abord chaque bulle de la page, ainsi l'IA n'a qu'à indiquer quelle ligne va où. Le texte atterrit dans la bonne bulle au lieu de flotter sur le dessin.
+• Fonctionne sur presque tous les sites et lecteurs, y compris les pages dessinées sur un canvas : il traduit ce qui est à l'écran.
+• Traduisez en anglais, espagnol, portugais, indonésien, vietnamien, thaï, coréen, chinois, français, allemand, russe ou toute langue que le modèle connaît.
+
+APPORTEZ VOTRE PROPRE CLÉ
+• Google Gemini, DeepSeek, ou toute API compatible OpenAI (OpenAI, OpenRouter, Qwen, ou un modèle local avec Ollama ou LM Studio). Pas d'abonnement, pas de compte chez nous.
+• Environ quatre secondes pour deux pages.
+
+CONFIDENTIALITÉ
+• Il n'y a pas de serveur chez nous. Les captures d'écran de la page vont directement de votre navigateur au fournisseur d'IA que vous avez choisi, et nulle part ailleurs.
+• Votre clé est stockée uniquement dans votre navigateur.
+• Pas d'analytique, pas de suivi, pas de code distant.
+
+Une aide à la lecture pour les mangas auxquels vous avez déjà accès ; veuillez soutenir les sorties officielles.
+Gratuit et open source (MIT) : https://github.com/Huuuuung/bubble-translate

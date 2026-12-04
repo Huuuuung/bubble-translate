@@ -1,0 +1,373 @@
+{
+  "extName": {
+    "message": "Bubble Translate – Dịch truyện tranh"
+  },
+  "extDesc": {
+    "message": "Dịch truyện tranh trên mọi trang bằng khóa DeepSeek, Gemini hoặc tương thích OpenAI của bạn. Tìm bong bóng, xóa chữ, viết lại chữ."
+  },
+  "actionTitle": {
+    "message": "Dịch nội dung trên màn hình (nhấn lại để khôi phục)"
+  },
+  "cmdDesc": {
+    "message": "Dịch nội dung trên màn hình / khôi phục"
+  },
+  "toastNoKey": {
+    "message": "Chưa có khóa API. Trang cài đặt đã mở: khóa Gemini miễn phí mất khoảng 2 phút."
+  },
+  "toastWorking": {
+    "message": "Đang dịch…",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastDone": {
+    "message": "Đã dịch $n$ dòng trong $s$ giây ($d$). Lật trang hoặc nhấn lại để khôi phục.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "s": {
+        "content": "$2"
+      },
+      "d": {
+        "content": "$3"
+      }
+    }
+  },
+  "toastNone": {
+    "message": "Không tìm thấy văn bản để dịch"
+  },
+  "toastCancelled": {
+    "message": "Đã hủy"
+  },
+  "toastError": {
+    "message": "Lỗi: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "tCapture": {
+    "message": "chụp"
+  },
+  "tDetect": {
+    "message": "bong bóng"
+  },
+  "tModel": {
+    "message": "mô hình"
+  },
+  "tDraw": {
+    "message": "viết chữ"
+  },
+  "tThinking": {
+    "message": "chế độ suy nghĩ đang bật"
+  },
+  "optTitle": {
+    "message": "Cài đặt Bubble Translate"
+  },
+  "optSub": {
+    "message": "Nhấn Alt+Shift+J (hoặc nhấp biểu tượng) để dịch nội dung trên màn hình; lật trang, cuộn hoặc nhấn lại để khôi phục. Khóa của bạn chỉ được lưu trong trình duyệt này."
+  },
+  "optProvider": {
+    "message": "Nhà cung cấp mô hình"
+  },
+  "optProviderDs": {
+    "message": "DeepSeek (deepseek-flash, đọc được hình ảnh)"
+  },
+  "optProviderGm": {
+    "message": "Google Gemini"
+  },
+  "optTarget": {
+    "message": "Dịch sang"
+  },
+  "optThinking": {
+    "message": "Cho mô hình suy nghĩ trước khi trả lời"
+  },
+  "optThinkingHint": {
+    "message": "Tắt thì nhanh hơn nhiều (khoảng 2 giây mỗi trang với DeepSeek). Bật thì mất 10+ giây mỗi trang và hiếm khi chính xác hơn."
+  },
+  "optDsKey": {
+    "message": "Khóa API DeepSeek"
+  },
+  "optGmKey": {
+    "message": "Khóa API Gemini"
+  },
+  "optModel": {
+    "message": "Mô hình"
+  },
+  "optTest": {
+    "message": "Kiểm tra"
+  },
+  "optSave": {
+    "message": "Lưu"
+  },
+  "optSaved": {
+    "message": "Đã lưu"
+  },
+  "optNeedKey": {
+    "message": "Nhập khóa trước"
+  },
+  "optConnecting": {
+    "message": "Đang kết nối…"
+  },
+  "optFailed": {
+    "message": "Thất bại: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOk": {
+    "message": "Đã kết nối: $m$",
+    "placeholders": {
+      "m": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkGemini": {
+    "message": "Đã kết nối, có $n$ mô hình. Đề xuất (flash): $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optReadsImages": {
+    "message": " (đọc được hình ảnh)"
+  },
+  "optNoImages": {
+    "message": " (chỉ văn bản)"
+  },
+  "toastNoCustom": {
+    "message": "Nhà cung cấp tùy chỉnh chưa được thiết lập: nhấp chuột phải vào biểu tượng tiện ích → Tùy chọn, điền URL và mô hình, rồi Lưu"
+  },
+  "optProviderCu": {
+    "message": "Tùy chỉnh (tương thích OpenAI)"
+  },
+  "optCuBase": {
+    "message": "URL cơ sở API"
+  },
+  "optCuBaseHint": {
+    "message": "Phần trước /chat/completions, ví dụ https://api.openai.com/v1 · https://openrouter.ai/api/v1 · https://dashscope.aliyuncs.com/compatible-mode/v1 · http://localhost:11434/v1 (Ollama). Chrome sẽ hỏi một lần để cấp quyền truy cập trang này khi bạn nhấn Kiểm tra hoặc Lưu."
+  },
+  "optCuKey": {
+    "message": "Khóa API (để trống nếu dùng máy chủ cục bộ)"
+  },
+  "optCuModelHint": {
+    "message": "Mô hình phải đọc được hình ảnh (mô hình thị giác). Nhấn Kiểm tra để xem danh sách mô hình máy chủ cung cấp."
+  },
+  "optBadBase": {
+    "message": "Nhập URL bắt đầu bằng https:// hoặc http://"
+  },
+  "optPermDenied": {
+    "message": "Quyền truy cập $o$ không được cho phép, nên tiện ích không thể kết nối",
+    "placeholders": {
+      "o": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkCustom": {
+    "message": "Đã kết nối, $n$ mô hình: $m$. Chọn một mô hình đọc được hình ảnh.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optOkCustomVision": {
+    "message": "Đã kết nối, $n$ mô hình. Những mô hình đọc được hình ảnh: $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "wTitle": {
+    "message": "Bubble Translate đã sẵn sàng"
+  },
+  "wSub": {
+    "message": "Đọc truyện tranh nguyên bản bằng ngôn ngữ của bạn, ngay trong bong bóng thoại."
+  },
+  "w1Title": {
+    "message": "Xem nó hoạt động"
+  },
+  "w1Body": {
+    "message": "Đây là một trang truyện tranh Nhật Bản. Nhấn nút (hoặc phím tắt) và xem văn bản thay đổi trong từng bong bóng. Nhấn lại để lấy lại bản gốc."
+  },
+  "w1Button": {
+    "message": "Dịch trang này"
+  },
+  "w1Art": {
+    "message": "Trang mẫu là hình ảnh gốc được tạo cho tiện ích này."
+  },
+  "w1Live": {
+    "message": "Khóa của bạn đã được thiết lập: trang sẽ được dịch trực tiếp."
+  },
+  "w1Sample": {
+    "message": "Chưa có khóa: bạn sẽ thấy kết quả được tạo trước đó bằng cùng tiện ích."
+  },
+  "w1BadgeSample": {
+    "message": "Kết quả mẫu · thêm khóa để dịch mọi trang"
+  },
+  "w1BadgeLive": {
+    "message": "Trực tiếp: $p1$ dòng trong $p2$ giây",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "Đó là bản dịch trực tiếp bằng khóa của bạn. Giờ hãy mở bất kỳ trang truyện tranh nào và nhấn phím tắt."
+  },
+  "w1SampleDone": {
+    "message": "Đó là những gì nó làm trên mọi trang truyện tranh. Để dịch trực tiếp, cần có khóa từ nhà cung cấp AI (bước 2)."
+  },
+  "w2Title": {
+    "message": "Lấy khóa (khoảng 2 phút)"
+  },
+  "w2Body": {
+    "message": "Tiện ích không có máy chủ: nó gửi trang trực tiếp đến mô hình AI bạn chọn, bằng khóa của bạn. Google Gemini có gói miễn phí với giới hạn yêu cầu hàng ngày, đủ để dùng thử và đọc vài chương miễn phí. (Gemini không khả dụng ở Trung Quốc đại lục: hãy dùng DeepSeek bên dưới. Cần nạp một khoản nhỏ, và hai trang tốn chưa đến một xu.)"
+  },
+  "w2Step1": {
+    "message": "Mở Google AI Studio và đăng nhập bằng tài khoản Google:"
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "Nhấn \"Create API key\" và sao chép khóa (bắt đầu bằng AIza)."
+  },
+  "w2Step3": {
+    "message": "Dán vào đây và nhấn Lưu. Tiện ích sẽ kiểm tra trước."
+  },
+  "w2Placeholder": {
+    "message": "Dán khóa của bạn vào đây (AIza… hoặc sk-…)"
+  },
+  "w2Save": {
+    "message": "Kiểm tra và lưu"
+  },
+  "w2Other": {
+    "message": "Dùng DeepSeek, OpenAI, OpenRouter hoặc mô hình cục bộ thay thế"
+  },
+  "w2OtherBody": {
+    "message": "DeepSeek tốn chưa đến một xu cho hai trang và cũng hoạt động ở đây: dán khóa của nó (sk-…) vào ô trên. Với OpenAI, OpenRouter, Qwen, Ollama hoặc LM Studio, mở cài đặt đầy đủ và chọn Tùy chỉnh."
+  },
+  "w2Options": {
+    "message": "Cài đặt đầy đủ"
+  },
+  "w2Privacy": {
+    "message": "Khóa của bạn chỉ được lưu trong trình duyệt này. Trang được gửi từ trình duyệt của bạn đến nhà cung cấp bạn chọn, không đi đâu khác."
+  },
+  "w2Ready": {
+    "message": "Sẵn sàng: đang dùng $p1$. Thử lại trang mẫu, hoặc mở bất kỳ trang truyện tranh nào.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "Đó không giống khóa Gemini (AIza…) hay DeepSeek (sk-…). Với nhà cung cấp khác, hãy dùng Cài đặt đầy đủ bên dưới."
+  },
+  "w2TryNow": {
+    "message": "Đã lưu khóa. Nhấn nút một lần nữa để dịch trực tiếp trang mẫu."
+  },
+  "w3Title": {
+    "message": "Đọc"
+  },
+  "w3Pin": {
+    "message": "Ghim tiện ích: nhấp biểu tượng xếp hình trên thanh công cụ, rồi nhấp ghim bên cạnh Bubble Translate."
+  },
+  "w3Use": {
+    "message": "Trên bất kỳ trang truyện tranh nào, nhấn phím tắt hoặc nhấp biểu tượng. Lật trang, cuộn hoặc nhấn lại để khôi phục bản gốc."
+  },
+  "w3Shortcut": {
+    "message": "Muốn phím tắt khác?"
+  },
+  "w3ShortcutLink": {
+    "message": "Thay đổi"
+  },
+  "wIssue": {
+    "message": "Báo cáo sự cố"
+  },
+  "rateAsk": {
+    "message": "Bubble Translate hoạt động tốt? Đánh giá giúp người đọc khác tìm thấy nó."
+  },
+  "rateGo": {
+    "message": "Đánh giá ★"
+  },
+  "rateNo": {
+    "message": "Không, cảm ơn"
+  },
+  "errKey": {
+    "message": "$p1$ từ chối khóa API. Kiểm tra lại trong tùy chọn của tiện ích.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "$p1$ báo tài khoản đã hết số dư. Nạp thêm, hoặc chuyển sang gói miễn phí của Gemini.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "$p1$ đang giới hạn yêu cầu (quá nhiều, hoặc hết hạn mức miễn phí). Đợi một phút và thử lại.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "$p1$ không có mô hình này. Chọn mô hình khác trong tùy chọn của tiện ích (nhấn Kiểm tra để xem danh sách).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "Mô hình này không đọc được hình ảnh. Chọn mô hình thị giác trong tùy chọn của tiện ích."
+  },
+  "errServer": {
+    "message": "$p1$ gặp lỗi máy chủ. Thử lại sau giây lát.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "Không thể kết nối đến nhà cung cấp AI. Kiểm tra kết nối internet (hoặc địa chỉ, nếu dùng nhà cung cấp tùy chỉnh)."
+  },
+  "errFormat": {
+    "message": "Câu trả lời của mô hình không đúng định dạng mong đợi. Thử lại, hoặc chọn mô hình khác."
+  },
+  "optGuide": {
+    "message": "Mới sử dụng? Mở hướng dẫn cài đặt (khóa Gemini miễn phí trong khoảng 2 phút, và trang mẫu để thử)"
+  }
+}

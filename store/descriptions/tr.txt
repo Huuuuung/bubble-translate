@@ -1,0 +1,24 @@
+Manga çevirmeni, ham manga için: tek tuşa basın, tüm sayfa konuşma balonlarının içinde çevrilsin.
+
+Herhangi bir manga sayfasında Alt+Shift+J tuşlarına basın (veya simgeye tıklayın). Bubble Translate konuşma balonlarını bulur, orijinal Japoncayı siler ve çeviriyi aynı balonlara sığacak şekilde yerleştirir. Tekrar basın, kaydırın veya sayfayı çevirin, orijinaline geri dönün.
+
+İKİ DAKİKADA BAŞLAYIN
+• Kurulumdan sonra, örnek bir manga sayfası içeren bir kurulum sayfası açılır: herhangi bir şey ayarlamadan önce bir çeviri görün.
+• Ardından bir API anahtarı yapıştırın. Google Gemini'nin ücretsiz bir katmanı vardır (günlük limitli); sayfa, üç adımda nasıl anahtar alacağınızı gösterir. Anakara Çin'de DeepSeek kullanın: iki sayfa bir sentten az maliyetlidir.
+
+NASIL ÇALIŞIR
+• Önce sayfadaki her balonu bulur ve numaralandırır, böylece AI sadece hangi satırın nereye gideceğini söyler. Metin, sanatın üzerinde yüzmek yerine doğru balona yerleşir.
+• Neredeyse her sitede ve okuyucuda çalışır, canvas üzerine çizilmiş sayfalar dahil: ekranınızda ne varsa onu çevirir.
+• İngilizce, İspanyolca, Portekizce, Endonezce, Vietnamca, Tayca, Korece, Çince, Fransızca, Almanca, Rusça veya modelin bildiği herhangi bir dile çevirin.
+
+KENDİ ANAHTARINIZI GETİRİN
+• Google Gemini, DeepSeek veya herhangi bir OpenAI uyumlu API (OpenAI, OpenRouter, Qwen veya Ollama ya da LM Studio ile yerel bir model). Abonelik yok, bizde hesap yok.
+• İki sayfa için yaklaşık dört saniye.
+
+GİZLİLİK
+• Bizim sunucumuz yok. Sayfanın ekran görüntüleri doğrudan tarayıcınızdan seçtiğiniz AI sağlayıcısına gider, başka hiçbir yere gitmez.
+• Anahtarınız yalnızca tarayıcınızda saklanır.
+• Analitik yok, izleme yok, uzaktan kod yok.
+
+Zaten erişiminiz olan manga için bir okuma yardımcısı; lütfen resmi sürümleri destekleyin.
+Ücretsiz ve açık kaynak (MIT): https://github.com/Huuuuung/bubble-translate

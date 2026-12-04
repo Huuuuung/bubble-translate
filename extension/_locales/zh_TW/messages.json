@@ -1,0 +1,373 @@
+{
+  "extName": {
+    "message": "Bubble Translate – 漫畫翻譯器"
+  },
+  "extDesc": {
+    "message": "用你自己的 Gemini、DeepSeek 或 OpenAI 相容金鑰，翻譯任何網頁上的漫畫：找出對話框、清除原文、把譯文排進去。"
+  },
+  "actionTitle": {
+    "message": "翻譯螢幕上的內容（再按一次還原）"
+  },
+  "cmdDesc": {
+    "message": "翻譯螢幕上的內容 / 還原"
+  },
+  "toastNoKey": {
+    "message": "還沒有 API 金鑰。設定頁面已開啟：免費的 Gemini 金鑰大約需要 2 分鐘。"
+  },
+  "toastWorking": {
+    "message": "翻譯中…",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastDone": {
+    "message": "已翻譯 $n$ 行，耗時 $s$ 秒（$d$）。換頁或再按一次即可還原。",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "s": {
+        "content": "$2"
+      },
+      "d": {
+        "content": "$3"
+      }
+    }
+  },
+  "toastNone": {
+    "message": "找不到可翻譯的文字"
+  },
+  "toastCancelled": {
+    "message": "已取消"
+  },
+  "toastError": {
+    "message": "錯誤：$e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "tCapture": {
+    "message": "擷取"
+  },
+  "tDetect": {
+    "message": "對話框"
+  },
+  "tModel": {
+    "message": "模型"
+  },
+  "tDraw": {
+    "message": "文字排版"
+  },
+  "tThinking": {
+    "message": "思考模式已開啟"
+  },
+  "optTitle": {
+    "message": "Bubble Translate 設定"
+  },
+  "optSub": {
+    "message": "按 Alt+Shift+J（或點擊圖示）翻譯螢幕上的內容；換頁、捲動或再按一次即可還原。你的金鑰只會儲存在此瀏覽器中。"
+  },
+  "optProvider": {
+    "message": "模型供應商"
+  },
+  "optProviderDs": {
+    "message": "DeepSeek（deepseek-flash，可讀取圖片）"
+  },
+  "optProviderGm": {
+    "message": "Google Gemini"
+  },
+  "optTarget": {
+    "message": "翻譯成"
+  },
+  "optThinking": {
+    "message": "讓模型先思考再回答"
+  },
+  "optThinkingHint": {
+    "message": "關閉會快很多（使用 DeepSeek 時每頁約 2 秒）。開啟時每頁需要 10 秒以上，而且很少更準確。"
+  },
+  "optDsKey": {
+    "message": "DeepSeek API 金鑰"
+  },
+  "optGmKey": {
+    "message": "Gemini API 金鑰"
+  },
+  "optModel": {
+    "message": "模型"
+  },
+  "optTest": {
+    "message": "測試"
+  },
+  "optSave": {
+    "message": "儲存"
+  },
+  "optSaved": {
+    "message": "已儲存"
+  },
+  "optNeedKey": {
+    "message": "請先輸入金鑰"
+  },
+  "optConnecting": {
+    "message": "連線中…"
+  },
+  "optFailed": {
+    "message": "失敗：$e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOk": {
+    "message": "已連線：$m$",
+    "placeholders": {
+      "m": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkGemini": {
+    "message": "已連線，有 $n$ 個模型可用。建議使用（flash）：$m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optReadsImages": {
+    "message": "（可讀取圖片）"
+  },
+  "optNoImages": {
+    "message": "（僅文字）"
+  },
+  "toastNoCustom": {
+    "message": "自訂供應商尚未設定：右鍵點擊擴充功能圖示 → 選項，填寫 URL 和模型，然後儲存"
+  },
+  "optProviderCu": {
+    "message": "自訂（OpenAI 相容）"
+  },
+  "optCuBase": {
+    "message": "API 基礎 URL"
+  },
+  "optCuBaseHint": {
+    "message": "/chat/completions 前面的部分，例如 https://api.openai.com/v1 · https://openrouter.ai/api/v1 · https://dashscope.aliyuncs.com/compatible-mode/v1 · http://localhost:11434/v1（Ollama）。當你按下測試或儲存時，Chrome 會詢問一次是否允許存取此網站。"
+  },
+  "optCuKey": {
+    "message": "API 金鑰（本機伺服器可留空）"
+  },
+  "optCuModelHint": {
+    "message": "模型必須能讀取圖片（視覺模型）。按測試列出伺服器提供的模型。"
+  },
+  "optBadBase": {
+    "message": "請輸入以 https:// 或 http:// 開頭的 URL"
+  },
+  "optPermDenied": {
+    "message": "不允許存取 $o$，因此擴充功能無法連線",
+    "placeholders": {
+      "o": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkCustom": {
+    "message": "已連線，有 $n$ 個模型：$m$。請選擇一個能讀取圖片的模型。",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optOkCustomVision": {
+    "message": "已連線，有 $n$ 個模型。這些可讀取圖片：$m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "wTitle": {
+    "message": "Bubble Translate 已就緒"
+  },
+  "wSub": {
+    "message": "直接用你的語言閱讀生肉漫畫，就在對話框裡。"
+  },
+  "w1Title": {
+    "message": "看看效果"
+  },
+  "w1Body": {
+    "message": "這是一頁日文漫畫。按下按鈕（或快捷鍵），看看每個對話框裡的文字如何改變。再按一次即可還原原始內容。"
+  },
+  "w1Button": {
+    "message": "翻譯此頁"
+  },
+  "w1Art": {
+    "message": "範例頁面是為此擴充功能原創的插圖。"
+  },
+  "w1Live": {
+    "message": "已設定金鑰：這將即時翻譯頁面。"
+  },
+  "w1Sample": {
+    "message": "還沒有金鑰：你將看到之前用相同擴充功能製作的結果。"
+  },
+  "w1BadgeSample": {
+    "message": "範例結果 · 新增金鑰即可翻譯任何頁面"
+  },
+  "w1BadgeLive": {
+    "message": "即時：$p1$ 行，耗時 $p2$ 秒",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "這是即時翻譯，使用你自己的金鑰。現在開啟任何漫畫頁面並按下快捷鍵。"
+  },
+  "w1SampleDone": {
+    "message": "這就是它在任何漫畫網站上的效果。若要即時翻譯，需要 AI 供應商的金鑰（步驟 2）。"
+  },
+  "w2Title": {
+    "message": "取得金鑰（約 2 分鐘）"
+  },
+  "w2Body": {
+    "message": "此擴充功能沒有伺服器：它會用你自己的金鑰，將頁面直接傳送給你選擇的 AI 模型。Google Gemini 有免費方案，每日有請求限制，足以試用並閱讀幾章而無需付費。（Gemini 在中國大陸無法使用：請使用下方的 DeepSeek。它需要小額儲值，兩頁的費用不到一分錢。）"
+  },
+  "w2Step1": {
+    "message": "開啟 Google AI Studio 並使用 Google 帳戶登入："
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "點擊「Create API key」並複製金鑰（以 AIza 開頭）。"
+  },
+  "w2Step3": {
+    "message": "貼在這裡並按下儲存。擴充功能會先檢查。"
+  },
+  "w2Placeholder": {
+    "message": "在此貼上你的金鑰（AIza… 或 sk-…）"
+  },
+  "w2Save": {
+    "message": "檢查並儲存"
+  },
+  "w2Other": {
+    "message": "改用 DeepSeek、OpenAI、OpenRouter 或本機模型"
+  },
+  "w2OtherBody": {
+    "message": "DeepSeek 兩頁費用不到一分錢，在這裡也能用：將它的金鑰（sk-…）貼在上面。若要用 OpenAI、OpenRouter、Qwen、Ollama 或 LM Studio，請開啟完整設定並選擇自訂。"
+  },
+  "w2Options": {
+    "message": "完整設定"
+  },
+  "w2Privacy": {
+    "message": "你的金鑰只會儲存在此瀏覽器中。頁面會從你的瀏覽器傳送給你選擇的供應商，不會傳到其他地方。"
+  },
+  "w2Ready": {
+    "message": "就緒：使用 $p1$。再試一次範例頁面，或開啟任何漫畫頁面。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "這看起來不像 Gemini（AIza…）或 DeepSeek（sk-…）金鑰。若使用其他供應商，請使用下方的完整設定。"
+  },
+  "w2TryNow": {
+    "message": "金鑰已儲存。再按一次按鈕即可即時翻譯範例。"
+  },
+  "w3Title": {
+    "message": "閱讀"
+  },
+  "w3Pin": {
+    "message": "釘選擴充功能：點擊工具列上的拼圖圖示，然後點擊 Bubble Translate 旁邊的圖釘。"
+  },
+  "w3Use": {
+    "message": "在任何漫畫頁面上，按下快捷鍵或點擊圖示。換頁、捲動或再按一次即可還原原始內容。"
+  },
+  "w3Shortcut": {
+    "message": "想要不同的快捷鍵？"
+  },
+  "w3ShortcutLink": {
+    "message": "變更"
+  },
+  "wIssue": {
+    "message": "回報問題"
+  },
+  "rateAsk": {
+    "message": "Bubble Translate 運作良好嗎？評分能幫助其他讀者找到它。"
+  },
+  "rateGo": {
+    "message": "評分 ★"
+  },
+  "rateNo": {
+    "message": "不用了"
+  },
+  "errKey": {
+    "message": "$p1$ 拒絕了 API 金鑰。請在擴充功能的選項中檢查。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "$p1$ 表示帳戶餘額不足。請儲值，或改用 Gemini 的免費方案。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "$p1$ 正在限制請求（請求過多，或免費額度已用完）。請稍等一分鐘再試。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "$p1$ 沒有此模型。請在擴充功能的選項中選擇其他模型（按測試列出）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "此模型無法讀取圖片。請在擴充功能的選項中選擇視覺模型。"
+  },
+  "errServer": {
+    "message": "$p1$ 發生伺服器錯誤。請稍後再試。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "無法連線到 AI 供應商。請檢查你的網路連線（若為自訂供應商，請檢查地址）。"
+  },
+  "errFormat": {
+    "message": "模型回應的格式不正確。請再試一次，或選擇其他模型。"
+  },
+  "optGuide": {
+    "message": "新手嗎？開啟設定指南（免費 Gemini 金鑰約 2 分鐘，並附範例頁面供試用）"
+  }
+}

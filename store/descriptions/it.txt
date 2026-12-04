@@ -1,0 +1,24 @@
+Traduttore di manga per raw manga: premi un tasto e l'intera pagina viene tradotta direttamente nei suoi balloon.
+
+Premi Alt+Shift+J (o clicca sull'icona) su qualsiasi pagina manga. Bubble Translate trova i balloon, cancella l'originale giapponese e inserisce la traduzione negli stessi balloon, con dimensioni adatte. Premi di nuovo, scorri o gira pagina per riavere l'originale.
+
+INIZIA IN DUE MINUTI
+• Dopo l'installazione si apre una pagina di configurazione con una pagina manga di esempio: vedi una traduzione prima di impostare qualsiasi cosa.
+• Poi incolla una chiave API. Google Gemini ha un piano gratuito (con un limite giornaliero); la pagina ti guida per ottenere una chiave in tre passaggi. In Cina continentale, usa DeepSeek: due pagine costano meno di un centesimo.
+
+COME FUNZIONA
+• Trova e numera prima ogni balloon sulla pagina, così l'IA deve solo dire quale riga va dove. Il testo finisce nel balloon giusto invece di fluttuare sopra il disegno.
+• Funziona su quasi qualsiasi sito e lettore, incluse le pagine disegnate su un canvas: traduce ciò che è sullo schermo.
+• Traduce in inglese, spagnolo, portoghese, indonesiano, vietnamita, thailandese, coreano, cinese, francese, tedesco, russo o qualsiasi lingua conosca il modello.
+
+USA LA TUA CHIAVE
+• Google Gemini, DeepSeek o qualsiasi API compatibile con OpenAI (OpenAI, OpenRouter, Qwen, o un modello locale con Ollama o LM Studio). Nessun abbonamento, nessun account con noi.
+• Circa quattro secondi per due pagine.
+
+PRIVACY
+• Non c'è nessun nostro server. Gli screenshot della pagina vanno direttamente dal tuo browser al provider IA che hai scelto, e da nessun'altra parte.
+• La tua chiave è salvata solo nel tuo browser.
+• Nessuna analisi, nessun tracciamento, nessun codice remoto.
+
+Un aiuto alla lettura per manga a cui hai già accesso; sostieni le uscite ufficiali.
+Gratuito e open source (MIT): https://github.com/Huuuuung/bubble-translate

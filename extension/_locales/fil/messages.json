@@ -1,0 +1,373 @@
+{
+  "extName": {
+    "message": "Bubble Translate – Tagasalin ng Manga"
+  },
+  "extDesc": {
+    "message": "Isalin ang manga sa kahit anong pahina gamit ang sarili mong Gemini, DeepSeek o OpenAI key, mismo sa loob ng bubble."
+  },
+  "actionTitle": {
+    "message": "Isalin ang nasa screen (pindutin muli para ibalik)"
+  },
+  "cmdDesc": {
+    "message": "Isalin ang nasa screen / ibalik"
+  },
+  "toastNoKey": {
+    "message": "Wala pang API key. Nabuksan ang setup page: ang libreng Gemini key ay tumatagal ng mga 2 minuto."
+  },
+  "toastWorking": {
+    "message": "Isinasalin…",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastDone": {
+    "message": "Naipasalin ang $n$ linya sa $s$ s ($d$). Lumipat ng pahina o pindutin muli para ibalik.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "s": {
+        "content": "$2"
+      },
+      "d": {
+        "content": "$3"
+      }
+    }
+  },
+  "toastNone": {
+    "message": "Walang tekstong maisasalin"
+  },
+  "toastCancelled": {
+    "message": "Kinansela"
+  },
+  "toastError": {
+    "message": "Error: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "tCapture": {
+    "message": "capture"
+  },
+  "tDetect": {
+    "message": "bubbles"
+  },
+  "tModel": {
+    "message": "model"
+  },
+  "tDraw": {
+    "message": "lettering"
+  },
+  "tThinking": {
+    "message": "thinking mode is on"
+  },
+  "optTitle": {
+    "message": "Mga setting ng Bubble Translate"
+  },
+  "optSub": {
+    "message": "Pindutin ang Alt+Shift+J (o i-click ang icon) para isalin ang nasa screen; lumipat ng pahina, mag-scroll o pindutin muli para ibalik. Ang iyong key ay nakaimbak lamang sa browser na ito."
+  },
+  "optProvider": {
+    "message": "Model provider"
+  },
+  "optProviderDs": {
+    "message": "DeepSeek (deepseek-flash, nagbabasa ng mga larawan)"
+  },
+  "optProviderGm": {
+    "message": "Google Gemini"
+  },
+  "optTarget": {
+    "message": "Isalin sa"
+  },
+  "optThinking": {
+    "message": "Hayaang mag-isip ang modelo bago sumagot"
+  },
+  "optThinkingHint": {
+    "message": "Ang off ay mas mabilis (mga 2 s bawat pahina gamit ang DeepSeek). Ang on ay tumatagal ng 10+ s bawat pahina at bihirang mas tumpak."
+  },
+  "optDsKey": {
+    "message": "DeepSeek API key"
+  },
+  "optGmKey": {
+    "message": "Gemini API key"
+  },
+  "optModel": {
+    "message": "Model"
+  },
+  "optTest": {
+    "message": "Subukan"
+  },
+  "optSave": {
+    "message": "I-save"
+  },
+  "optSaved": {
+    "message": "Na-save"
+  },
+  "optNeedKey": {
+    "message": "Maglagay muna ng key"
+  },
+  "optConnecting": {
+    "message": "Kumokonekta…"
+  },
+  "optFailed": {
+    "message": "Nabigo: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOk": {
+    "message": "Konektado: $m$",
+    "placeholders": {
+      "m": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkGemini": {
+    "message": "Konektado, $n$ model ang available. Inirerekomenda (flash): $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optReadsImages": {
+    "message": " (nagbabasa ng mga larawan)"
+  },
+  "optNoImages": {
+    "message": " (teksto lamang)"
+  },
+  "toastNoCustom": {
+    "message": "Hindi pa naka-set up ang custom provider: i-right-click ang icon ng extension → Options, punan ang URL at model, pagkatapos ay I-save"
+  },
+  "optProviderCu": {
+    "message": "Custom (OpenAI-compatible)"
+  },
+  "optCuBase": {
+    "message": "API base URL"
+  },
+  "optCuBaseHint": {
+    "message": "Ang bahagi bago ang /chat/completions, hal. https://api.openai.com/v1 · https://openrouter.ai/api/v1 · https://dashscope.aliyuncs.com/compatible-mode/v1 · http://localhost:11434/v1 (Ollama). Ang Chrome ay magtatanong nang isang beses para sa access sa site na ito kapag pinindot mo ang Test o Save."
+  },
+  "optCuKey": {
+    "message": "API key (iwanang blangko para sa lokal na server)"
+  },
+  "optCuModelHint": {
+    "message": "Ang modelo ay dapat nagbabasa ng mga larawan (vision model). Pindutin ang Test para makita ang mga available sa server."
+  },
+  "optBadBase": {
+    "message": "Maglagay ng URL na nagsisimula sa https:// o http://"
+  },
+  "optPermDenied": {
+    "message": "Hindi pinayagan ang access sa $o$, kaya hindi ito maabot ng extension",
+    "placeholders": {
+      "o": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkCustom": {
+    "message": "Konektado, $n$ model: $m$. Pumili ng isang nagbabasa ng mga larawan.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optOkCustomVision": {
+    "message": "Konektado, $n$ model. Ang mga ito ay nagbabasa ng mga larawan: $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "wTitle": {
+    "message": "Handa na ang Bubble Translate"
+  },
+  "wSub": {
+    "message": "Magbasa ng raw manga sa sarili mong wika, sa loob mismo ng mga speech bubble."
+  },
+  "w1Title": {
+    "message": "Makita itong gumana"
+  },
+  "w1Body": {
+    "message": "Ito ay isang Japanese manga page. Pindutin ang button (o ang shortcut) at panoorin ang teksto na magbago sa loob ng bawat bubble. Pindutin muli para mabalik ang orihinal."
+  },
+  "w1Button": {
+    "message": "Isalin ang pahinang ito"
+  },
+  "w1Art": {
+    "message": "Ang sample page ay orihinal na likha para sa extension na ito."
+  },
+  "w1Live": {
+    "message": "Naka-set na ang iyong key: isasalin nito ang pahina nang live."
+  },
+  "w1Sample": {
+    "message": "Wala pang key: makikita mo ang resultang ginawa kanina gamit ang parehong extension."
+  },
+  "w1BadgeSample": {
+    "message": "Sample na resulta · magdagdag ng key para makapagsalin ng kahit anong pahina"
+  },
+  "w1BadgeLive": {
+    "message": "Live: $p1$ linya sa $p2$ s",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "Live iyon, gamit ang sarili mong key. Ngayon, buksan ang kahit anong manga page at pindutin ang shortcut."
+  },
+  "w1SampleDone": {
+    "message": "Ganyan ang ginagawa nito sa kahit anong manga site. Para gawin itong live, kailangan nito ng key mula sa AI provider (hakbang 2)."
+  },
+  "w2Title": {
+    "message": "Kumuha ng key (mga 2 minuto)"
+  },
+  "w2Body": {
+    "message": "Walang server ang extension: ipinapadala nito ang pahina diretso sa AI model na pinili mo, gamit ang sarili mong key. Ang Google Gemini ay may libreng tier na may daily request limit, sapat para subukan at magbasa ng ilang chapters nang walang bayad. (Hindi available ang Gemini sa mainland China: gamitin ang DeepSeek, sa ibaba. Kailangan ng maliit na top-up, at ang dalawang pahina ay wala pang isang sentimo.)"
+  },
+  "w2Step1": {
+    "message": "Buksan ang Google AI Studio at mag-sign in gamit ang Google account:"
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "I-click ang \"Create API key\" at kopyahin ang key (nagsisimula sa AIza)."
+  },
+  "w2Step3": {
+    "message": "I-paste ito dito at pindutin ang Save. Sinusuri muna ito ng extension."
+  },
+  "w2Placeholder": {
+    "message": "I-paste ang iyong key dito (AIza… o sk-…)"
+  },
+  "w2Save": {
+    "message": "Suriin at i-save"
+  },
+  "w2Other": {
+    "message": "Gumamit ng DeepSeek, OpenAI, OpenRouter o lokal na modelo sa halip"
+  },
+  "w2OtherBody": {
+    "message": "Ang DeepSeek ay wala pang isang sentimo para sa dalawang pahina at gumagana rin dito: i-paste ang key nito (sk-…) sa itaas. Para sa OpenAI, OpenRouter, Qwen, Ollama o LM Studio, buksan ang full settings at piliin ang Custom."
+  },
+  "w2Options": {
+    "message": "Full settings"
+  },
+  "w2Privacy": {
+    "message": "Ang iyong key ay nakaimbak lamang sa browser na ito. Ang mga pahina ay mula sa iyong browser patungo sa provider na pinili mo, wala nang iba."
+  },
+  "w2Ready": {
+    "message": "Handa na: gumagamit ng $p1$. Subukan muli ang sample page, o buksan ang kahit anong manga page.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "Mukhang hindi ito Gemini (AIza…) o DeepSeek (sk-…) key. Para sa ibang provider, gamitin ang Full settings sa ibaba."
+  },
+  "w2TryNow": {
+    "message": "Na-save ang key. Pindutin muli ang button para isalin nang live ang sample."
+  },
+  "w3Title": {
+    "message": "Magbasa"
+  },
+  "w3Pin": {
+    "message": "I-pin ang extension: i-click ang puzzle icon sa toolbar, pagkatapos ang pin sa tabi ng Bubble Translate."
+  },
+  "w3Use": {
+    "message": "Sa kahit anong manga page, pindutin ang shortcut o i-click ang icon. Lumipat ng pahina, mag-scroll o pindutin muli para ibalik ang orihinal."
+  },
+  "w3Shortcut": {
+    "message": "Gusto ng ibang shortcut?"
+  },
+  "w3ShortcutLink": {
+    "message": "Palitan ito"
+  },
+  "wIssue": {
+    "message": "Mag-ulat ng problema"
+  },
+  "rateAsk": {
+    "message": "Gumagana nang maayos ang Bubble Translate? Ang rating ay makakatulong sa ibang mambabasa na mahanap ito."
+  },
+  "rateGo": {
+    "message": "I-rate ★"
+  },
+  "rateNo": {
+    "message": "Salamat na lang"
+  },
+  "errKey": {
+    "message": "Tinanggihan ng $p1$ ang API key. Suriin ito sa options ng extension.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "Sabi ng $p1$, wala nang balanse ang account. Mag-top up, o lumipat sa libreng tier ng Gemini.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "Nililimitahan ng $p1$ ang mga request (sobrang dami, o naubos ang libreng quota). Maghintay ng isang minuto at subukan muli.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "Walang ganitong model ang $p1$. Pumili ng iba sa options ng extension (pindutin ang Test para makita ang listahan).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "Hindi kayang magbasa ng mga larawan ng modelong ito. Pumili ng vision model sa options ng extension."
+  },
+  "errServer": {
+    "message": "Nagkaroon ng server error ang $p1$. Subukan muli mamaya.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "Hindi maabot ang AI provider. Suriin ang iyong internet connection (o ang address, para sa custom provider)."
+  },
+  "errFormat": {
+    "message": "Ang sagot ng modelo ay wala sa inaasahang format. Subukan muli, o pumili ng ibang modelo."
+  },
+  "optGuide": {
+    "message": "Bago ka pa lang? Buksan ang setup guide (libreng Gemini key sa mga 2 minuto, at isang sample page na masusubukan)"
+  }
+}

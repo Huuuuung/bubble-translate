@@ -1,0 +1,373 @@
+{
+  "extName": {
+    "message": "Bubble Translate – แปลมังงะ"
+  },
+  "extDesc": {
+    "message": "แปลมังงะบนหน้าเว็บใดก็ได้ด้วยคีย์ DeepSeek, Gemini หรือ OpenAI ที่คุณมี ค้นหาบับเบิล ลบข้อความ แล้วใส่คำแปล"
+  },
+  "actionTitle": {
+    "message": "แปลสิ่งที่อยู่บนหน้าจอ (กดอีกครั้งเพื่อคืนค่า)"
+  },
+  "cmdDesc": {
+    "message": "แปลสิ่งที่อยู่บนหน้าจอ / คืนค่า"
+  },
+  "toastNoKey": {
+    "message": "ยังไม่มีคีย์ API หน้าตั้งค่าเปิดขึ้นแล้ว: คีย์ Gemini ฟรีใช้เวลาประมาณ 2 นาที"
+  },
+  "toastWorking": {
+    "message": "กำลังแปล…",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastDone": {
+    "message": "แปล $n$ บรรทัดใน $s$ วินาที ($d$) เปลี่ยนหน้าหรือกดอีกครั้งเพื่อคืนค่า",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "s": {
+        "content": "$2"
+      },
+      "d": {
+        "content": "$3"
+      }
+    }
+  },
+  "toastNone": {
+    "message": "ไม่พบข้อความให้แปล"
+  },
+  "toastCancelled": {
+    "message": "ยกเลิกแล้ว"
+  },
+  "toastError": {
+    "message": "ข้อผิดพลาด: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "tCapture": {
+    "message": "จับภาพ"
+  },
+  "tDetect": {
+    "message": "บับเบิล"
+  },
+  "tModel": {
+    "message": "โมเดล"
+  },
+  "tDraw": {
+    "message": "ใส่ข้อความ"
+  },
+  "tThinking": {
+    "message": "โหมดคิดเปิดอยู่"
+  },
+  "optTitle": {
+    "message": "ตั้งค่า Bubble Translate"
+  },
+  "optSub": {
+    "message": "กด Alt+Shift+J (หรือคลิกไอคอน) เพื่อแปลสิ่งที่อยู่บนหน้าจอ เปลี่ยนหน้าหรือเลื่อนหรือกดอีกครั้งเพื่อคืนค่า คีย์ของคุณเก็บไว้ในเบราว์เซอร์นี้เท่านั้น"
+  },
+  "optProvider": {
+    "message": "ผู้ให้บริการโมเดล"
+  },
+  "optProviderDs": {
+    "message": "DeepSeek (deepseek-flash อ่านรูปภาพได้)"
+  },
+  "optProviderGm": {
+    "message": "Google Gemini"
+  },
+  "optTarget": {
+    "message": "แปลเป็น"
+  },
+  "optThinking": {
+    "message": "ให้โมเดลคิดก่อนตอบ"
+  },
+  "optThinkingHint": {
+    "message": "ปิดจะเร็วขึ้นมาก (ประมาณ 2 วินาทีต่อหน้าด้วย DeepSeek) เปิดจะใช้เวลา 10+ วินาทีต่อหน้าและแม่นขึ้นน้อยมาก"
+  },
+  "optDsKey": {
+    "message": "คีย์ API DeepSeek"
+  },
+  "optGmKey": {
+    "message": "คีย์ API Gemini"
+  },
+  "optModel": {
+    "message": "โมเดล"
+  },
+  "optTest": {
+    "message": "ทดสอบ"
+  },
+  "optSave": {
+    "message": "บันทึก"
+  },
+  "optSaved": {
+    "message": "บันทึกแล้ว"
+  },
+  "optNeedKey": {
+    "message": "ใส่คีย์ก่อน"
+  },
+  "optConnecting": {
+    "message": "กำลังเชื่อมต่อ…"
+  },
+  "optFailed": {
+    "message": "ล้มเหลว: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOk": {
+    "message": "เชื่อมต่อแล้ว: $m$",
+    "placeholders": {
+      "m": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkGemini": {
+    "message": "เชื่อมต่อแล้ว มี $n$ โมเดล แนะนำ (flash): $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optReadsImages": {
+    "message": " (อ่านรูปภาพได้)"
+  },
+  "optNoImages": {
+    "message": " (ข้อความเท่านั้น)"
+  },
+  "toastNoCustom": {
+    "message": "ยังไม่ได้ตั้งค่าผู้ให้บริการกำหนดเอง: คลิกขวาที่ไอคอนส่วนขยาย → ตัวเลือก กรอก URL และโมเดล แล้วกดบันทึก"
+  },
+  "optProviderCu": {
+    "message": "กำหนดเอง (รองรับ OpenAI)"
+  },
+  "optCuBase": {
+    "message": "URL ฐาน API"
+  },
+  "optCuBaseHint": {
+    "message": "ส่วนที่อยู่ก่อน /chat/completions เช่น https://api.openai.com/v1 · https://openrouter.ai/api/v1 · https://dashscope.aliyuncs.com/compatible-mode/v1 · http://localhost:11434/v1 (Ollama) Chrome จะถามสิทธิ์เข้าถึงไซต์นี้ครั้งเดียวเมื่อคุณกดทดสอบหรือบันทึก"
+  },
+  "optCuKey": {
+    "message": "คีย์ API (เว้นว่างสำหรับเซิร์ฟเวอร์ในเครื่อง)"
+  },
+  "optCuModelHint": {
+    "message": "โมเดลต้องอ่านรูปภาพได้ (โมเดลวิชัน) กดทดสอบเพื่อดูรายการที่เซิร์ฟเวอร์มี"
+  },
+  "optBadBase": {
+    "message": "ใส่ URL ที่ขึ้นต้นด้วย https:// หรือ http://"
+  },
+  "optPermDenied": {
+    "message": "ไม่ได้รับอนุญาตให้เข้าถึง $o$ ส่วนขยายจึงเข้าถึงไม่ได้",
+    "placeholders": {
+      "o": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkCustom": {
+    "message": "เชื่อมต่อแล้ว มี $n$ โมเดล: $m$ เลือกโมเดลที่อ่านรูปภาพได้",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optOkCustomVision": {
+    "message": "เชื่อมต่อแล้ว มี $n$ โมเดล โมเดลที่อ่านรูปภาพได้: $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "wTitle": {
+    "message": "Bubble Translate พร้อมแล้ว"
+  },
+  "wSub": {
+    "message": "อ่านมังงะดิบในภาษาของคุณได้เลยในบับเบิลคำพูด"
+  },
+  "w1Title": {
+    "message": "ดูการทำงาน"
+  },
+  "w1Body": {
+    "message": "นี่คือหน้ามังงะญี่ปุ่น กดปุ่ม (หรือทางลัด) แล้วดูข้อความเปลี่ยนในแต่ละบับเบิล กดอีกครั้งเพื่อคืนต้นฉบับ"
+  },
+  "w1Button": {
+    "message": "แปลหน้านี้"
+  },
+  "w1Art": {
+    "message": "หน้าตัวอย่างเป็นภาพวาดต้นฉบับที่ทำขึ้นสำหรับส่วนขยายนี้"
+  },
+  "w1Live": {
+    "message": "ตั้งค่าคีย์แล้ว: จะแปลหน้าแบบสด"
+  },
+  "w1Sample": {
+    "message": "ยังไม่มีคีย์: คุณจะเห็นผลลัพธ์ที่ทำไว้ก่อนหน้าด้วยส่วนขยายเดียวกัน"
+  },
+  "w1BadgeSample": {
+    "message": "ผลลัพธ์ตัวอย่าง · เพิ่มคีย์เพื่อแปลหน้าใดก็ได้"
+  },
+  "w1BadgeLive": {
+    "message": "สด: $p1$ บรรทัดใน $p2$ วินาที",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "นั่นคือการแปลสดด้วยคีย์ของคุณเอง ตอนนี้เปิดหน้ามังงะใดก็ได้แล้วกดทางลัด"
+  },
+  "w1SampleDone": {
+    "message": "นั่นคือสิ่งที่มันทำบนเว็บมังงะใดก็ได้ หากต้องการแปลสด ต้องใช้คีย์จากผู้ให้บริการ AI (ขั้นตอนที่ 2)"
+  },
+  "w2Title": {
+    "message": "รับคีย์ (ประมาณ 2 นาที)"
+  },
+  "w2Body": {
+    "message": "ส่วนขยายไม่มีเซิร์ฟเวอร์: มันส่งหน้าเว็บตรงไปยังโมเดล AI ที่คุณเลือกด้วยคีย์ของคุณเอง Google Gemini มีระดับฟรีที่มีขีดจำกัดคำขอรายวัน เพียงพอที่จะลองและอ่านไม่กี่ตอนโดยไม่เสียเงิน (Gemini ไม่มีในจีนแผ่นดินใหญ่: ใช้ DeepSeek ด้านล่าง ต้องเติมเงินเล็กน้อย และสองหน้าราคาไม่ถึงหนึ่งเซนต์)"
+  },
+  "w2Step1": {
+    "message": "เปิด Google AI Studio แล้วลงชื่อเข้าใช้ด้วยบัญชี Google:"
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "คลิก \"Create API key\" แล้วคัดลอกคีย์ (ขึ้นต้นด้วย AIza)"
+  },
+  "w2Step3": {
+    "message": "วางที่นี่แล้วกดบันทึก ส่วนขยายจะตรวจสอบก่อน"
+  },
+  "w2Placeholder": {
+    "message": "วางคีย์ของคุณที่นี่ (AIza… หรือ sk-…)"
+  },
+  "w2Save": {
+    "message": "ตรวจสอบและบันทึก"
+  },
+  "w2Other": {
+    "message": "ใช้ DeepSeek, OpenAI, OpenRouter หรือโมเดลในเครื่องแทน"
+  },
+  "w2OtherBody": {
+    "message": "DeepSeek ราคาไม่ถึงหนึ่งเซนต์สำหรับสองหน้าและใช้ได้ที่นี่เช่นกัน: วางคีย์ (sk-…) ด้านบน สำหรับ OpenAI, OpenRouter, Qwen, Ollama หรือ LM Studio ให้เปิดการตั้งค่าเต็มแล้วเลือกกำหนดเอง"
+  },
+  "w2Options": {
+    "message": "การตั้งค่าเต็ม"
+  },
+  "w2Privacy": {
+    "message": "คีย์ของคุณเก็บไว้ในเบราว์เซอร์นี้เท่านั้น หน้าเว็บส่งจากเบราว์เซอร์ของคุณไปยังผู้ให้บริการที่คุณเลือก ไม่ไปที่อื่น"
+  },
+  "w2Ready": {
+    "message": "พร้อม: ใช้ $p1$ ลองหน้าตัวอย่างอีกครั้ง หรือเปิดหน้ามังงะใดก็ได้",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "ดูเหมือนไม่ใช่คีย์ Gemini (AIza…) หรือ DeepSeek (sk-…) สำหรับผู้ให้บริการอื่น ให้ใช้การตั้งค่าเต็มด้านล่าง"
+  },
+  "w2TryNow": {
+    "message": "บันทึกคีย์แล้ว กดปุ่มอีกครั้งเพื่อแปลตัวอย่างแบบสด"
+  },
+  "w3Title": {
+    "message": "อ่าน"
+  },
+  "w3Pin": {
+    "message": "ปักหมุดส่วนขยาย: คลิกไอคอนจิ๊กซอว์ในแถบเครื่องมือ แล้วคลิกหมุดข้าง Bubble Translate"
+  },
+  "w3Use": {
+    "message": "บนหน้ามังงะใดก็ได้ กดทางลัดหรือคลิกไอคอน เปลี่ยนหน้าหรือเลื่อนหรือกดอีกครั้งเพื่อคืนต้นฉบับ"
+  },
+  "w3Shortcut": {
+    "message": "ต้องการทางลัดอื่น?"
+  },
+  "w3ShortcutLink": {
+    "message": "เปลี่ยน"
+  },
+  "wIssue": {
+    "message": "รายงานปัญหา"
+  },
+  "rateAsk": {
+    "message": "Bubble Translate ทำงานดีไหม? การให้คะแนนช่วยให้นักอ่านคนอื่นค้นพบ"
+  },
+  "rateGo": {
+    "message": "ให้คะแนน ★"
+  },
+  "rateNo": {
+    "message": "ไม่ขอบคุณ"
+  },
+  "errKey": {
+    "message": "$p1$ ปฏิเสธคีย์ API ตรวจสอบในการตั้งค่าส่วนขยาย",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "$p1$ แจ้งว่าบัญชีไม่มียอดคงเหลือ เติมเงินหรือเปลี่ยนไปใช้ระดับฟรีของ Gemini",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "$p1$ จำกัดคำขอ (มากเกินไปหรือโควตาฟรีหมดแล้ว) รอสักครู่แล้วลองอีกครั้ง",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "$p1$ ไม่มีโมเดลนี้ เลือกอื่นในการตั้งค่าส่วนขยาย (กดทดสอบเพื่อดูรายการ)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "โมเดลนี้ไม่สามารถอ่านรูปภาพได้ เลือกโมเดลวิชันในการตั้งค่าส่วนขยาย"
+  },
+  "errServer": {
+    "message": "$p1$ เกิดข้อผิดพลาดเซิร์ฟเวอร์ ลองอีกครั้งในอีกสักครู่",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "ไม่สามารถเข้าถึงผู้ให้บริการ AI ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต (หรือที่อยู่สำหรับผู้ให้บริการกำหนดเอง)"
+  },
+  "errFormat": {
+    "message": "คำตอบของโมเดลไม่ได้อยู่ในรูปแบบที่คาดไว้ ลองอีกครั้งหรือเลือกโมเดลอื่น"
+  },
+  "optGuide": {
+    "message": "ใหม่ที่นี่? เปิดคู่มือการตั้งค่า (คีย์ Gemini ฟรีในประมาณ 2 นาที และหน้าตัวอย่างให้ลอง)"
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "extName": {
+    "message": "Bubble Translate – Manga-Übersetzer"
+  },
+  "extDesc": {
+    "message": "Übersetze Manga auf jeder Seite mit deinem eigenen Gemini-, DeepSeek- oder OpenAI-Schlüssel – direkt in den Sprechblasen."
+  },
+  "actionTitle": {
+    "message": "Übersetze, was auf dem Bildschirm ist (erneut drücken zum Wiederherstellen)"
+  },
+  "cmdDesc": {
+    "message": "Übersetze, was auf dem Bildschirm ist / wiederherstellen"
+  },
+  "toastNoKey": {
+    "message": "Noch kein API-Schlüssel. Die Einrichtungsseite wurde geöffnet: Ein kostenloser Gemini-Schlüssel dauert etwa 2 Minuten."
+  },
+  "toastWorking": {
+    "message": "Übersetze…",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastDone": {
+    "message": "$n$ Zeilen in $s$ s übersetzt ($d$). Blättere um oder drücke erneut, um wiederherzustellen.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "s": {
+        "content": "$2"
+      },
+      "d": {
+        "content": "$3"
+      }
+    }
+  },
+  "toastNone": {
+    "message": "Kein zu übersetzender Text gefunden"
+  },
+  "toastCancelled": {
+    "message": "Abgebrochen"
+  },
+  "toastError": {
+    "message": "Fehler: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "tCapture": {
+    "message": "erfassen"
+  },
+  "tDetect": {
+    "message": "Sprechblasen"
+  },
+  "tModel": {
+    "message": "Modell"
+  },
+  "tDraw": {
+    "message": "Lettering"
+  },
+  "tThinking": {
+    "message": "Denkmodus ist an"
+  },
+  "optTitle": {
+    "message": "Bubble Translate-Einstellungen"
+  },
+  "optSub": {
+    "message": "Drücke Alt+Shift+J (oder klicke auf das Symbol), um zu übersetzen, was auf dem Bildschirm ist; blättere um, scrolle oder drücke erneut, um wiederherzustellen. Dein Schlüssel wird nur in diesem Browser gespeichert."
+  },
+  "optProvider": {
+    "message": "Modellanbieter"
+  },
+  "optProviderDs": {
+    "message": "DeepSeek (deepseek-flash, liest Bilder)"
+  },
+  "optProviderGm": {
+    "message": "Google Gemini"
+  },
+  "optTarget": {
+    "message": "Übersetzen nach"
+  },
+  "optThinking": {
+    "message": "Das Modell vor der Antwort nachdenken lassen"
+  },
+  "optThinkingHint": {
+    "message": "Aus ist viel schneller (etwa 2 s pro Seite mit DeepSeek). An dauert 10+ s pro Seite und ist selten genauer."
+  },
+  "optDsKey": {
+    "message": "DeepSeek API-Schlüssel"
+  },
+  "optGmKey": {
+    "message": "Gemini API-Schlüssel"
+  },
+  "optModel": {
+    "message": "Modell"
+  },
+  "optTest": {
+    "message": "Testen"
+  },
+  "optSave": {
+    "message": "Speichern"
+  },
+  "optSaved": {
+    "message": "Gespeichert"
+  },
+  "optNeedKey": {
+    "message": "Gib zuerst einen Schlüssel ein"
+  },
+  "optConnecting": {
+    "message": "Verbinde…"
+  },
+  "optFailed": {
+    "message": "Fehlgeschlagen: $e$",
+    "placeholders": {
+      "e": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOk": {
+    "message": "Verbunden: $m$",
+    "placeholders": {
+      "m": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkGemini": {
+    "message": "Verbunden, $n$ Modelle verfügbar. Empfohlen (flash): $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optReadsImages": {
+    "message": " (liest Bilder)"
+  },
+  "optNoImages": {
+    "message": " (nur Text)"
+  },
+  "toastNoCustom": {
+    "message": "Benutzerdefinierter Anbieter noch nicht eingerichtet: Rechtsklick auf das Erweiterungssymbol → Optionen, URL und Modell eingeben, dann Speichern"
+  },
+  "optProviderCu": {
+    "message": "Benutzerdefiniert (OpenAI-kompatibel)"
+  },
+  "optCuBase": {
+    "message": "API-Basis-URL"
+  },
+  "optCuBaseHint": {
+    "message": "Der Teil vor /chat/completions, z. B. https://api.openai.com/v1 · https://openrouter.ai/api/v1 · https://dashscope.aliyuncs.com/compatible-mode/v1 · http://localhost:11434/v1 (Ollama). Chrome fragt einmal nach Zugriff auf diese eine Seite, wenn du Testen oder Speichern drückst."
+  },
+  "optCuKey": {
+    "message": "API-Schlüssel (leer lassen für einen lokalen Server)"
+  },
+  "optCuModelHint": {
+    "message": "Das Modell muss Bilder lesen können (ein Vision-Modell). Drücke Testen, um die verfügbaren Modelle aufzulisten."
+  },
+  "optBadBase": {
+    "message": "Gib eine URL ein, die mit https:// oder http:// beginnt"
+  },
+  "optPermDenied": {
+    "message": "Zugriff auf $o$ wurde nicht erlaubt, daher kann die Erweiterung es nicht erreichen",
+    "placeholders": {
+      "o": {
+        "content": "$1"
+      }
+    }
+  },
+  "optOkCustom": {
+    "message": "Verbunden, $n$ Modelle: $m$. Wähle eines, das Bilder liest.",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "optOkCustomVision": {
+    "message": "Verbunden, $n$ Modelle. Diese lesen Bilder: $m$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "m": {
+        "content": "$2"
+      }
+    }
+  },
+  "wTitle": {
+    "message": "Bubble Translate ist bereit"
+  },
+  "wSub": {
+    "message": "Lies rohe Manga in deiner eigenen Sprache, direkt in den Sprechblasen."
+  },
+  "w1Title": {
+    "message": "Sieh es in Aktion"
+  },
+  "w1Body": {
+    "message": "Dies ist eine japanische Manga-Seite. Drücke den Button (oder die Tastenkombination) und sieh zu, wie sich der Text in jeder Sprechblase ändert. Drücke erneut, um das Original zurückzubekommen."
+  },
+  "w1Button": {
+    "message": "Diese Seite übersetzen"
+  },
+  "w1Art": {
+    "message": "Die Beispielseite ist Originalkunst, die für diese Erweiterung erstellt wurde."
+  },
+  "w1Live": {
+    "message": "Dein Schlüssel ist gesetzt: Dies wird die Seite live übersetzen."
+  },
+  "w1Sample": {
+    "message": "Noch kein Schlüssel: Du siehst ein früheres Ergebnis mit derselben Erweiterung."
+  },
+  "w1BadgeSample": {
+    "message": "Beispielergebnis · Füge einen Schlüssel hinzu, um jede Seite zu übersetzen"
+  },
+  "w1BadgeLive": {
+    "message": "Live: $p1$ Zeilen in $p2$ s",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "w1LiveDone": {
+    "message": "Das war live, mit deinem eigenen Schlüssel. Öffne jetzt eine beliebige Manga-Seite und drücke die Tastenkombination."
+  },
+  "w1SampleDone": {
+    "message": "Das macht es auf jeder Manga-Seite. Um es live zu machen, braucht es einen Schlüssel von einem KI-Anbieter (Schritt 2)."
+  },
+  "w2Title": {
+    "message": "Hole dir einen Schlüssel (etwa 2 Minuten)"
+  },
+  "w2Body": {
+    "message": "Die Erweiterung hat keinen Server: Sie sendet die Seite direkt an ein KI-Modell deiner Wahl, mit deinem eigenen Schlüssel. Google Gemini hat eine kostenlose Stufe mit einem täglichen Anfrage-Limit, genug zum Ausprobieren und um ein paar Kapitel ohne Bezahlung zu lesen. (Gemini ist im chinesischen Festland nicht verfügbar: Nutze DeepSeek, unten. Es erfordert eine kleine Aufladung, und zwei Seiten kosten weniger als einen Cent.)"
+  },
+  "w2Step1": {
+    "message": "Öffne Google AI Studio und melde dich mit einem Google-Konto an:"
+  },
+  "w2Link": {
+    "message": "aistudio.google.com/apikey"
+  },
+  "w2Step2": {
+    "message": "Klicke auf \"Create API key\" und kopiere den Schlüssel (er beginnt mit AIza)."
+  },
+  "w2Step3": {
+    "message": "Füge ihn hier ein und drücke Speichern. Die Erweiterung prüft ihn zuerst."
+  },
+  "w2Placeholder": {
+    "message": "Füge deinen Schlüssel hier ein (AIza… oder sk-…)"
+  },
+  "w2Save": {
+    "message": "Prüfen und speichern"
+  },
+  "w2Other": {
+    "message": "Nutze stattdessen DeepSeek, OpenAI, OpenRouter oder ein lokales Modell"
+  },
+  "w2OtherBody": {
+    "message": "DeepSeek kostet weniger als einen Cent für zwei Seiten und funktioniert auch hier: Füge seinen Schlüssel (sk-…) oben ein. Für OpenAI, OpenRouter, Qwen, Ollama oder LM Studio öffne die vollständigen Einstellungen und wähle Benutzerdefiniert."
+  },
+  "w2Options": {
+    "message": "Vollständige Einstellungen"
+  },
+  "w2Privacy": {
+    "message": "Dein Schlüssel wird nur in diesem Browser gespeichert. Seiten gehen von deinem Browser an den von dir gewählten Anbieter, nirgendwo anders hin."
+  },
+  "w2Ready": {
+    "message": "Bereit: Verwende $p1$. Probiere die Beispielseite erneut aus oder öffne eine beliebige Manga-Seite.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "w2Unknown": {
+    "message": "Das sieht nicht wie ein Gemini- (AIza…) oder DeepSeek-Schlüssel (sk-…) aus. Für andere Anbieter nutze die vollständigen Einstellungen unten."
+  },
+  "w2TryNow": {
+    "message": "Schlüssel gespeichert. Drücke erneut den Button, um das Beispiel live zu übersetzen."
+  },
+  "w3Title": {
+    "message": "Lesen"
+  },
+  "w3Pin": {
+    "message": "Hefte die Erweiterung an: Klicke auf das Puzzle-Symbol in der Symbolleiste, dann auf die Nadel neben Bubble Translate."
+  },
+  "w3Use": {
+    "message": "Drücke auf jeder Manga-Seite die Tastenkombination oder klicke auf das Symbol. Blättere um, scrolle oder drücke erneut, um das Original wiederherzustellen."
+  },
+  "w3Shortcut": {
+    "message": "Möchtest du eine andere Tastenkombination?"
+  },
+  "w3ShortcutLink": {
+    "message": "Ändern"
+  },
+  "wIssue": {
+    "message": "Problem melden"
+  },
+  "rateAsk": {
+    "message": "Bubble Translate funktioniert gut? Eine Bewertung hilft anderen Lesern, es zu finden."
+  },
+  "rateGo": {
+    "message": "Bewerten ★"
+  },
+  "rateNo": {
+    "message": "Nein danke"
+  },
+  "errKey": {
+    "message": "$p1$ hat den API-Schlüssel abgelehnt. Überprüfe ihn in den Optionen der Erweiterung.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBalance": {
+    "message": "$p1$ sagt, dass das Konto kein Guthaben mehr hat. Lade es auf oder wechsle zur kostenlosen Gemini-Stufe.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errRate": {
+    "message": "$p1$ begrenzt Anfragen (zu viele oder das kostenlose Kontingent ist aufgebraucht). Warte eine Minute und versuche es erneut.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errModel": {
+    "message": "$p1$ hat dieses Modell nicht. Wähle ein anderes in den Optionen der Erweiterung (drücke Testen, um sie aufzulisten).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errVision": {
+    "message": "Dieses Modell kann keine Bilder lesen. Wähle ein Vision-Modell in den Optionen der Erweiterung."
+  },
+  "errServer": {
+    "message": "$p1$ hatte einen Serverfehler. Versuche es gleich noch einmal.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errNetwork": {
+    "message": "Der KI-Anbieter war nicht erreichbar. Überprüfe deine Internetverbindung (oder die Adresse, bei einem benutzerdefinierten Anbieter)."
+  },
+  "errFormat": {
+    "message": "Die Antwort des Modells war nicht im erwarteten Format. Versuche es erneut oder wähle ein anderes Modell."
+  },
+  "optGuide": {
+    "message": "Neu hier? Öffne die Einrichtungsanleitung (kostenloser Gemini-Schlüssel in etwa 2 Minuten und eine Beispielseite zum Ausprobieren)"
+  }
+}

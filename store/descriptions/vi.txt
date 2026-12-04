@@ -1,0 +1,24 @@
+Trình dịch manga cho raw manga: nhấn một phím và toàn bộ trang được dịch ngay trong bong bóng thoại.
+
+Nhấn Alt+Shift+J (hoặc nhấp vào biểu tượng) trên bất kỳ trang manga nào. Bubble Translate tìm các bong bóng thoại, xóa văn bản tiếng Nhật gốc và đặt bản dịch vào đúng bong bóng đó, với kích thước phù hợp. Nhấn lại, cuộn hoặc lật trang để lấy lại bản gốc.
+
+BẮT ĐẦU TRONG HAI PHÚT
+• Sau khi cài đặt, một trang thiết lập mở ra với một trang manga mẫu: xem bản dịch trước khi bạn thiết lập bất cứ điều gì.
+• Sau đó dán khóa API. Google Gemini có gói miễn phí (với giới hạn hàng ngày); trang hướng dẫn bạn lấy khóa trong ba bước. Ở Trung Quốc đại lục, hãy dùng DeepSeek: hai trang tốn chưa đến một xu.
+
+CÁCH HOẠT ĐỘNG
+• Nó tìm và đánh số mọi bong bóng trên trang trước, để AI chỉ cần nói dòng nào đi đâu. Văn bản nằm đúng bong bóng thay vì trôi nổi trên hình.
+• Hoạt động trên hầu hết mọi trang web và trình đọc, kể cả các trang được vẽ trên canvas: nó dịch những gì trên màn hình của bạn.
+• Dịch sang tiếng Anh, Tây Ban Nha, Bồ Đào Nha, Indonesia, Việt, Thái, Hàn, Trung, Pháp, Đức, Nga hoặc bất kỳ ngôn ngữ nào mà mô hình biết.
+
+MANG KHÓA CỦA RIÊNG BẠN
+• Google Gemini, DeepSeek, hoặc bất kỳ API tương thích OpenAI nào (OpenAI, OpenRouter, Qwen, hoặc mô hình cục bộ với Ollama hoặc LM Studio). Không đăng ký, không tài khoản với chúng tôi.
+• Khoảng bốn giây cho hai trang.
+
+QUYỀN RIÊNG TƯ
+• Không có máy chủ của chúng tôi. Ảnh chụp màn hình của trang được gửi thẳng từ trình duyệt của bạn đến nhà cung cấp AI mà bạn chọn, và không đi đâu khác.
+• Khóa của bạn chỉ được lưu trong trình duyệt của bạn.
+• Không phân tích, không theo dõi, không mã từ xa.
+
+Một công cụ hỗ trợ đọc cho manga mà bạn đã có quyền truy cập; vui lòng ủng hộ các bản phát hành chính thức.
+Miễn phí và mã nguồn mở (MIT): https://github.com/Huuuuung/bubble-translate

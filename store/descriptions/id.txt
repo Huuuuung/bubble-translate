@@ -1,0 +1,24 @@
+Penerjemah manga untuk raw manga: tekan satu tombol dan seluruh halaman diterjemahkan langsung di dalam balon percakapannya.
+
+Tekan Alt+Shift+J (atau klik ikonnya) di halaman manga mana pun. Bubble Translate menemukan balon percakapan, menghapus teks Jepang asli dan menuliskan terjemahannya kembali ke balon yang sama, dengan ukuran yang pas. Tekan lagi, gulir atau ganti halaman untuk mengembalikan teks aslinya.
+
+MULAI DALAM DUA MENIT
+• Setelah Anda memasang, halaman pengaturan terbuka dengan contoh halaman manga: lihat terjemahan sebelum Anda mengatur apa pun.
+• Lalu tempel kunci API. Google Gemini punya paket gratis (dengan batas harian); halaman itu memandu Anda mendapatkan kunci dalam tiga langkah. Di Tiongkok daratan, gunakan DeepSeek: dua halaman biayanya kurang dari satu sen.
+
+CARA KERJANYA
+• Aplikasi ini menemukan dan memberi nomor pada setiap balon di halaman terlebih dahulu, jadi AI hanya perlu menyebutkan baris mana diletakkan di mana. Teks masuk ke balon yang tepat, bukan melayang di atas gambar.
+• Berfungsi di hampir semua situs dan pembaca, termasuk halaman yang digambar di canvas: aplikasi menerjemahkan apa yang ada di layar Anda.
+• Terjemahkan ke bahasa Inggris, Spanyol, Portugis, Indonesia, Vietnam, Thailand, Korea, Mandarin, Prancis, Jerman, Rusia, atau bahasa apa pun yang diketahui modelnya.
+
+BAWA KUNCI ANDA SENDIRI
+• Google Gemini, DeepSeek, atau API apa pun yang kompatibel dengan OpenAI (OpenAI, OpenRouter, Qwen, atau model lokal dengan Ollama atau LM Studio). Tanpa langganan, tanpa akun dengan kami.
+• Sekitar empat detik untuk dua halaman.
+
+PRIVASI
+• Tidak ada server dari kami. Tangkapan layar halaman dikirim langsung dari browser Anda ke penyedia AI yang Anda pilih, dan tidak ke mana pun selain itu.
+• Kunci Anda hanya disimpan di browser Anda.
+• Tanpa analitik, tanpa pelacakan, tanpa kode jarak jauh.
+
+Alat bantu baca untuk manga yang sudah Anda akses; dukung rilis resminya.
+Gratis dan open source (MIT): https://github.com/Huuuuung/bubble-translate

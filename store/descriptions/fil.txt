@@ -1,0 +1,24 @@
+Tagasalin ng manga para sa raw manga: pindutin ang isang key at ang buong pahina ay isasalin sa loob mismo ng mga speech bubble nito.
+
+Pindutin ang Alt+Shift+J (o i-click ang icon) sa anumang pahina ng manga. Hinahanap ng Bubble Translate ang mga speech bubble, pinapawi ang orihinal na Japanese at isinusulat muli ang salin sa parehong mga bubble, kasya sa laki. Pindutin muli, mag-scroll o maglipat ng pahina para maibalik ang orihinal.
+
+MAGSIMULA SA DALAWANG MINUTO
+• Pagkatapos mong i-install, may setup page na magbubukas na may sample na pahina ng manga: makakita ka ng salin bago ka mag-set up ng kahit ano.
+• Pagkatapos, i-paste ang API key. May libreng tier ang Google Gemini (may daily limit); ipapaliwanag ng page kung paano kumuha ng key sa tatlong hakbang. Sa mainland China, gamitin ang DeepSeek: dalawang pahina ay wala pang isang sentimo.
+
+PAANO ITO GUMAGANA
+• Hinahanap at binibilang muna nito ang bawat bubble sa pahina, para ang AI lang ang magsasabi kung aling linya ang pupunta saan. Napupunta ang teksto sa tamang bubble sa halip na lumutang sa ibabaw ng art.
+• Gumagana sa halos anumang site at reader, kasama ang mga pahinang iginuhit sa canvas: isinasalin nito ang nasa screen mo.
+• Magsalin sa Ingles, Espanyol, Portuges, Indonesian, Vietnamese, Thai, Korean, Chinese, French, German, Russian o anumang wikang alam ng modelo.
+
+MAGDALA NG SARILING KEY
+• Google Gemini, DeepSeek, o anumang OpenAI-compatible API (OpenAI, OpenRouter, Qwen, o lokal na modelo gamit ang Ollama o LM Studio). Walang subscription, walang account sa amin.
+• Mga apat na segundo para sa dalawang pahina.
+
+PRIVACY
+• Wala kaming server. Ang mga screenshot ng pahina ay direktang mula sa browser mo papunta sa AI provider na pinili mo, at wala nang iba.
+• Ang key mo ay nakaimbak lamang sa browser mo.
+• Walang analytics, walang tracking, walang remote code.
+
+Isang pantulong sa pagbabasa para sa manga na may access ka na; pakisupportahan ang official releases.
+Libre at open source (MIT): https://github.com/Huuuuung/bubble-translate
