@@ -9,6 +9,7 @@ START IN TWO MINUTES
 HOW IT WORKS
 • It finds and numbers every bubble on the page first, so the AI only has to say which line goes where. Text lands in the right bubble instead of floating over the art.
 • Works on almost any site and reader, including pages drawn on a canvas: it translates what's on your screen.
+• Long-strip reader? Turn on auto mode in the settings and each new screen is translated when you stop scrolling. Esc stops it.
 • Translate into English, Spanish, Portuguese, Indonesian, Vietnamese, Thai, Korean, Chinese, French, German, Russian or any language the model knows.
 
 BRING YOUR OWN KEY

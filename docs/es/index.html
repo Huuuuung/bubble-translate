@@ -37,8 +37,8 @@
 
   <div class="hero">
     <div>
-      <h1>Lee manga raw en tu idioma, directamente dentro de los globos</h1>
-      <p class="lead">Una extensión de Chrome gratuita y de código abierto. Presiona <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>J</kbd> en una página de manga: encuentra los globos de diálogo, borra el texto original y coloca la traducción adentro, ajustada al espacio.</p>
+      <h1>Lee manga raw en tu idioma, justo dentro de los globos</h1>
+      <p class="lead">Una extensión de Chrome gratuita y de código abierto. Presiona <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>J</kbd> en una página de manga: encuentra los globos de diálogo, borra el texto original y coloca la traducción encima, ajustada al espacio.</p>
       <div class="cta">
         <a class="btn primary" href="https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc?hl=es">Agregar a Chrome — gratis</a>
         <a class="btn" href="https://github.com/Huuuuung/bubble-translate">Código en GitHub</a>
@@ -55,7 +55,7 @@
     <p class="sub">Dos minutos desde la instalación hasta tu primera página.</p>
     <div class="grid3">
       <div class="card"><div class="step">1</div><h3>Instalar</h3><p>Se abre una página de configuración con una página de manga de ejemplo. Presiona el botón y mira una traducción antes de configurar nada.</p></div>
-      <div class="card"><div class="step">2</div><h3>Pega una clave</h3><p>Consigue una clave gratuita de Gemini en tres pasos, o usa DeepSeek, OpenAI, OpenRouter, u Ollama / LM Studio en tu propia computadora. <a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.md">¿Cuál elegir?</a></p></div>
+      <div class="card"><div class="step">2</div><h3>Pega una clave</h3><p>Obtén una clave gratuita de Gemini en tres pasos, o usa DeepSeek, OpenAI, OpenRouter, u Ollama / LM Studio en tu propia computadora. <a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.md">¿Cuál elegir?</a></p></div>
       <div class="card"><div class="step">3</div><h3>Leer</h3><p>En cualquier página de manga presiona el atajo o haz clic en el ícono. Desplázate, cambia de página o presiona de nuevo para recuperar el original.</p></div>
     </div>
   </section>
@@ -66,7 +66,7 @@
     <img class="ba" src="../assets/og.jpg" alt="La misma página de manga antes y después: globos en japonés a la izquierda, inglés colocado en los mismos globos a la derecha" loading="lazy">
     <div class="grid3" style="margin-top:16px">
       <div class="card"><h3>Cualquier sitio, cualquier lector</h3><p>Traduce lo que está en tu pantalla, así que las páginas dibujadas en un canvas también funcionan.</p></div>
-      <div class="card"><h3>Muchos idiomas de destino</h3><p>Inglés, español, portugués, indonesio, vietnamita, tailandés, coreano, chino (se conserva el texto vertical), francés, alemán, ruso y más. La interfaz está disponible en 17 idiomas.</p></div>
+      <div class="card"><h3>Muchos idiomas de destino</h3><p>Inglés, español, portugués, indonesio, vietnamita, tailandés, coreano, chino (texto vertical conservado), francés, alemán, ruso y más. La interfaz está disponible en 17 idiomas.</p></div>
       <div class="card"><h3>Privado por diseño</h3><p>Sin servidor nuestro. La página va de tu navegador directamente al proveedor de IA que elegiste. Tu clave se queda en tu navegador. Sin analíticas.</p></div>
     </div>
     <img class="ba" style="margin-top:16px" src="../assets/languages.jpg" alt="La misma página de manga rotulada en coreano, tailandés, árabe y alemán" loading="lazy">
@@ -83,7 +83,7 @@
       <tr><td>Ollama / LM Studio</td><td>Gratis, se ejecuta en tu computadora</td><td>Uso sin conexión, privacidad total (requiere un modelo de visión)</td></tr>
       <tr><td>OpenAI, OpenRouter, Qwen</td><td>Sus propios precios</td><td>Si ya tienes una clave</td></tr>
     </table>
-    <p class="note">Los precios y límites gratuitos los define cada proveedor y cambian con el tiempo. Detalles y fuentes: <a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.md">consigue una clave</a>.</p>
+    <p class="note">Los precios y límites gratuitos los define cada proveedor y cambian con el tiempo. Detalles y fuentes: <a href="https://github.com/Huuuuung/bubble-translate/blob/main/docs/get-a-key.md">obtén una clave</a>.</p>
   </section>
 
   <section id="faq">
@@ -91,16 +91,17 @@
     <details><summary>¿En qué sitios funciona?</summary><p>En casi cualquier página con manga, incluidos los lectores que dibujan las páginas en un canvas, porque funciona a partir de una captura de la pestaña. Traduce la parte de la página que puedes ver.</p></details>
     <details><summary>¿De verdad es gratis?</summary><p>Sí, la extensión es gratis y de código abierto (MIT). La traducción funciona con tu propia clave de IA, así que cualquier costo es entre tú y ese proveedor; el nivel gratuito de Gemini y los modelos locales no cuestan nada.</p></details>
     <details><summary>¿Qué tan rápido es?</summary><p>Unos cuatro segundos para dos páginas con DeepSeek o Gemini. Los modelos locales dependen de tu computadora.</p></details>
-    <details><summary>¿Funciona para webtoons y manhwa?</summary><p>Se creó y probó con manga japonés. Otros idiomas de origen funcionan en la medida en que el modelo los lea; las páginas de tira larga se traducen una pantalla a la vez.</p></details>
+    <details><summary>¿Funciona para webtoons y manhwa?</summary><p>Se creó y probó con manga japonés. Otros idiomas de origen funcionan en la medida en que el modelo los lea; las páginas de tira larga se traducen una pantalla a la vez. Activa el modo automático en la configuración y cada pantalla nueva se traduce cuando dejas de desplazarte (cada pantalla es una solicitud); Esc lo detiene.</p></details>
     <details><summary>¿Mi clave está segura?</summary><p>Se guarda solo en tu navegador y se envía solo al proveedor que elegiste. No hay un servidor de Bubble Translate. Consulta la <a href="https://github.com/Huuuuung/bubble-translate/blob/main/PRIVACY.md">política de privacidad</a>.</p></details>
     <details><summary>Algo salió mal</summary><p>La extensión te avisa con palabras claras cuando una clave es incorrecta, no tiene saldo o se alcanzó el límite de solicitudes. Para cualquier otra cosa, <a href="https://github.com/Huuuuung/bubble-translate/issues">abre un issue</a>.</p></details>
   </section>
 
   <footer>
-    Una ayuda de lectura para el manga al que ya tienes acceso; apoya las ediciones oficiales. ·
+    Una ayuda de lectura para manga al que ya tienes acceso; por favor apoya los lanzamientos oficiales. ·
     <a href="https://github.com/Huuuuung/bubble-translate">GitHub</a> ·
     <a href="https://github.com/Huuuuung/bubble-translate/blob/main/PRIVACY.md">Privacidad</a> ·
     Licencia MIT
+  
   
   
   <p class="langs"><a href="../">English</a> · <a href="../zh/">中文</a> · <strong>Español</strong> · <a href="../pt/">Português</a> · <a href="../id/">Bahasa Indonesia</a> · <a href="../ko/">한국어</a> · <a href="../vi/">Tiếng Việt</a></p>

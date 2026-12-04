@@ -20,6 +20,7 @@ START IN TWO MINUTES
 HOW IT WORKS
 • It finds and numbers every bubble on the page first, so the AI only has to say which line goes where. Text lands in the right bubble instead of floating over the art.
 • Works on almost any site and reader, including pages drawn on a canvas: it translates what's on your screen.
+• Long-strip reader? Turn on auto mode in the settings and each new screen is translated when you stop scrolling. Esc stops it.
 • Translate into English, Spanish, Portuguese, Indonesian, Vietnamese, Thai, Korean, Chinese, French, German, Russian or any language the model knows.
 
 BRING YOUR OWN KEY
@@ -49,6 +50,7 @@ Free and open source (MIT): https://github.com/Huuuuung/bubble-translate
 原理
 • 先找出页面上每个对话框并编号，AI 只需要说哪句放进几号框，译文不会飘到画面上。
 • 几乎所有网站和阅读器都能用，包括用 canvas 画的页面：它翻译的是你屏幕上看到的内容。
+• 看长条漫？在设置里打开自动模式，滚动停下后新的一屏会自动翻译，按 Esc 停止。
 • 可以译成中文、英文、韩文、西班牙文、印尼文、越南文、泰文，或模型懂的任何语言。
 
 用你自己的 key

@@ -1,18 +1,19 @@
-Penterjemah manga untuk raw manga: tekan satu kekunci dan seluruh halaman diterjemah terus di dalam belon dialognya.
+Penterjemah manga untuk raw manga: tekan satu kekunci dan seluruh halaman diterjemah terus di dalam gelembung dialognya.
 
-Tekan Alt+Shift+J (atau klik ikon) pada mana-mana halaman manga. Bubble Translate mencari belon dialog, memadam teks Jepun asal dan menulis terjemahan semula ke dalam belon yang sama, bersaiz sesuai. Tekan sekali lagi, tatal atau tukar halaman untuk mendapatkan semula teks asal.
+Tekan Alt+Shift+J (atau klik ikon) pada mana-mana halaman manga. Bubble Translate mencari gelembung dialog, memadam teks Jepun asal dan menulis terjemahan semula ke dalam gelembung yang sama, bersaiz sesuai. Tekan sekali lagi, tatal atau tukar halaman untuk mendapatkan semula yang asal.
 
 MULA DALAM DUA MINIT
 • Selepas anda memasang, halaman persediaan terbuka dengan contoh halaman manga: lihat terjemahan sebelum anda menyediakan apa-apa.
 • Kemudian tampal kunci API. Google Gemini mempunyai tahap percuma (dengan had harian); halaman itu membimbing anda mendapatkan kunci dalam tiga langkah. Di tanah besar China, gunakan DeepSeek: dua halaman berharga kurang daripada satu sen.
 
 CARA IA BERFUNGSI
-• Ia mencari dan menomborkan setiap belon pada halaman terlebih dahulu, jadi AI hanya perlu menyatakan baris mana pergi ke mana. Teks masuk ke belon yang betul dan tidak terapung di atas lukisan.
-• Berfungsi pada hampir mana-mana laman web dan pembaca, termasuk halaman yang dilukis pada canvas: ia menterjemah apa yang ada pada skrin anda.
+• Ia mencari dan menomborkan setiap gelembung pada halaman terlebih dahulu, jadi AI hanya perlu menyatakan baris mana pergi ke mana. Teks masuk ke gelembung yang betul dan tidak terapung di atas lukisan.
+• Berfungsi pada hampir mana-mana laman dan pembaca, termasuk halaman yang dilukis pada canvas: ia menterjemah apa yang ada pada skrin anda.
+• Pembaca jalur panjang? Hidupkan mod auto dalam tetapan dan setiap skrin baharu diterjemah apabila anda berhenti menatal. Esc menghentikannya.
 • Terjemah ke bahasa Inggeris, Sepanyol, Portugis, Indonesia, Vietnam, Thai, Korea, Cina, Perancis, Jerman, Rusia atau mana-mana bahasa yang diketahui oleh model.
 
 BAWA KUNCI ANDA SENDIRI
-• Google Gemini, DeepSeek, atau mana-mana API serasi OpenAI (OpenAI, OpenRouter, Qwen, atau model tempatan dengan Ollama atau LM Studio). Tiada langganan, tiada akaun dengan kami.
+• Google Gemini, DeepSeek, atau mana-mana API serasi OpenAI (OpenAI, OpenRouter, Qwen, atau model setempat dengan Ollama atau LM Studio). Tiada langganan, tiada akaun dengan kami.
 • Kira-kira empat saat untuk dua halaman.
 
 PRIVASI
@@ -20,5 +21,5 @@ PRIVASI
 • Kunci anda disimpan hanya dalam pelayar anda.
 • Tiada analitik, tiada penjejakan, tiada kod jauh.
 
-Alat bantuan membaca untuk manga yang anda sudah mempunyai akses; sila sokong keluaran rasmi.
+Alat bantuan membaca untuk manga yang anda sudah ada akses; sila sokong keluaran rasmi.
 Percuma dan sumber terbuka (MIT): https://github.com/Huuuuung/bubble-translate

@@ -1,24 +1,25 @@
-Traductor de manga para manga raw: pulsa una tecla y toda la página se traduce directamente dentro de sus bocadillos.
+Traductor de manga para raw manga: pulsa una tecla y toda la página se traduce directamente dentro de sus bocadillos.
 
-Pulsa Alt+Shift+J (o haz clic en el icono) en cualquier página de manga. Bubble Translate encuentra los bocadillos, borra el japonés original y rotula la traducción de nuevo en los mismos bocadillos, ajustada al espacio. Pulsa de nuevo, desplázate o pasa la página para recuperar el original.
+Pulsa Alt+Shift+J (o haz clic en el icono) en cualquier página de manga. Bubble Translate encuentra los bocadillos, borra el japonés original y escribe la traducción en los mismos bocadillos, ajustada al espacio. Pulsa de nuevo, desplázate o pasa la página para recuperar el original.
 
 EMPIEZA EN DOS MINUTOS
-• Al instalar, se abre una página de configuración con una página de manga de ejemplo: mira una traducción antes de configurar nada.
-• Luego pega una clave API. Google Gemini tiene un plan gratuito (con un límite diario); la página te guía para obtener una clave en tres pasos. En China continental, usa DeepSeek: dos páginas cuestan menos de un céntimo.
+• Después de instalar, se abre una página de configuración con una página de manga de ejemplo: mira una traducción antes de configurar nada.
+• Luego pega una clave API. Google Gemini tiene un nivel gratuito (con límite diario); la página te guía para obtener una clave en tres pasos. En China continental, usa DeepSeek: dos páginas cuestan menos de un céntimo.
 
 CÓMO FUNCIONA
-• Primero encuentra y numera cada bocadillo de la página, así la IA solo tiene que decir qué línea va dónde. El texto aterriza en el bocadillo correcto en lugar de flotar sobre el dibujo.
-• Funciona en casi cualquier sitio y lector, incluidas páginas dibujadas en un canvas: traduce lo que está en tu pantalla.
-• Traduce a inglés, español, portugués, indonesio, vietnamita, tailandés, coreano, chino, francés, alemán, ruso o cualquier idioma que el modelo conozca.
+• Primero encuentra y numera cada bocadillo de la página, para que la IA solo tenga que decir qué línea va dónde. El texto aterriza en el bocadillo correcto en lugar de flotar sobre el dibujo.
+• Funciona en casi cualquier sitio y lector, incluidas las páginas dibujadas en un canvas: traduce lo que está en tu pantalla.
+• ¿Lector de tiras largas? Activa el modo automático en los ajustes y cada nueva pantalla se traduce cuando dejas de desplazarte. Esc lo detiene.
+• Traduce al inglés, español, portugués, indonesio, vietnamita, tailandés, coreano, chino, francés, alemán, ruso o cualquier idioma que el modelo conozca.
 
 TRAE TU PROPIA CLAVE
 • Google Gemini, DeepSeek o cualquier API compatible con OpenAI (OpenAI, OpenRouter, Qwen, o un modelo local con Ollama o LM Studio). Sin suscripción, sin cuenta con nosotros.
 • Unos cuatro segundos para dos páginas.
 
 PRIVACIDAD
-• No hay ningún servidor nuestro. Las capturas de la página van directamente de tu navegador al proveedor de IA que elijas, y a ningún otro sitio.
+• No hay ningún servidor nuestro. Las capturas de pantalla de la página van directamente desde tu navegador al proveedor de IA que hayas elegido, y a ningún otro sitio.
 • Tu clave se guarda solo en tu navegador.
-• Sin analíticas, sin rastreo, sin código remoto.
+• Sin analíticas, sin seguimiento, sin código remoto.
 
-Una ayuda de lectura para el manga al que ya tienes acceso; por favor, apoya los lanzamientos oficiales.
+Una ayuda para leer manga al que ya tienes acceso; por favor, apoya los lanzamientos oficiales.
 Gratis y de código abierto (MIT): https://github.com/Huuuuung/bubble-translate
