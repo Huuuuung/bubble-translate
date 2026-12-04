@@ -10,6 +10,9 @@ About 4 seconds and a fraction of a cent for two pages. No server, no subscripti
 <p align="center"><img src="demo/before-after.jpg" width="820"></p>
 <p align="center"><sub>Demo pages are original art made for this repo. Left: original. Right: Bubble Translate, DeepSeek, about 4 s.</sub></p>
 
+<p align="center"><img src="demo/demo.gif" width="600"></p>
+<p align="center"><sub>A real run: press the shortcut, about 4 seconds later the page is in English. Press again to restore.</sub></p>
+
 ## What it does
 
 Press **Alt+Shift+J** (or click the icon) while reading. Bubble Translate:

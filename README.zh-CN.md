@@ -10,6 +10,9 @@
 <p align="center"><img src="demo/before-after.zh-CN.jpg" width="820"></p>
 <p align="center"><sub>演示页是为本仓库原创的图。左：原图；右：气泡翻译 + DeepSeek，约 4 秒。</sub></p>
 
+<p align="center"><img src="demo/demo.zh-CN.gif" width="600"></p>
+<p align="center"><sub>真实录屏：按下快捷键，约 4 秒后整页变成中文；再按一次恢复原图。</sub></p>
+
 ## 它做什么
 
 看漫画时按 **Alt+Shift+J**（或点插件图标），气泡翻译 会：
